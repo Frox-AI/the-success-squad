@@ -53,7 +53,7 @@ function getTransporter() {
 }
 
 export function registerOtp(app, ctx) {
-  const { getUsers, saveUsers, signToken, publicUser, roleForNewUser, hashPassword, hashOtp, validClassLevel } = ctx;
+  const { getUsers, saveUsers, signToken, publicUser, roleForNewUser, hashPassword, hashOtp, validClassLevel, isAdminEmail } = ctx;
 
   if (devMode()) {
     console.warn("[OTP] OTP_DEV_MODE=true — codes are logged to this console. Local testing only, never in production.");
@@ -168,6 +168,11 @@ export function registerOtp(app, ctx) {
     let created = false;
     if (user?.disabled) {
       return res.status(403).json({ error: "This account has been disabled. Contact your teacher." });
+    }
+    if (!user && isAdminEmail && isAdminEmail(email)) {
+      // Admin email must claim via password signup + claim code from
+      // server logs; OTP must not squat/claim it.
+      return res.status(403).json({ error: "Owner email: sign up with password and the admin claim code from the server logs." });
     }
     if (!user) {
       const nameIn = String(req.body?.name || "").trim().slice(0, 80);
