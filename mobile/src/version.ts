@@ -7,7 +7,7 @@
  * expo-constants is not installed, so this constant is the source of
  * truth at runtime.
  */
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.0.1';
 
 /**
  * Compare two dotted version strings ("1.2.3", "v1.2", "2").
