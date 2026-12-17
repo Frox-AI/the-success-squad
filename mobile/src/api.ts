@@ -158,7 +158,7 @@ export interface YtVideo { videoId: string; title: string; published?: string; t
 export interface LiveSession {
   id: string; title: string; classLevel?: number; subject?: string;
   status: 'live' | 'upcoming' | 'ended' | string; scheduledAt?: string;
-  hostName?: string; roomName?: string; jitsiUrl?: string; attendees?: number; attendance?: number;
+  hostName?: string; roomName?: string; jitsiUrl?: string; attendees?: number; attendance?: number; attendeeCount?: number; reactions?: Record<string, number>;
 }
 export interface LiveChatMessage { id: string; userName: string; text: string; at?: string }
 export interface CommunityPost {
@@ -462,18 +462,26 @@ export const api = {
     return { live: r.liveNow ?? r.live ?? [], upcoming: r.upcoming ?? [], past: r.past ?? [] };
   },
   liveJoin: (id: string) =>
-    request<{ ok: boolean; attendees?: number; attendance?: number; session?: LiveSession }>(
+    request<{ ok: boolean; attendees?: number; attendance?: number; attendeeCount?: number; reactions?: Record<string, number>; session?: LiveSession }>(
       `/api/live/${encodeURIComponent(id)}/join`, { method: 'POST', body: '{}' }),
   liveLeave: (id: string) =>
     request<{ ok: boolean }>(`/api/live/${encodeURIComponent(id)}/leave`, { method: 'POST', body: '{}' }),
   liveChat: async (id: string): Promise<LiveChatMessage[]> => {
-    const r = await request<{ messages?: LiveChatMessage[] } | LiveChatMessage[]>(
+    const r = await request<{ messages?: any[] } | any[]>(
       `/api/live/${encodeURIComponent(id)}/chat`);
-    return Array.isArray(r) ? r : (r.messages ?? []);
+    const list = Array.isArray(r) ? r : (r.messages ?? []);
+    return list.map((m: any) => ({
+      id: m.id, text: m.text,
+      userName: m.userName || m.name || 'Student',
+      at: m.at || m.createdAt,
+    }));
   },
   liveChatPost: (id: string, text: string) =>
     request<{ message?: LiveChatMessage; ok?: boolean }>(`/api/live/${encodeURIComponent(id)}/chat`,
       { method: 'POST', body: JSON.stringify({ text }) }),
+  liveReact: (id: string, kind: 'heart' | 'like' | 'fire' | 'clap') =>
+    request<{ ok: boolean; reactions: Record<string, number> }>(`/api/live/${encodeURIComponent(id)}/react`,
+      { method: 'POST', body: JSON.stringify({ kind }) }),
 
   /* ---- community ---- */
   communityPosts: async (params: { class?: number; subject?: string; q?: string }): Promise<CommunityPost[]> => {
@@ -500,6 +508,10 @@ export const api = {
 
   /* ---- admin / teacher ---- */
   adminStats: () => request<AdminStats>('/api/admin/stats'),
+  adminAiSettings: () => request<{ configured: boolean; source: string; maskedKey: string; model: string }>('/api/admin/ai-settings'),
+  adminAiSettingsSave: (body: { kiloApiKey?: string; kiloModel?: string }) =>
+    request<{ ok: boolean; configured: boolean; source: string; maskedKey: string; model: string }>(
+      '/api/admin/ai-settings', { method: 'PUT', body: JSON.stringify(body) }),
   adminUsers: async (): Promise<User[]> => {
     const r = await request<{ users?: User[] } | User[]>('/api/admin/users');
     return Array.isArray(r) ? r : (r.users ?? []);
