@@ -1088,7 +1088,7 @@ function AiAdmin() {
       const r = await api.adminAiTest();
       if (r.ok) {
         setNoticeTone('ok');
-        setNotice(`Test passed in ${r.latencyMs ?? '?'}ms — Kilo answered "${r.answer}" (model ${r.model}, key ${r.maskedKey}). AI Tutor is live for students.`);
+        setNotice(`Test passed in ${r.latencyMs ?? '?'}ms — Kilo answered "${r.answer}" (model ${r.model}${r.maskedKey ? `, key ${r.maskedKey}` : ', free no-key mode'}). AI Tutor is live for students.`);
       } else {
         setNoticeTone('error');
         setNotice(`Test failed: ${r.error}`);
@@ -1100,7 +1100,7 @@ function AiAdmin() {
     } finally { setTesting(false); }
   };
   const save = async () => {
-    if (!key.trim() && !model.trim()) { setNoticeTone('error'); setNotice('Paste the Kilo API key first.'); return; }
+    if (!key.trim() && !model.trim()) { setNoticeTone('error'); setNotice('Nothing to save. AI already works in free no-key mode — paste a key only if you want your own Kilo account used.'); return; }
     setBusy(true); setNotice('');
     try {
       const saved = await api.adminAiSettingsSave({
@@ -1109,14 +1109,11 @@ function AiAdmin() {
       });
       setKey('');
       data.refresh();
-      if (saved.configured) {
-        setNoticeTone('ok');
-        setNotice(`Key saved (${saved.maskedKey}, model ${saved.model}). Now testing it live…`);
-        await test();
-      } else {
-        setNoticeTone('error');
-        setNotice('Saved, but no key is configured yet. Paste the full Kilo key and save again.');
-      }
+      setNoticeTone('ok');
+      setNotice(saved.maskedKey
+        ? `Key saved (${saved.maskedKey}, model ${saved.model}). Now testing it live…`
+        : `Saved (model ${saved.model}, free no-key mode). Now testing live…`);
+      await test();
     } catch (e) {
       setNoticeTone('error');
       setNotice(errText(e, 'AI settings did not save.'));
@@ -1128,15 +1125,15 @@ function AiAdmin() {
     <Glass strong style={{ padding: 20, gap: 4 }}>
       <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 19, color: t.ink }}>AI Tutor (Kilo)</Text>
       <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.muted, lineHeight: 20, marginBottom: 10 }}>
-        {data.data?.configured
-          ? `Status: key saved — ${data.data.maskedKey} (${data.data.source === 'env' ? 'server env' : 'saved here'}), model ${data.data.model}. Tap Test AI to prove it works. Paste a new key below to replace it.`
-          : 'Status: OFF — no key saved on this server. Steps: 1) Paste your full Kilo API key below. 2) Tap Save. 3) It auto-tests and shows the exact result. No Render settings needed.'}
+        {data.data?.maskedKey
+          ? `Status: ON with your key — ${data.data.maskedKey} (${data.data.source === 'env' ? 'server env' : 'saved here'}), model ${data.data.model}. Tap Test AI to prove it works.`
+          : `Status: ON — free no-key mode (model ${data.data?.model ?? 'kilo-auto/free'}). Nothing to paste. Tap Test AI to prove it works. Pasting your own Kilo key below is optional.`}
       </Text>
       <Text style={{ fontFamily: FONT_BODY, fontSize: 13, color: t.muted, lineHeight: 19, marginBottom: 10 }}>
-        Note: Render free storage is wiped on every restart/redeploy, so after redeploying, paste the key here again. The key is stored only on the server (never shown again, only last 4 digits).
+        Free mode needs no key and survives redeploys (Kilo free limit: 200 questions/hour for the whole server). If you paste your own key, Render free storage wipes it on restart/redeploy and AI falls back to free mode automatically.
       </Text>
-      <Field label="Kilo API key" value={key} onChangeText={setKey}
-        placeholder="Paste Kilo key here" autoCapitalize="none" secureTextEntry />
+      <Field label="Kilo API key (optional)" value={key} onChangeText={setKey}
+        placeholder="Optional — leave empty for free mode" autoCapitalize="none" secureTextEntry />
       <Field label="Model (optional)" value={model} onChangeText={setModel}
         placeholder="kilo-auto/free" autoCapitalize="none" />
       <View style={{ height: 10 }} />
