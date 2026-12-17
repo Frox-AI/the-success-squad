@@ -385,6 +385,8 @@ export const api = {
     request<{ demo: boolean; found: boolean; title?: string; steps: string[] }>('/api/tutor', {
       method: 'POST', body: JSON.stringify({ question, lang: 'en' }),
     }),
+  aiTutor: (question: string, classLevel?: number, subject?: string) =>
+    request<{ answer: string; model: string; note: string }>('/api/ai-tutor', { method: 'POST', body: JSON.stringify({ question, classLevel, subject }) }),
   tutorTopics: () => request<{ demo: boolean; note: string; topics: string[] }>('/api/tutor'),
 
   /* ---- announcements / assignments / timetable / leaderboard / notifications ---- */
