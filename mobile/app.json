@@ -2,7 +2,7 @@
   "expo": {
     "name": "The Success Squad",
     "slug": "success-squad",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -15,6 +15,6 @@
     },
     "web": { "bundler": "metro", "output": "single", "favicon": "./public/icons/icon-192.png" },
     "experiments": { "baseUrl": "/app" },
-    "extra": { "apiUrl": "http://localhost:3000" }
+    "extra": { "apiUrl": "https://the-success-squad.onrender.com" }
   }
 }
