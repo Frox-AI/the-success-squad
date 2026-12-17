@@ -903,6 +903,41 @@ app.get("/api/resources", (req, res) => res.json(curriculum.resources));
 app.get("/api/words", (req, res) => res.json(curriculum.words));
 app.get("/api/roadmap", (req, res) => res.json(curriculum.roadmap));
 
+/* AI tutor via Kilo gateway (OpenAI-compatible). Production key ONLY via
+   Render env KILO_API_KEY; never in repo. Model env KILO_MODEL. */
+const aiTutorHits = new Map();
+app.post("/api/ai-tutor", requireAuth, async (req, res) => {
+  const question = String(req.body?.question || "").trim().slice(0, 1000);
+  if (!question) return res.status(400).json({ error: "Ask a question first." });
+  const now = Date.now();
+  const hits = (aiTutorHits.get(req.user.id) || []).filter((t) => now - t < 3600_000);
+  if (hits.length >= 20) return res.status(429).json({ error: "AI tutor limit reached for this hour. Try again later." });
+  hits.push(now); aiTutorHits.set(req.user.id, hits);
+  const key = process.env.KILO_API_KEY;
+  if (!key) return res.status(503).json({ error: "AI tutor is not set up on the server yet (KILO_API_KEY missing). Prepared topic help below still works.", configured: false });
+  const model = process.env.KILO_MODEL || "kilo-auto/free";
+  const base = (process.env.KILO_BASE_URL || "https://api.kilo.ai/api/gateway").replace(/\/$/, "");
+  const cls = req.body?.classLevel || req.user.classLevel || "";
+  const subject = String(req.body?.subject || "").slice(0, 60);
+  try {
+    const r = await fetch(`${base}/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ model, max_tokens: 1500, messages: [
+        { role: "system", content: `You are the AI tutor inside The Success Squad, a free CBSE Classes 1-10 platform. You are an AI, NOT Abhishek Sir; never claim to be him. Student class: ${cls || "unknown"}. Subject: ${subject || "general"}. Explain step by step in simple English suitable for that class, with one small example and a quick check question at the end. Stay on school study topics; politely redirect anything else. No personal data requests.` },
+        { role: "user", content: question },
+      ] }),
+      signal: AbortSignal.timeout(60000),
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) return res.status(502).json({ error: "AI tutor service error. Try again shortly.", detail: data?.error?.title || r.status });
+    const answer = data?.choices?.[0]?.message?.content;
+    if (!answer) return res.status(502).json({ error: "AI tutor returned an empty answer. Try again." });
+    res.json({ answer, model: data.model || model, ai: true, note: "AI-generated answer, not from Abhishek Sir. Check important answers with your teacher/book." });
+  } catch {
+    res.status(502).json({ error: "Could not reach the AI tutor. Check connection and try again." });
+  }
+});
 app.get("/api/tutor", (req, res) => {
   res.json({ demo: true, note: "Prepared demo topics only. No AI API is connected yet; answers are not from Abhishek Sir.", topics: curriculum.tutorTopics.map((t) => t.title) });
 });
