@@ -411,7 +411,7 @@ export function GamesScreen({ nav }: { nav: Nav }) {
 
 /* ---------------- Tutor (honest demo) ---------------- */
 export function TutorScreen({ nav }: { nav: Nav }) {
-  const { t } = useStore();
+  const { t, profile } = useStore();
   const layout = useLayout();
   const topics = useFetch(() => api.tutorTopics(), []);
   const [question, setQuestion] = useState('');
@@ -423,19 +423,25 @@ export function TutorScreen({ nav }: { nav: Nav }) {
     if (!q.trim()) return;
     setLoading(true); setError('');
     try {
-      const r = await api.tutor(q);
-      setSteps(r.steps); setTitle(r.title ?? '');
+      try {
+        const r = await api.aiTutor(q, profile.classLevel);
+        setSteps([r.answer]); setTitle('AI tutor answer');
+      } catch (aiErr) {
+        const r = await api.tutor(q);
+        if (r.steps?.length) { setSteps(r.steps); setTitle(r.title ?? 'Prepared notes'); }
+        else throw aiErr;
+      }
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Tutor demo is unavailable right now.');
+      setError(e instanceof Error ? e.message : 'AI Tutor is unavailable right now.');
     } finally { setLoading(false); }
   };
   return (
-    <Screen title="Tutor" subtitle="Step-by-step help for prepared topics." onBack={nav.pop}>
+    <Screen title="Tutor" subtitle="Ask any CBSE question, step-by-step AI help." onBack={nav.pop}>
       <View style={{ maxWidth: layout.desktop ? 820 : undefined, alignSelf: 'center', width: '100%' }}>
         <Glass style={{ padding: 16, marginBottom: 16 }}>
-          <Text style={{ fontFamily: FONT_SEMI, fontSize: 14, color: t.coral }}>Demo, not live AI</Text>
+          <Text style={{ fontFamily: FONT_SEMI, fontSize: 14, color: t.coral }}>AI tutor (not Abhishek Sir)</Text>
           <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.muted, lineHeight: 21, marginTop: 4 }}>
-            {topics.data?.note ?? 'This tutor answers from prepared step-by-step notes only. No AI model is connected yet, and answers are not from Abhishek Sir.'}
+            {topics.data?.note ?? 'AI tutor answers are AI-generated, not from Abhishek Sir. If AI is not set up on the server, prepared topic notes are used instead.'}
           </Text>
         </Glass>
         <View style={[styles.wrapRow, { marginBottom: 16 }]}>
@@ -446,7 +452,7 @@ export function TutorScreen({ nav }: { nav: Nav }) {
         <Field label="Ask about a topic" value={question} onChangeText={setQuestion}
           placeholder="e.g. How do I add fractions?" returnKeyType="search"
           onSubmitEditing={() => ask(question)} />
-        <PrimaryButton label="Show me the steps" loading={loading} onPress={() => ask(question)} />
+        <PrimaryButton label="Ask AI tutor" loading={loading} onPress={() => ask(question)} />
         {error ? <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.danger, marginTop: 12 }}>{error}</Text> : null}
         {steps.length > 0 && (
           <Glass strong style={{ padding: 20, marginTop: 16, gap: 12 }}>
@@ -677,7 +683,7 @@ export function MoreScreen({ nav }: { nav: Nav }) {
     ['Exam countdown', 'Exam date, days left, syllabus checklist', CalendarClock, () => nav.push({ name: 'examPlan' })],
     ['Mock test', '10 questions against the clock', Timer, () => nav.push({ name: 'mock' })],
     ['Games', 'Chess, Sudoku, 2048, Quiz Battle and more', Gamepad2, () => nav.push({ name: 'games' }), 'games'],
-    ['Tutor demo', 'Prepared step-by-step help', Brain, () => nav.push({ name: 'tutor' })],
+    ['AI Tutor', 'Prepared step-by-step help', Brain, () => nav.push({ name: 'tutor' })],
     [user ? 'Your account' : 'Log in or sign up',
       user ? user.email : 'One account for website + app', user ? UserRound : LogIn,
       () => nav.push({ name: 'auth' })],
