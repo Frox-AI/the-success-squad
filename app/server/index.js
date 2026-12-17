@@ -1116,6 +1116,7 @@ app.get("/favicon.ico", (req, res, next) => {
 // Root and unknown non-API paths serve the public website (never a
 // redirect into the app). /app SPA fallback is handled above.
 app.get(/^(?!\/api).*/, (req, res) => {
+  if (/\.[a-z0-9]{2,5}$/i.test(req.path)) return res.status(404).send("Not found.");
   if (existsSync(publicSiteIndex())) return res.sendFile(publicSiteIndex());
   if (existsSync(mobileIndex())) return res.redirect(302, "/app/");
   res.status(503).send("Website not built yet.");
