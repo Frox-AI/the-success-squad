@@ -4,95 +4,187 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Success Squad with Abhishek Sir — Free CBSE Classes 1–10</title>
-<meta name="description" content="One free platform for CBSE Classes 1–10: sample papers, books, live classes, community, games and practice. The Success Squad with Abhishek Sir.">
-<link rel="icon" href="/favicon.ico">
+<meta name="description" content="One free platform for CBSE Classes 1–10: 9,069 sample papers, 650 books, 731 chapters with notes, live classes, community and proper games. The Success Squad with Abhishek Sir.">
+<link rel="icon" href="/assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#061214;--ink2:#0a1e22;--mint:#3ee6b0;--coral:#ff7a66;--ice:#9fd8e8;--violet:#b7a6ff;--text:#eef7f5;--muted:#a9c4c0;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.07);--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--text);overflow-x:hidden}
-h1,h2,h3,.brand{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+:root{--ink:#04100f;--ink2:#071b1a;--mint:#3ee6b0;--coral:#ff7a66;--ice:#9fd8e8;--text:#f2faf7;--muted:#a7c6bf;--line:rgba(255,255,255,.13);--glass:rgba(255,255,255,.06)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--text);overflow-x:hidden}
+h1,h2,h3,.brand,.big{font-family:Sora,Inter,sans-serif;margin:0;line-height:1.04}
 a{color:inherit;text-decoration:none}
-.glow{position:fixed;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;z-index:0}
-.g1{width:560px;height:560px;background:#0f766e;top:-220px;left:-160px}.g2{width:480px;height:480px;background:#9a3b2e;top:24%;right:-220px;opacity:.35}.g3{width:520px;height:520px;background:#155e75;bottom:-260px;left:32%;opacity:.4}
-.wrap{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);background:rgba(6,18,20,.72);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:28px;padding:16px 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px}
-.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(140deg,var(--mint),#159a7c 55%,var(--coral));display:grid;place-items:center;color:#04231b;font-family:Sora;font-weight:800;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 10px 26px rgba(62,230,176,.25)}
-.brand small{display:block;font-family:Inter;font-weight:600;font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
-nav.links{display:flex;gap:24px;margin-left:auto;color:var(--muted);font-weight:600;font-size:15px}
-nav.links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid var(--line);background:var(--glass);transition:transform .18s,box-shadow .18s;min-height:48px}
+::selection{background:var(--mint);color:#03251c}
+/* living background */
+.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(70px);opacity:.75}
+.aurora i{position:absolute;border-radius:50%;display:block}
+.aurora i:nth-child(1){width:52vw;height:52vw;background:#0b6b52;top:-12%;left:-10%;animation:drift1 22s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:38vw;height:38vw;background:#7a2d20;top:30%;right:-12%;animation:drift2 27s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:44vw;height:44vw;background:#0d4a5c;bottom:-22%;left:34%;animation:drift1 31s ease-in-out infinite alternate-reverse}
+@keyframes drift1{to{transform:translate(9vw,7vh) scale(1.18)}}
+@keyframes drift2{to{transform:translate(-8vw,-9vh) scale(1.25)}}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:0 26px}
+#banner{display:none;position:relative;z-index:60;text-align:center;padding:11px 18px;font-weight:700;background:linear-gradient(90deg,#0e5c46,#12805f);color:#eafff6}
+#banner a{text-decoration:underline}
+/* nav */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(20px) saturate(1.4);background:rgba(4,16,15,.66);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
+.brand img{width:44px;height:44px;border-radius:14px;box-shadow:0 10px 26px rgba(62,230,176,.28),inset 0 1px 0 rgba(255,255,255,.5)}
+.brand small{display:block;font-family:Inter;font-weight:700;font-size:10.5px;color:var(--mint);letter-spacing:.18em;text-transform:uppercase}
+nav.links{display:flex;gap:26px;margin-left:auto;color:var(--muted);font-weight:600;font-size:15px}
+nav.links a{position:relative;padding:4px 0}nav.links a:hover{color:var(--text)}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--mint);border-radius:2px;transition:width .25s}
+nav.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:800;font-size:15px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(12px);transition:transform .18s,box-shadow .18s;min-height:50px;cursor:pointer}
 .btn:hover{transform:translateY(-2px)}
-.btn.primary{background:linear-gradient(135deg,var(--mint),#1db98a);color:#03251c;border-color:transparent;box-shadow:0 14px 34px rgba(62,230,176,.28)}
-.btn.coral{background:linear-gradient(135deg,var(--coral),#f0523a);color:#fff;border-color:transparent;box-shadow:0 14px 34px rgba(255,122,102,.25)}
-.hero{padding:96px 0 70px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--glass);color:var(--mint);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}
-.hero h1{font-size:clamp(42px,6vw,72px);font-weight:800;margin:24px 0 20px}
-.hero h1 .accent{background:linear-gradient(92deg,var(--mint),var(--ice) 55%,var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{font-size:19px;line-height:1.65;color:var(--muted);max-width:620px;margin:0 0 32px}
+.btn.primary{background:linear-gradient(135deg,var(--mint),#17b586);color:#03251c;border-color:transparent;box-shadow:0 16px 38px rgba(62,230,176,.30)}
+.btn.coral{background:linear-gradient(135deg,var(--coral),#ef4f36);color:#fff;border-color:transparent;box-shadow:0 16px 38px rgba(255,122,102,.28)}
+/* hero */
+.hero{padding:84px 0 40px;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:9px 16px;border:1px solid rgba(62,230,176,.4);border-radius:999px;background:rgba(62,230,176,.09);color:var(--mint);font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(62,230,176,.55)}70%{box-shadow:0 0 0 10px rgba(62,230,176,0)}100%{box-shadow:0 0 0 0 rgba(62,230,176,0)}}
+.hero h1{font-size:clamp(46px,6.4vw,84px);font-weight:800;letter-spacing:-.02em;margin:26px 0 22px}
+.hero h1 .mint{color:var(--mint)}.hero h1 .coral{color:var(--coral)}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2px var(--ice)}
+.lede{font-size:19.5px;line-height:1.65;color:var(--muted);max-width:600px;margin:0 0 34px}
+.lede b{color:var(--text)}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
-.note{margin-top:18px;color:var(--muted);font-size:14px}
-.panel{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04));border:1px solid var(--line);border-radius:28px;padding:30px;backdrop-filter:blur(20px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 70px rgba(0,0,0,.45)}
-.panel h3{font-size:17px;margin-bottom:6px}.panel p{color:var(--muted);line-height:1.6;margin:0 0 20px;font-size:15px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.stat{background:rgba(6,18,20,.45);border:1px solid var(--line);border-radius:18px;padding:18px}
-.stat b{font-family:Sora;font-size:30px;display:block}.stat span{color:var(--muted);font-size:13px;font-weight:600}
-.stat:nth-child(1) b{color:var(--mint)}.stat:nth-child(2) b{color:var(--ice)}.stat:nth-child(3) b{color:var(--coral)}.stat:nth-child(4) b{color:var(--violet)}
-.live-note{margin-top:16px;font-size:13px;color:var(--muted)}
-section{padding:74px 0}
-.sec-head{max-width:720px;margin-bottom:42px}
-.sec-head h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:14px 0 14px}
-.sec-head p{color:var(--muted);font-size:17px;line-height:1.65;margin:0}
-.kicker{color:var(--coral);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:var(--radius);padding:28px;backdrop-filter:blur(16px);transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-5px);border-color:rgba(62,230,176,.45)}
-.icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px;background:rgba(62,230,176,.14);color:var(--mint)}
-.card:nth-child(3n+2) .icon{background:rgba(255,122,102,.14);color:var(--coral)}
-.card:nth-child(3n) .icon{background:rgba(159,216,232,.14);color:var(--ice)}
-.icon svg{width:26px;height:26px}
-.card h3{font-size:20px;margin-bottom:10px}.card p{color:var(--muted);line-height:1.65;margin:0;font-size:15px}
-.tag{display:inline-block;margin-top:16px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--ice)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.step{padding:30px;border-radius:var(--radius);border:1px solid var(--line);background:var(--glass)}
-.step .num{font-family:Sora;font-size:44px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
-.step h3{margin:14px 0 10px;font-size:20px}.step p{color:var(--muted);line-height:1.65;margin:0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.chip{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);font-weight:600;font-size:14px}
-.chip:hover{border-color:var(--mint);color:var(--mint)}
-.subjects{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.subjects li{padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--glass);font-weight:600;display:flex;justify-content:space-between;gap:10px}
-.subjects span{color:var(--muted);font-size:13px;font-weight:600}
-.download{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.phone{justify-self:center;width:280px;border-radius:44px;border:1px solid rgba(255,255,255,.25);background:linear-gradient(165deg,#0d2b30,#07181b);padding:22px;box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.3);transform:rotate(2deg)}
-.phone .bar{width:90px;height:6px;border-radius:99px;background:rgba(255,255,255,.25);margin:0 auto 22px}
-.phone h4{font-family:Sora;margin:0 0 6px;font-size:21px}.phone p{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 18px}
-.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mini div{border:1px solid var(--line);background:var(--glass);border-radius:16px;padding:14px;font-weight:700;font-size:14px}
-.mini span{display:block;color:var(--mint);font-family:Sora;font-size:19px;margin-bottom:3px}
-footer{border-top:1px solid var(--line);padding:52px 0 40px;background:rgba(0,0,0,.25)}
-.foot{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
-.foot p{color:var(--muted);line-height:1.65;max-width:380px}
-.foot h4{font-family:Sora;margin:0 0 14px}
-.foot a{display:block;color:var(--muted);margin-bottom:10px}.foot a:hover{color:var(--mint)}
-.copy{margin-top:38px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){nav.links{display:none}.hero,.split,.download{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}.hero{padding-top:56px}}
-@media(max-width:600px){.grid,.steps,.subjects{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.nav .btn{padding:10px 16px}.brand small{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.note{margin-top:20px;color:var(--muted);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+.note span::before{content:"✓ ";color:var(--mint);font-weight:800}
+/* phone stage */
+.stage{position:relative;min-height:620px;display:grid;place-items:center;perspective:1200px}
+.orbit{position:absolute;border:1px dashed rgba(159,216,232,.28);border-radius:50%;animation:spin 46s linear infinite}
+.orbit.o1{width:520px;height:520px}.orbit.o2{width:660px;height:660px;animation-duration:70s;animation-direction:reverse;border-color:rgba(62,230,176,.18)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit i{position:absolute;width:14px;height:14px;border-radius:50%}
+.o1 i{background:var(--coral);top:8%;left:16%;box-shadow:0 0 22px var(--coral)}
+.o2 i{background:var(--mint);bottom:10%;right:14%;box-shadow:0 0 22px var(--mint)}
+.phone{position:relative;width:300px;border-radius:46px;padding:14px;background:linear-gradient(165deg,rgba(255,255,255,.22),rgba(255,255,255,.05) 40%,rgba(255,255,255,.14));border:1px solid rgba(255,255,255,.35);box-shadow:0 50px 110px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.55);transform:rotate(-3deg);transition:transform .35s ease;will-change:transform}
+.screen{border-radius:36px;overflow:hidden;background:linear-gradient(175deg,#0b2a29,#051716 62%);padding:24px 20px 20px;min-height:560px}
+.screen .bar{width:86px;height:5px;border-radius:99px;background:rgba(255,255,255,.3);margin:0 auto 24px}
+.screen .hello{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.screen h4{font-family:Sora;font-size:25px;margin:6px 0 4px;line-height:1.15}
+.screen .sub{color:var(--muted);font-size:13.5px;margin:0 0 20px}
+.livecard{display:flex;align-items:center;gap:12px;padding:15px;border-radius:20px;background:linear-gradient(130deg,rgba(255,122,102,.28),rgba(255,122,102,.08));border:1px solid rgba(255,122,102,.45);margin-bottom:14px}
+.livecard .rec{width:11px;height:11px;border-radius:50%;background:#ff4b33;animation:pulse 1.4s infinite;flex:none}
+.livecard b{font-size:15px;display:block}.livecard span{color:var(--muted);font-size:12.5px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.tile{border:1px solid var(--line);background:rgba(255,255,255,.06);border-radius:19px;padding:15px;backdrop-filter:blur(8px)}
+.tile b{font-family:Sora;font-size:22px;display:block}
+.tile span{color:var(--muted);font-size:12px;font-weight:700}
+.tile:nth-child(1) b{color:var(--mint)}.tile:nth-child(2) b{color:var(--ice)}.tile:nth-child(3) b{color:var(--coral)}.tile:nth-child(4) b{color:#ffd9a8}
+.progress{margin-top:14px;border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:19px;padding:15px}
+.progress .row{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:10px}
+.progress .row span{color:var(--mint)}
+.track{height:9px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.track i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--mint),var(--ice));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.tabbar{margin-top:16px;display:flex;justify-content:space-around;padding:13px 6px;border-radius:22px;background:rgba(255,255,255,.08);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.tabbar svg{width:22px;height:22px;color:var(--muted)}.tabbar svg.on{color:var(--mint)}
+.float-chip{position:absolute;z-index:3;padding:13px 17px;border-radius:18px;background:rgba(10,32,30,.72);border:1px solid var(--line);backdrop-filter:blur(16px);font-weight:800;font-size:14px;box-shadow:0 24px 50px rgba(0,0,0,.45);animation:bob 5.5s ease-in-out infinite}
+.float-chip small{display:block;color:var(--muted);font-weight:600;font-size:12px;margin-top:2px}
+.fc1{top:17%;left:-13%}.fc2{bottom:11%;right:-8%;animation-delay:-2.4s}.fc3{top:44%;right:-9%;animation-delay:-1.2s}
+.fc1 b{color:var(--coral)}.fc2 b{color:var(--mint)}.fc3 b{color:var(--ice)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+/* marquee */
+.marquee{margin:56px 0 6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track2{display:inline-block;animation:scroll 30s linear infinite}
+.marquee span{font-family:Sora;font-weight:800;font-size:19px;margin:0 26px;color:var(--muted)}
+.marquee span i{font-style:normal;color:var(--mint);margin-right:52px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:56px 0 10px}
+.stat{padding:30px 26px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid var(--line);backdrop-filter:blur(16px)}
+.stat b{font-family:Sora;font-size:clamp(34px,3.6vw,48px);display:block;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-weight:700;font-size:14px}
+.stat:nth-child(1) b{color:var(--mint)}.stat:nth-child(2) b{color:var(--ice)}.stat:nth-child(3) b{color:var(--coral)}.stat:nth-child(4) b{color:#ffd9a8}
+.live-note{grid-column:1/-1;color:var(--muted);font-size:13.5px;margin:0}
+/* sections */
+section{padding:88px 0 10px}
+.kicker{color:var(--coral);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+.sec-head{max-width:760px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(34px,4.6vw,56px);font-weight:800;letter-spacing:-.02em;margin:16px 0 16px}
+.sec-head p{color:var(--muted);font-size:17.5px;line-height:1.65;margin:0}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.cell{border-radius:28px;padding:32px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));border:1px solid var(--line);backdrop-filter:blur(16px);overflow:hidden;position:relative;transition:transform .25s,border-color .25s}
+.cell:hover{transform:translateY(-5px);border-color:rgba(62,230,176,.45)}
+.cell h3{font-size:23px;margin-bottom:11px}
+.cell p{color:var(--muted);line-height:1.65;margin:0;font-size:15.5px}
+.cell .tag{display:inline-block;margin-top:18px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:800;color:var(--ice)}
+.c-papers{grid-column:span 4}.c-live{grid-column:span 2}.c-games{grid-column:span 2}
+.c-community{grid-column:span 2}.c-notes{grid-column:span 2}.c-videos{grid-column:span 3}.c-progress{grid-column:span 3}
+.paperstack{margin-top:26px;display:flex;gap:0}
+.paper{flex:1;background:linear-gradient(170deg,#f4fbf8,#dcefe8);color:#0a2a26;border-radius:14px;padding:16px 15px;margin-right:-26px;box-shadow:0 18px 36px rgba(0,0,0,.4);transition:transform .3s}
+.paper:last-child{margin-right:0}
+.cell:hover .paper:nth-child(1){transform:rotate(-4deg) translateY(-6px)}
+.cell:hover .paper:nth-child(3){transform:rotate(4deg) translateY(-6px)}
+.paper b{font-family:Sora;font-size:13.5px;display:block;line-height:1.3}
+.paper span{font-size:11.5px;color:#4a6b64;font-weight:700}
+.paper .lines{margin-top:11px;height:44px;background:repeating-linear-gradient(180deg,#b9d5cc 0 3px,transparent 3px 11px);border-radius:3px}
+.chess{margin-top:22px;width:132px;height:132px;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:repeat(8,1fr);border:1px solid var(--line)}
+.chess i{background:#0d2f2b}.chess i.l{background:#cfe8dd}
+.gamechips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.gamechips span{padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:13px;font-weight:700}
+.biglive{font-family:Sora;font-size:52px;font-weight:800;color:var(--coral);display:flex;align-items:center;gap:14px;margin:8px 0 4px}
+.biglive i{width:16px;height:16px;border-radius:50%;background:#ff4b33;animation:pulse 1.4s infinite}
+/* classes */
+.classpick{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.classgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.classbtn{padding:22px 8px;border-radius:20px;border:1px solid var(--line);background:var(--glass);color:var(--text);font-family:Sora;font-weight:800;font-size:19px;cursor:pointer;transition:all .2s;backdrop-filter:blur(10px)}
+.classbtn small{display:block;font-family:Inter;font-size:11px;color:var(--muted);font-weight:700;margin-top:3px}
+.classbtn:hover{transform:translateY(-3px);border-color:var(--mint)}
+.classbtn.on{background:linear-gradient(140deg,var(--mint),#17b586);color:#03251c;border-color:transparent;box-shadow:0 16px 36px rgba(62,230,176,.32)}
+.classbtn.on small{color:#07503a}
+.classpanel{border-radius:28px;padding:34px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid var(--line);backdrop-filter:blur(16px);min-height:330px}
+.classpanel h3{font-size:30px;margin-bottom:8px}
+.classpanel>p{color:var(--muted);line-height:1.65;margin:0 0 22px}
+.subjects{display:flex;flex-wrap:wrap;gap:10px}
+.subjects span{padding:10px 16px;border-radius:999px;border:1px solid rgba(159,216,232,.4);background:rgba(159,216,232,.08);font-weight:700;font-size:14.5px}
+.classpanel .btn{margin-top:26px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+.step{padding:34px;border-radius:28px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:Sora;font-size:88px;font-weight:800;color:transparent;-webkit-text-stroke:1.6px rgba(62,230,176,.55);display:block;line-height:1;margin-bottom:18px}
+.step h3{font-size:21px;margin-bottom:10px}.step p{color:var(--muted);line-height:1.65;margin:0}
+/* download */
+.download{margin:88px 0 0;border-radius:36px;padding:64px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;background:linear-gradient(140deg,rgba(62,230,176,.16),rgba(255,255,255,.04) 45%,rgba(255,122,102,.14));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(20px);overflow:hidden;position:relative}
+.download h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
+.download p{color:var(--muted);font-size:17px;line-height:1.65;margin:0 0 30px;max-width:540px}
+.download .orb{justify-self:center;width:min(300px,70vw);border-radius:50%;animation:bob 6s ease-in-out infinite;box-shadow:0 44px 90px rgba(0,0,0,.5)}
+/* faq */
+.faq{max-width:840px}
+details{border:1px solid var(--line);border-radius:20px;background:var(--glass);backdrop-filter:blur(12px);margin-bottom:13px;overflow:hidden}
+summary{padding:21px 26px;font-family:Sora;font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mint);font-size:24px;line-height:1}
+details[open ] summary::after{content:"–"}
+details p{padding:0 26px 22px;margin:0;color:var(--muted);line-height:1.7}
+footer{position:relative;z-index:2;margin-top:96px;border-top:1px solid var(--line);padding:58px 0 42px;background:rgba(0,0,0,.32);backdrop-filter:blur(14px)}
+.foot{display:flex;gap:44px;flex-wrap:wrap;justify-content:space-between}
+.foot p{color:var(--muted);line-height:1.65;max-width:390px}
+.foot h4{font-family:Sora;margin:0 0 15px}
+.foot a{display:block;color:var(--muted);margin-bottom:11px}.foot a:hover{color:var(--mint)}
+.copy{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1020px){.hero{grid-template-columns:1fr;padding-top:56px}.stage{min-height:600px}.bento .cell{grid-column:span 3}.c-papers{grid-column:span 6}.classpick,.download{grid-template-columns:1fr}.download{padding:44px 32px}}
+@media(max-width:680px){nav.links{display:none}.stats{grid-template-columns:1fr 1fr}.bento .cell{grid-column:span 6}.steps{grid-template-columns:1fr}.classgrid{grid-template-columns:repeat(5,1fr);gap:8px}.classbtn{padding:15px 2px;font-size:16px}.fc3{display:none}.fc1{left:0}.fc2{right:0}.stage{overflow:visible}.orbit.o2{display:none}.orbit.o1{width:380px;height:380px}.nav{gap:10px}.nav .btn{padding:10px 14px;font-size:13.5px;white-space:nowrap;min-height:44px}.brand{font-size:15px}.brand img{width:38px;height:38px}.brand small{display:none}.hero h1{font-size:48px}section{padding-top:64px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="banner"></div>
 
 <header><div class="wrap nav">
-  <a class="brand" href="/"><span class="logo">SS</span><span>The Success Squad<small>with Abhishek Sir</small></span></a>
+  <a class="brand" href="/"><img src="/assets/icon.png" alt="Success Squad logo"><span>The Success Squad<small>with Abhishek Sir</small></span></a>
   <nav class="links" aria-label="Website">
-    <a href="#features">Features</a><a href="#how">How it works</a><a href="#classes">Classes</a><a href="#download">Download app</a>
+    <a href="#features">Features</a><a href="#classes">Classes</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
   </nav>
   <a class="btn" href="/app/">Log in</a>
   <a class="btn primary" href="/app/">Sign up free</a>
@@ -101,151 +193,279 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px;background:rgba(0,0,
 <main class="wrap">
   <div class="hero">
     <div>
-      <span class="eyebrow"><span class="dot"></span> 100% free · CBSE Classes 1–10</span>
-      <h1>The Success Squad <span class="accent">with Abhishek Sir</span></h1>
-      <p class="lede">One platform. Every subject. Countless ways to learn. Sample papers, books, live classes, videos, community and games — a complete digital school for CBSE students, free for everyone.</p>
+      <span class="eyebrow"><span class="pulse"></span> 100% free · CBSE Classes 1–10</span>
+      <h1>Every subject.<br><span class="mint">One squad.</span><br><span class="outline">Zero fees.</span></h1>
+      <p class="lede">The Success Squad with <b>Abhishek Sir</b> is a complete digital school in your pocket — <b>9,069 sample papers</b>, books, live classes, videos, community and proper games. No paid locks. Ever.</p>
       <div class="cta">
         <a class="btn primary" href="/app/">Open the app →</a>
-        <a class="btn coral" href="#download">Download Android app</a>
+        <a class="btn coral" href="#download">Get Android app</a>
       </div>
-      <p class="note">One account works on this website, the web app and the Android app. No fees, no paid locks.</p>
+      <p class="note"><span>One account everywhere</span><span>No card needed</span><span>English medium</span></p>
     </div>
-    <aside class="panel" aria-label="Live library counts">
-      <h3>Inside the library right now</h3>
-      <p>Real counts, fetched live from our server when this page loads.</p>
-      <div class="stats">
-        <div class="stat"><b id="c-questions">976</b><span>Practice questions</span></div>
-        <div class="stat"><b id="c-papers">9,069</b><span>Sample papers</span></div>
-        <div class="stat"><b id="c-books">650</b><span>Books</span></div>
-        <div class="stat"><b id="c-chapters">731</b><span>Chapters with notes</span></div>
+    <div class="stage" id="stage">
+      <div class="orbit o1" aria-hidden="true"><i></i></div>
+      <div class="orbit o2" aria-hidden="true"><i></i></div>
+      <div class="float-chip fc1"><b>9,069</b> papers<small>with marking schemes</small></div>
+      <div class="float-chip fc3"><b>Chess</b> vs engine<small>+ 5 more proper games</small></div>
+      <div class="float-chip fc2"><b>731</b> chapters<small>notes + flashcards each</small></div>
+      <div class="phone" id="phone">
+        <div class="screen">
+          <div class="bar"></div>
+          <div class="hello">Welcome back</div>
+          <h4>Ready to study,<br>champion?</h4>
+          <p class="sub">Class 10 · Mathematics · Chapter 4</p>
+          <div class="livecard"><span class="rec"></span><div><b>Live class with Abhishek Sir</b><span>Join the classroom inside the app</span></div></div>
+          <div class="tiles">
+            <div class="tile"><b data-count="papers">9,069</b><span>Sample papers</span></div>
+            <div class="tile"><b data-count="books">650</b><span>Books</span></div>
+            <div class="tile"><b data-count="questions">976</b><span>Questions</span></div>
+            <div class="tile"><b data-count="chapters">731</b><span>Chapters</span></div>
+          </div>
+          <div class="progress"><div class="row">Weekly goal <span>72%</span></div><div class="track"><i id="goalbar"></i></div></div>
+          <div class="tabbar" aria-hidden="true">
+            <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="11.5" r="1" fill="currentColor"/><circle cx="18.5" cy="14.5" r="1" fill="currentColor"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/></svg>
+          </div>
+        </div>
       </div>
-      <p class="live-note" id="live-note">Showing latest known counts…</p>
-    </aside>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="track2" id="marquee"></div></div>
+
+  <div class="stats reveal">
+    <div class="stat"><b data-count="questions">976</b><span>Practice questions</span></div>
+    <div class="stat"><b data-count="papers">9,069</b><span>Sample papers</span></div>
+    <div class="stat"><b data-count="books">650</b><span>Books · 10 per subject</span></div>
+    <div class="stat"><b data-count="chapters">731</b><span>Chapters with notes</span></div>
+    <p class="live-note" id="live-note">Counts fetched live from our server.</p>
   </div>
 
   <section id="features">
-    <div class="sec-head"><span class="kicker">Everything in one place</span>
-      <h2>Learn, practise, compete, ask</h2>
-      <p>Not just videos. A full study system — read real papers and books inside the app, join live classes, and track exactly what to revise next.</p></div>
-    <div class="grid">
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
-        <h3>Papers &amp; books reader</h3><p>Thousands of CBSE sample papers with marking schemes and 10 books per subject per class — read real pages inside the app, no redirects.</p><span class="tag" id="tag-papers">9,069 papers</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7"/></svg></div>
-        <h3>Live classes</h3><p>Teachers go live directly from the app. Students join the classroom, chat, and mark attendance — scheduled sessions and past classes included.</p><span class="tag">In-app classroom</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></div>
-        <h3>YouTube videos</h3><p>The channel's latest videos and live streams appear inside the app automatically — watch without leaving your study space.</p><span class="tag">Auto-fetched</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M15.5 3.1a4 4 0 0 1 0 7.8"/></svg></div>
-        <h3>Community</h3><p>Ask doubts, join polls, and learn with classmates. Moderated by teachers, safe by design — no private messages, report anything.</p><span class="tag">Moderated</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="11.5" r="1" fill="currentColor"/><circle cx="18.5" cy="14.5" r="1" fill="currentColor"/></svg></div>
-        <h3>Proper games</h3><p>Chess against an engine, Sudoku, 2048, Quiz Battle, Speed Maths and Word Builder — real games that sharpen real skills.</p><span class="tag">6 games</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
-        <h3>AI tutor (demo)</h3><p>Step-by-step help on core topics, clearly labelled as AI — it never pretends to be Abhishek Sir. Full AI is on the roadmap.</p><span class="tag">Honestly labelled</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
-        <h3>Notes &amp; flashcards</h3><p>Every one of the 731 chapters has summary notes, key points, exam traps and flashcards — plus offline packs you can download.</p><span class="tag">2,924 flashcards</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div>
-        <h3>Progress &amp; revision</h3><p>Mock tests, previous-year paper mode, weak-topic revision, exam countdown, badges, certificates and a parent view.</p><span class="tag">Know your weak spots</span></article>
-      <article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v5"/></svg></div>
-        <h3>Teacher &amp; admin panel</h3><p>Teachers manage users, assignments, timetable, announcements, live classes and community — the whole academy from one panel.</p><span class="tag">For Abhishek Sir's team</span></article>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="sec-head"><span class="kicker">How it works</span><h2>Start studying in one minute</h2></div>
-    <div class="steps">
-      <div class="step"><div class="num">01</div><h3>Create your free account</h3><p>Sign up with email in the app. The same account works on website, web app and Android app.</p></div>
-      <div class="step"><div class="num">02</div><h3>Pick your class</h3><p>Chapters, books, papers and questions arrange themselves around your class and subjects automatically.</p></div>
-      <div class="step"><div class="num">03</div><h3>Learn every day</h3><p>Watch videos, join live classes, practise questions, revise weak topics and climb the leaderboard.</p></div>
+    <div class="sec-head reveal"><span class="kicker">Not just videos</span>
+      <h2>A full study system, built like a game world</h2>
+      <p>Read real papers inside the app, join live classes, ask doubts, revise weak topics — everything a CBSE student needs, in one free place.</p></div>
+    <div class="bento">
+      <article class="cell c-papers reveal">
+        <h3>Papers &amp; books, read inside the app</h3>
+        <p>Thousands of CBSE sample papers with marking schemes and 10 books per subject per class. Real pages, native reader — no redirects, no external viewer.</p>
+        <div class="paperstack" aria-hidden="true">
+          <div class="paper"><b>Class 10 Maths</b><span>Sample Paper 2026–27</span><div class="lines"></div></div>
+          <div class="paper"><b>Class 10 Science</b><span>Marking Scheme</span><div class="lines"></div></div>
+          <div class="paper"><b>Class 9 English</b><span>Previous Year</span><div class="lines"></div></div>
+        </div>
+        <span class="tag" data-count-label="papers">9,069 papers</span>
+      </article>
+      <article class="cell c-live reveal">
+        <div class="biglive"><i></i>LIVE</div>
+        <h3>Live classes</h3>
+        <p>Teachers go live from the app. Join, chat, attendance — scheduled and past sessions included.</p>
+        <span class="tag">In-app classroom</span>
+      </article>
+      <article class="cell c-games reveal">
+        <h3>Proper games</h3>
+        <p>Real games, not kid games — sharpen focus between study sessions.</p>
+        <div class="chess" id="chess" aria-hidden="true"></div>
+        <div class="gamechips"><span>Chess</span><span>Sudoku</span><span>2048</span><span>Quiz Battle</span><span>Speed Maths</span><span>Word Builder</span></div>
+      </article>
+      <article class="cell c-community reveal">
+        <h3>Community</h3>
+        <p>Ask doubts, vote in polls, learn with classmates. Teacher-moderated and safe by design — no private messages.</p>
+        <span class="tag">Moderated</span>
+      </article>
+      <article class="cell c-notes reveal">
+        <h3>Notes &amp; flashcards</h3>
+        <p>All 731 chapters carry summary notes, key points, exam traps and flashcards — plus downloadable offline packs.</p>
+        <span class="tag">2,924 flashcards</span>
+      </article>
+      <article class="cell c-videos reveal">
+        <h3>YouTube, inside your study space</h3>
+        <p>The channel's latest videos and live streams appear in the app automatically. Watch, then jump straight into practice questions on the same chapter.</p>
+        <span class="tag">Auto-fetched from channel</span>
+      </article>
+      <article class="cell c-progress reveal">
+        <h3>Know exactly what to revise</h3>
+        <p>Mock tests, previous-year mode, weak-topic revision, exam countdown, badges, certificates and a parent view.</p>
+        <span class="tag">Progress that talks back</span>
+      </article>
     </div>
   </section>
 
   <section id="classes">
-    <div class="split">
-      <div>
-        <span class="kicker">Classes 1–10</span>
-        <div class="sec-head" style="margin-bottom:0"><h2>Every class, every subject</h2>
-        <p>Accurate NCERT/CBSE curriculum — 65 subject slots and 731 chapters, each with notes, flashcards, books and questions.</p></div>
-        <div class="chips" id="class-chips"></div>
+    <div class="sec-head reveal"><span class="kicker">Classes 1–10</span>
+      <h2>Pick your class. See your world.</h2>
+      <p>Accurate NCERT/CBSE curriculum — 65 subject slots, 731 chapters, each with notes, flashcards, books and questions.</p></div>
+    <div class="classpick reveal">
+      <div class="classgrid" id="classgrid" role="tablist" aria-label="Choose class"></div>
+      <div class="classpanel">
+        <h3 id="cp-title">Class 10</h3>
+        <p id="cp-text"></p>
+        <div class="subjects" id="cp-subjects"></div>
+        <a class="btn primary" href="/app/">Start Class <span id="cp-num">10</span> free →</a>
       </div>
-      <ul class="subjects">
-        <li>Mathematics <span>Classes 1–10</span></li>
-        <li>English <span>Classes 1–10</span></li>
-        <li>Science <span>Classes 6–10</span></li>
-        <li>Social Science <span>Classes 6–10</span></li>
-        <li>EVS <span>Classes 1–5</span></li>
-        <li>Computer / IT <span>Classes 1–10</span></li>
-        <li>Art <span>Classes 3–10</span></li>
-        <li>Physical Education <span>Classes 3–10</span></li>
-      </ul>
     </div>
   </section>
 
-  <section id="download">
-    <div class="download">
-      <div>
-        <span class="kicker">Android app</span>
-        <div class="sec-head" style="margin-bottom:26px"><h2>Take the Squad in your pocket</h2>
-        <p>The app and this website share one server and one account. When a new app version is released, the app itself shows an update popup — the address never changes.</p></div>
-        <div class="cta">
-          <a class="btn coral" id="apk-btn" href="/app/">Download APK</a>
-          <a class="btn primary" href="/app/">Open web app</a>
-        </div>
-        <p class="note" id="apk-note">Direct APK download link is being set up — until then, open the web app and use “Install app” in your browser menu.</p>
-      </div>
-      <div class="phone" aria-hidden="true">
-        <div class="bar"></div>
-        <h4>Study that feels like glass.</h4>
-        <p>Liquid-glass app for phone, tablet and desktop.</p>
-        <div class="mini">
-          <div><span id="m-papers">9,069</span>Papers</div>
-          <div><span id="m-books">650</span>Books</div>
-          <div><span id="m-questions">976</span>Questions</div>
-          <div><span>Live</span>Classes</div>
-        </div>
-      </div>
+  <section id="how">
+    <div class="sec-head reveal"><span class="kicker">How it works</span><h2>Studying in one minute</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Create your free account</h3><p>Sign up with email in the app. The same account works on this website, the web app and Android.</p></div>
+      <div class="step reveal"><h3>Pick your class</h3><p>Chapters, books, papers and questions arrange themselves around your class and subjects.</p></div>
+      <div class="step reveal"><h3>Learn every day</h3><p>Videos, live classes, practice, weak-topic revision and the leaderboard keep the streak alive.</p></div>
     </div>
   </section>
+
+  <div id="custom-sections"></div>
+
+  <section id="faq">
+    <div class="sec-head reveal"><span class="kicker">Questions</span><h2>Before you join</h2></div>
+    <div class="faq reveal">
+      <details><summary>Is it really free?</summary><p>Yes — 100% free, no paid locks, no card. Papers, books, live classes, community and games are open to every student.</p></details>
+      <details><summary>Which classes and subjects?</summary><p>CBSE Classes 1–10, English medium: Mathematics, English, Science, Social Science, EVS, Computer/IT, Art and Physical Education, matched to the NCERT curriculum.</p></details>
+      <details><summary>Website or app — which do I use?</summary><p>This website is the front door. The app (web or Android) is where you study. One account works on both, and updates arrive inside the app — the address never changes.</p></details>
+      <details><summary>Is the community safe for students?</summary><p>Login is required, teachers moderate, there are no private messages, and anything can be reported. No public personal information for minors.</p></details>
+    </div>
+  </section>
+
+  <div class="download reveal" id="download">
+    <div>
+      <span class="kicker">Android app</span>
+      <h2>Take the Squad<br>in your pocket.</h2>
+      <p>Website and app share one server and one account. When a new version ships, the app shows an update popup itself — you never hunt for a new link.</p>
+      <div class="cta">
+        <a class="btn coral" id="apk-btn" href="/app/">Download APK</a>
+        <a class="btn primary" href="/app/">Open web app</a>
+      </div>
+      <p class="note" id="apk-note" style="margin-top:18px"><span>Direct APK link is being set up — open the web app and tap “Install app” meanwhile.</span></p>
+    </div>
+    <img class="orb" src="/assets/icon.png" alt="The Success Squad app icon">
+  </div>
 </main>
 
 <footer><div class="wrap">
   <div class="foot">
     <div>
-      <a class="brand" href="/"><span class="logo">SS</span><span>The Success Squad<small>with Abhishek Sir</small></span></a>
+      <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>The Success Squad<small>with Abhishek Sir</small></span></a>
       <p>Free CBSE learning for Classes 1–10. One platform, every subject, countless ways to learn.</p>
     </div>
-    <div><h4>Website</h4><a href="#features">Features</a><a href="#how">How it works</a><a href="#classes">Classes</a><a href="#download">Download app</a></div>
-    <div><h4>App</h4><a href="/app/">Open web app</a><a href="/app/">Log in</a><a href="/app/">Sign up free</a></div>
+    <div><h4>Website</h4><a href="#features">Features</a><a href="#classes">Classes</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+    <div><h4>App</h4><a href="/app/">Open web app</a><a href="/app/">Log in</a><a href="/app/">Sign up free</a><a href="#download">Download Android</a></div>
   </div>
   <div class="copy"><span>© <span id="year"></span> The Success Squad with Abhishek Sir</span><span>Website and app are separate — same account, same server.</span></div>
 </div></footer>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
-var chips = document.getElementById('class-chips');
-for (var i = 1; i <= 10; i++) {
-  var a = document.createElement('a');
-  a.className = 'chip'; a.href = '/app/'; a.textContent = 'Class ' + i;
-  chips.appendChild(a);
-}
 function fmt(n){ return Number(n).toLocaleString('en-IN'); }
+
+/* marquee */
+var words = ['Mathematics','Science','English','Social Science','Live Classes','Sample Papers','Chess','Flashcards','Community','Mock Tests'];
+var seq = words.map(function(w){ return '<span>' + w + '<i>✦</i></span>'; }).join('');
+document.getElementById('marquee').innerHTML = seq + seq;
+
+/* chessboard */
+var chess = document.getElementById('chess'), cells = '';
+for (var r = 0; r < 8; r++) for (var c = 0; c < 8; c++) cells += '<i class="' + ((r + c) % 2 ? 'l' : '') + '"></i>';
+chess.innerHTML = cells;
+
+/* class picker */
+var SUBJECTS = {
+  junior: ['Mathematics','English','EVS','Computer','Art'],
+  middle: ['Mathematics','English','Science','Social Science','Computer','Art','Physical Education'],
+  senior: ['Mathematics','English','Science','Social Science','Information Technology','Physical Education']
+};
+var TEXT = {
+  junior: 'Strong foundations with friendly chapters, picture books, EVS exploration and daily practice that feels like play.',
+  middle: 'Concepts get serious — Science and Social Science join, with notes, flashcards and chapter tests for every topic.',
+  senior: 'Board-year mode: previous-year papers, marking schemes, mock tests, weak-topic revision and live doubt classes.'
+};
+function band(n){ return n <= 5 ? 'junior' : (n <= 8 ? 'middle' : 'senior'); }
+var grid = document.getElementById('classgrid');
+function pick(n){
+  var btns = grid.children;
+  for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('on', i === n - 1);
+  document.getElementById('cp-title').textContent = 'Class ' + n;
+  document.getElementById('cp-num').textContent = n;
+  document.getElementById('cp-text').textContent = TEXT[band(n)];
+  document.getElementById('cp-subjects').innerHTML = SUBJECTS[band(n)].map(function(s){ return '<span>' + s + '</span>'; }).join('');
+}
+for (var n = 1; n <= 10; n++) {
+  (function(n){
+    var b = document.createElement('button');
+    b.className = 'classbtn'; b.type = 'button';
+    b.innerHTML = n + '<small>Class</small>';
+    b.addEventListener('click', function(){ pick(n); });
+    grid.appendChild(b);
+  })(n);
+}
+pick(10);
+
+/* reveal on scroll */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+setTimeout(function(){ document.getElementById('goalbar').style.width = '72%'; }, 500);
+
+/* phone tilt */
+var stage = document.getElementById('stage'), phone = document.getElementById('phone');
+if (window.matchMedia('(pointer:fine)').matches) {
+  stage.addEventListener('mousemove', function(e){
+    var r = stage.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    phone.style.transform = 'rotate(-3deg) rotateY(' + (x * 14) + 'deg) rotateX(' + (-y * 10) + 'deg)';
+  });
+  stage.addEventListener('mouseleave', function(){ phone.style.transform = 'rotate(-3deg)'; });
+}
+
+/* live counts with count-up */
+function countUp(el, target){
+  var start = null, dur = 1300;
+  function tick(t){
+    if (!start) start = t;
+    var p = Math.min((t - start) / dur, 1);
+    el.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3))));
+    if (p < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
 fetch('/api/health').then(function(r){ return r.json(); }).then(function(h){
   if (!h || !h.ok) throw new Error('health');
-  document.getElementById('c-questions').textContent = fmt(h.questions);
-  document.getElementById('c-papers').textContent = fmt(h.papers);
-  document.getElementById('c-books').textContent = fmt(h.books);
-  document.getElementById('c-chapters').textContent = fmt(h.chapters);
-  document.getElementById('m-papers').textContent = fmt(h.papers);
-  document.getElementById('m-books').textContent = fmt(h.books);
-  document.getElementById('m-questions').textContent = fmt(h.questions);
-  document.getElementById('tag-papers').textContent = fmt(h.papers) + ' papers';
-  document.getElementById('live-note').textContent = 'Live from the server just now.';
+  document.querySelectorAll('[data-count]').forEach(function(el){ countUp(el, h[el.getAttribute('data-count')]); });
+  document.querySelectorAll('[data-count-label]').forEach(function(el){ el.textContent = fmt(h[el.getAttribute('data-count-label')]) + ' papers'; });
+  document.getElementById('live-note').textContent = 'Live from the server just now — ' + fmt(h.questions) + ' questions · ' + fmt(h.papers) + ' papers · ' + fmt(h.books) + ' books · ' + fmt(h.chapters) + ' chapters.';
 }).catch(function(){
   document.getElementById('live-note').textContent = 'Latest known counts shown.';
 });
+
+/* owner website controls: banner + custom sections */
+fetch('/api/site-config').then(function(r){ return r.json(); }).then(function(cfg){
+  if (cfg && cfg.banner && cfg.banner.enabled && cfg.banner.title) {
+    var b = document.getElementById('banner');
+    b.style.display = 'block';
+    b.textContent = cfg.banner.title + (cfg.banner.text ? ' — ' + cfg.banner.text : '');
+    if (cfg.banner.link) { var a = document.createElement('a'); a.href = cfg.banner.link; a.textContent = ' Open →'; b.appendChild(a); }
+  }
+  if (cfg && Array.isArray(cfg.customSections) && cfg.customSections.length) {
+    var host = document.getElementById('custom-sections');
+    cfg.customSections.forEach(function(s){
+      if (!s || !s.title) return;
+      var sec = document.createElement('section');
+      var head = document.createElement('div'); head.className = 'sec-head';
+      var h = document.createElement('h2'); h.textContent = s.title;
+      var p = document.createElement('p'); p.textContent = s.text || s.body || '';
+      head.appendChild(h); head.appendChild(p); sec.appendChild(head); host.appendChild(sec);
+    });
+  }
+}).catch(function(){});
+
+/* APK link from app-version */
 fetch('/api/app-version').then(function(r){ return r.json(); }).then(function(v){
   if (v && v.apkUrl) {
-    var b = document.getElementById('apk-btn');
-    b.href = v.apkUrl;
-    document.getElementById('apk-note').textContent = 'Latest version ' + (v.latestApkVersion || '') + ' — direct APK download.';
+    document.getElementById('apk-btn').href = v.apkUrl;
+    document.getElementById('apk-note').innerHTML = '<span>Latest version ' + (v.latestApkVersion || '') + ' — direct APK download.</span>';
   }
 }).catch(function(){});
 </script>
