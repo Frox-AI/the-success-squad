@@ -191,18 +191,26 @@ function Sidebar({ tab, topName, readerKind, go }: {
 }) {
   const { t, profile, user } = useStore();
   const { config } = useSite();
+  const layout = useLayout();
   const items = navItems(isStaff(user), config.features);
   const isActive = (item: NavItem) => navIsActive(item, tab, topName, readerKind);
   return (
-    <View style={styles.sidebarWrap}>
+    <View style={[styles.sidebarWrap, layout.width >= 1600 ? { width: 292 } : null]}>
       <Glass strong style={styles.sidebar}>
-        <View style={{ paddingHorizontal: 10, paddingTop: 6, paddingBottom: 14 }}>
-          <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 19, color: t.ink, lineHeight: 24 }}>
-            The Success{'\n'}Squad
-          </Text>
-          <Text style={{ fontFamily: FONT_MED, fontSize: 12, color: t.muted, marginTop: 4 }}>
-            with Abhishek Sir · Classes 1–10
-          </Text>
+        <View style={{
+          paddingHorizontal: 10, paddingTop: 6, paddingBottom: 14,
+          flexDirection: 'row', alignItems: 'flex-start', gap: 8,
+        }}>
+          <View style={{ flex: 1 }}>
+            <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 19, color: t.ink, lineHeight: 24 }}>
+              The Success{'\n'}Squad
+            </Text>
+            <Text style={{ fontFamily: FONT_MED, fontSize: 12, color: t.muted, marginTop: 4 }}>
+              with Abhishek Sir · Classes 1–10
+            </Text>
+          </View>
+          <NotificationBell compact
+            onPress={() => go({ label: 'Notifications', icon: Bell, route: { name: 'notifications' } })} />
         </View>
         <ScrollView showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
           {items.map((item) => (
