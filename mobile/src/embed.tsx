@@ -14,6 +14,7 @@ export function Embed({ uri, title, style, height }: {
         accessibilityLabel={title}
         allowsFullscreenVideo
         mediaPlaybackRequiresUserAction={false}
+        mediaCapturePermissionGrantType="grantIfSameHostElsePrompt"
         javaScriptEnabled
         domStorageEnabled
         style={{ flex: 1, backgroundColor: 'transparent' }}
