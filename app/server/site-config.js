@@ -34,9 +34,9 @@ const BANNER_COLOURS = ["mint", "coral", "ice", "violet", "teal"];
 const MAX_CUSTOM_SECTIONS = 20;
 
 const defaultAppVersion = () => ({
-  currentServerVersion: "1.0.0",
-  latestApkVersion: "1.0.0",
-  apkUrl: "",
+  currentServerVersion: "1.0.1",
+  latestApkVersion: "1.0.1",
+  apkUrl: "https://muse.ai/files/1525404043983525/1873170540605937/r9lpwkseccbnloi9vaauu6v4/the-success-squad.apk",
   changelog: "",
   forceUpdate: false,
   minSupportedVersion: "1.0.0",
