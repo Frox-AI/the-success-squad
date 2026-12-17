@@ -2,19 +2,47 @@
   "expo": {
     "name": "The Success Squad",
     "slug": "success-squad",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "successsquad",
-    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#061214" },
-    "ios": { "supportsTablet": true, "bundleIdentifier": "com.successsquad.app" },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#061214"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.successsquad.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used only when a teacher broadcasts a live class.",
+        "NSMicrophoneUsageDescription": "Microphone is used only when a teacher broadcasts a live class."
+      }
+    },
     "android": {
       "package": "com.successsquad.app",
-      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#061214" }
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#061214"
+      },
+      "versionCode": 2,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ]
     },
-    "web": { "bundler": "metro", "output": "single", "favicon": "./public/icons/icon-192.png" },
-    "experiments": { "baseUrl": "/app" },
-    "extra": { "apiUrl": "https://the-success-squad.onrender.com" }
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./public/icons/icon-192.png"
+    },
+    "experiments": {
+      "baseUrl": "/app"
+    },
+    "extra": {
+      "apiUrl": "https://the-success-squad.onrender.com"
+    }
   }
 }
