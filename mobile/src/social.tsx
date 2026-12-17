@@ -543,7 +543,7 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
             session.classLevel ? `Class ${session.classLevel}` : null,
             session.subject,
             session.hostName ? `with ${session.hostName}` : null,
-            staff ? 'You are broadcasting' : 'Watch-only — your mic and camera are off',
+            staff ? 'You are broadcasting. If the room asks, sign in inside the video to start the class (Jitsi moderator check).' : 'Watch-only, your mic and camera are off. If you see Waiting for a moderator, stay here, the teacher is starting.',
           ].filter(Boolean).join(' · ')}
         </Text>
       </View>
