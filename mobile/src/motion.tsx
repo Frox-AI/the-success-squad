@@ -7,7 +7,7 @@ import { Text } from './text';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, {
   cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle,
-  useSharedValue, withRepeat, withSequence, withSpring, withTiming,
+  useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming,
 } from 'react-native-reanimated';
 import Svg, { Circle } from 'react-native-svg';
 import { useStore } from './theme';
@@ -45,13 +45,17 @@ export interface Layout {
 }
 export function useLayout(): Layout {
   const { width, height } = useWindowDimensions();
-  const desktop = width >= 1024;
-  const tablet = !desktop && width >= 768;
+  // Desktop/tablet chrome is a WEB layout: sidebar + multi-column grids
+  // for browser windows. Native (APK/iOS) always keeps the phone layout,
+  // whatever the device width, so the app Heitik ships is unchanged.
+  const web = Platform.OS === 'web';
+  const desktop = web && width >= 1024;
+  const tablet = web && !desktop && width >= 768;
   return {
     width, height, desktop, tablet, mobile: !desktop && !tablet,
-    contentWidth: desktop ? 1180 : tablet ? 880 : 560,
-    tileCols: desktop ? 4 : tablet ? 3 : 2,
-    bookCols: width >= 1280 ? 5 : desktop ? 4 : tablet ? 3 : 2,
+    contentWidth: desktop ? (width >= 1600 ? 1240 : 1180) : tablet ? 880 : 560,
+    tileCols: desktop ? (width >= 1600 ? 5 : 4) : tablet ? 3 : 2,
+    bookCols: desktop && width >= 1280 ? 5 : desktop ? 4 : tablet ? 3 : 2,
   };
 }
 /** Percentage width for one cell of an n-column wrap grid (gap accounted loosely). */
@@ -141,7 +145,28 @@ export function ScreenTransition({ routeKey, children }: {
   routeKey: string; children: React.ReactNode;
 }) {
   const level = useMotionLevel();
+  // Native fail-safe: never start at opacity 0. Reanimated layout
+  // (entering) animations nested inside a ScrollView can stick at
+  // their initial values on Android, leaving a blank screen; a
+  // translate-only spring is always visible even if it never runs.
+  const v = useSharedValue(0);
+  useEffect(() => {
+    if (Platform.OS === 'web' || level === 'off') return;
+    v.value = 0;
+    v.value = withSpring(1, { damping: 21, stiffness: 230, mass: 0.9 });
+  }, [routeKey, level, v]);
+  const nativeAnim = useAnimatedStyle(() => ({
+    opacity: 0.92 + v.value * 0.08,
+    transform: [{ translateY: (1 - v.value) * 18 }],
+  }));
   if (level === 'off') return <View style={{ flex: 1 }}>{children}</View>;
+  if (Platform.OS !== 'web') {
+    return (
+      <Animated.View key={routeKey} style={[{ flex: 1 }, nativeAnim]}>
+        {children}
+      </Animated.View>
+    );
+  }
   const entering = level === 'gentle'
     ? FadeIn.duration(220)
     : FadeInDown.duration(1).springify().damping(21).stiffness(230).mass(0.9)
@@ -158,8 +183,25 @@ export function Rise({ children, index = 0, style }: {
   children: React.ReactNode; index?: number; style?: StyleProp<ViewStyle>;
 }) {
   const level = useMotionLevel();
-  if (level === 'off') return <View style={style}>{children}</View>;
   const delay = Math.min(index, 10) * (level === 'gentle' ? 22 : 52);
+  // Native fail-safe (see ScreenTransition): content is visible from
+  // the first frame (opacity >= 0.85, small translate) so a stuck
+  // entrance animation can never blank a tab like More did.
+  const v = useSharedValue(0);
+  useEffect(() => {
+    if (Platform.OS === 'web' || level === 'off') return;
+    v.value = withDelay(delay, level === 'gentle'
+      ? withTiming(1, { duration: 260 })
+      : withSpring(1, { damping: 19, stiffness: 215 }));
+  }, [delay, level, v]);
+  const nativeAnim = useAnimatedStyle(() => ({
+    opacity: 0.85 + v.value * 0.15,
+    transform: [{ translateY: (1 - v.value) * 14 }],
+  }));
+  if (level === 'off') return <View style={style}>{children}</View>;
+  if (Platform.OS !== 'web') {
+    return <Animated.View style={[style, nativeAnim]}>{children}</Animated.View>;
+  }
   const entering = level === 'gentle'
     ? FadeIn.delay(delay).duration(260)
     : FadeInDown.delay(delay).springify().damping(19).stiffness(215);
