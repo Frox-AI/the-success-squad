@@ -936,10 +936,16 @@ app.get("/api/resources", (req, res) => res.json(curriculum.resources));
 app.get("/api/words", (req, res) => res.json(curriculum.words));
 app.get("/api/roadmap", (req, res) => res.json(curriculum.roadmap));
 
-/* AI tutor via Kilo gateway (OpenAI-compatible). Key from Render env
-   KILO_API_KEY, or pasted by the admin in Admin -> AI Tutor (stored in
-   DATA_DIR/secrets.json, mode 0600, masked in every response, never in
-   repo). Env wins when both are set. */
+/* AI tutor via Kilo gateway (OpenAI-compatible). NO KEY NEEDED by
+   default: Kilo's gateway docs allow unauthenticated access for free
+   models only (200 requests/hour per IP), verified live 2026-12-17
+   with model kilo-auto/free and no Authorization header. So AI works
+   immediately after deploy and survives Render disk wipes. Optional
+   upgrade: admin pastes own Kilo key in Admin -> AI Tutor (stored in
+   DATA_DIR/secrets.json, mode 0600, masked, never in repo) or env
+   KILO_API_KEY; a saved key is then used instead of anonymous.
+   Free models may train on prompts (Kilo catalog), so the system
+   prompt forbids personal-data requests and questions are study-only. */
 const aiSecrets = () => {
   const s = readStore("secrets.json", {});
   return s && typeof s === "object" && !Array.isArray(s) ? s : {};
@@ -948,10 +954,14 @@ const kiloConfig = () => {
   const stored = aiSecrets();
   const envKey = process.env.KILO_API_KEY || "";
   const storedKey = typeof stored.kiloApiKey === "string" ? stored.kiloApiKey : "";
+  const key = envKey || storedKey;
+  let model = process.env.KILO_MODEL || stored.kiloModel || "kilo-auto/free";
+  const isFreeModel = model === "kilo-auto/free" || model.includes(":free") || model.endsWith("-free");
+  if (!key && !isFreeModel) model = "kilo-auto/free"; // anonymous lane is free-models only
   return {
-    key: envKey || storedKey,
-    source: envKey ? "env" : storedKey ? "admin" : "none",
-    model: process.env.KILO_MODEL || stored.kiloModel || "kilo-auto/free",
+    key,
+    source: envKey ? "env" : storedKey ? "admin" : "anonymous-free",
+    model,
   };
 };
 const maskedKey = (key) => (key ? `••••${key.slice(-4)}` : "");
@@ -961,40 +971,50 @@ const kiloBase = () => (process.env.KILO_BASE_URL || "https://api.kilo.ai/api/ga
    message, key never included) so Admin -> Test shows the real reason
    instead of a generic failure. */
 async function callKilo(messages, maxTokens = 1500) {
-  const { key, model } = kiloConfig();
-  if (!key) return { ok: false, status: 0, configured: false, model,
-    error: "No Kilo key saved on this server. Paste it in Admin -> AI Tutor, Save, then Test. (Render free disk is wiped on restart/redeploy, so paste it again after every redeploy.)" };
+  const { key, model, source } = kiloConfig();
   const started = Date.now();
-  try {
-    const r = await fetch(`${kiloBase()}/chat/completions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
-      body: JSON.stringify({ model, max_tokens: maxTokens, messages }),
-      signal: AbortSignal.timeout(60000),
-    });
-    const data = await r.json().catch(() => ({}));
-    const latencyMs = Date.now() - started;
-    if (!r.ok) {
-      const e = data?.error || {};
-      const exact = [e.title, e.message || e.detail || data?.message].filter(Boolean).join(": ")
-        || JSON.stringify(data).slice(0, 300);
-      return { ok: false, status: r.status, configured: true, model, latencyMs,
-        error: `Kilo returned HTTP ${r.status}: ${exact}` };
+  /* kilo-auto/free sometimes routes to a slow reasoning model that
+     hangs past 60s (seen live 2026-12-17). Fast free models answer in
+     seconds, so try a short fallback chain; first real answer wins. */
+  const fastFree = ["upstage/solar-mini-4-5-free", "nvidia/nemotron-3.5-lightning:free"];
+  const chain = [...new Set(key ? [model, ...fastFree, "kilo-auto/free"]
+    : [...fastFree, model, "kilo-auto/free"])];
+  let lastError = "AI tutor service error.";
+  let lastStatus = 0;
+  for (const m of chain) {
+    try {
+      const r = await fetch(`${kiloBase()}/chat/completions`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...(key ? { Authorization: `Bearer ${key}` } : {}) },
+        body: JSON.stringify({ model: m, max_tokens: Math.max(maxTokens, 800), messages }),
+        signal: AbortSignal.timeout(40000),
+      });
+      const data = await r.json().catch(() => ({}));
+      lastStatus = r.status;
+      if (!r.ok) {
+        const e = data?.error || {};
+        const exact = [e.title, e.message || e.detail || data?.message].filter(Boolean).join(": ")
+          || JSON.stringify(data).slice(0, 300);
+        lastError = `Kilo returned HTTP ${r.status}: ${exact}`;
+        continue;
+      }
+      const answer = data?.choices?.[0]?.message?.content;
+      if (!answer) { lastError = "Kilo returned HTTP 200 but an empty answer."; continue; }
+      return { ok: true, status: r.status, configured: true, source, answer,
+        model: data.model || m, latencyMs: Date.now() - started };
+    } catch (err) {
+      const timedOut = err?.name === "TimeoutError" || err?.name === "AbortError";
+      lastStatus = 0;
+      lastError = timedOut ? `Kilo model ${m} did not answer within 40s.`
+        : `Could not reach Kilo (${kiloBase()}): ${err?.cause?.code || err?.message || "network error"}`;
     }
-    const answer = data?.choices?.[0]?.message?.content;
-    if (!answer) return { ok: false, status: r.status, configured: true, model, latencyMs,
-      error: "Kilo returned HTTP 200 but an empty answer. Try Test again, or set model kilo-auto/free." };
-    return { ok: true, status: r.status, configured: true, answer, model: data.model || model, latencyMs };
-  } catch (err) {
-    const timedOut = err?.name === "TimeoutError" || err?.name === "AbortError";
-    return { ok: false, status: 0, configured: true, model, latencyMs: Date.now() - started,
-      error: timedOut ? "Kilo did not answer within 60s. Tap Test again."
-        : `Could not reach Kilo (${kiloBase()}): ${err?.cause?.code || err?.message || "network error"}` };
   }
+  return { ok: false, status: lastStatus, configured: true, source, model,
+    latencyMs: Date.now() - started, error: lastError };
 }
 app.get("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
   const c = kiloConfig();
-  res.json({ configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
+  res.json({ configured: true, keySaved: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
 });
 app.put("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
   const body = req.body || {};
@@ -1013,7 +1033,7 @@ app.put("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
   try { writeStore("secrets.json", stored); }
   catch { return res.status(500).json({ error: "Could not save. Try again." }); }
   const c = kiloConfig();
-  res.json({ ok: true, configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
+  res.json({ ok: true, configured: true, keySaved: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
 });
 /* Admin-only live check: sends one tiny question to Kilo with the saved
    key/model and reports the exact result. Always HTTP 200 with ok true/
@@ -1021,7 +1041,7 @@ app.put("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
    via requireRole, signed-out 401. */
 app.post("/api/admin/ai-settings/test", requireRole("admin"), async (req, res) => {
   const c = kiloConfig();
-  const r = await callKilo([{ role: "user", content: "Reply in one short sentence: what is 2+2?" }], 200);
+  const r = await callKilo([{ role: "user", content: "Reply in one short sentence: what is 2+2?" }], 800);
   res.json({ ok: r.ok, configured: r.configured, source: c.source, maskedKey: maskedKey(c.key),
     model: r.model, upstreamStatus: r.status, latencyMs: r.latencyMs ?? null,
     ...(r.ok ? { answer: String(r.answer).slice(0, 300) } : { error: r.error }) });
@@ -1041,7 +1061,7 @@ app.post("/api/ai-tutor", requireAuth, async (req, res) => {
     { role: "user", content: question },
   ]);
   if (!r.ok) {
-    if (!r.configured) return res.status(503).json({ error: "AI tutor is not set up yet. Admin: paste the Kilo API key in Admin panel -> AI Tutor, Save, then tap Test AI. Prepared topic help below still works.", configured: false });
+    if (r.status === 429) return res.status(429).json({ error: "AI tutor is busy right now (free limit for this hour). Try again in a little while, or use the prepared topic help below.", configured: true });
     const isAdminUser = req.user.role === "admin";
     return res.status(502).json({ error: isAdminUser ? r.error : "AI tutor service error. Try again shortly.", detail: r.status || undefined });
   }
