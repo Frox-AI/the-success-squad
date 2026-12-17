@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { AppState, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, AppState, Platform, Pressable, ScrollView, StyleSheet, Text as RNText, View } from 'react-native';
 import { Text } from './src/text';
 import { StatusBar } from 'expo-status-bar';
 import { useFonts } from 'expo-font';
@@ -87,7 +87,7 @@ const navItems = (staff: boolean, features: SiteFeatures): NavItem[] => ([
   { label: 'My library', icon: Library, route: { name: 'library' }, match: ['library', 'downloads'] },
   { label: 'Notes', icon: NotebookPen, route: { name: 'notes' }, match: ['notes'] },
   { label: 'Games', icon: Gamepad2, route: { name: 'games' }, match: ['games'], feature: 'games' },
-  { label: 'Tutor demo', icon: Brain, route: { name: 'tutor' }, match: ['tutor'] },
+  { label: 'AI Tutor', icon: Brain, route: { name: 'tutor' }, match: ['tutor'] },
   ...(staff
     ? [{ label: 'Admin panel', icon: ShieldCheck, route: { name: 'admin' } as Route, match: ['admin'] }]
     : []),
@@ -324,7 +324,7 @@ function Shell() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  if (!ready) return <View style={{ flex: 1, backgroundColor: '#061214' }} />;
+  if (!ready) return <LoadingScreen />;
   if (locked && pinHash) {
     return (
       <View style={{ flex: 1, backgroundColor: t.bg }}>
@@ -448,11 +448,22 @@ function Shell() {
   );
 }
 
+function LoadingScreen() {
+  return (
+    <View style={{ flex: 1, backgroundColor: '#061214', alignItems: 'center', justifyContent: 'center', padding: 24 }}>
+      <RNText style={{ color: '#E8FFF6', fontSize: 26, fontWeight: '800', textAlign: 'center' }}>The Success Squad</RNText>
+      <RNText style={{ color: '#9FC6BB', fontSize: 14, marginTop: 8, textAlign: 'center' }}>Loading… if the server is waking up this can take up to a minute.</RNText>
+      <ActivityIndicator color="#2EE6A8" size="large" style={{ marginTop: 20 }} />
+    </View>
+  );
+}
 export default function App() {
-  const [fontsLoaded] = useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     Sora_700Bold, Sora_800ExtraBold, Inter_400Regular, Inter_500Medium, Inter_600SemiBold,
   });
-  if (!fontsLoaded) return <View style={{ flex: 1, backgroundColor: '#061214' }} />;
+  const [fontTimeout, setFontTimeout] = React.useState(false);
+  React.useEffect(() => { const id = setTimeout(() => setFontTimeout(true), 3000); return () => clearTimeout(id); }, []);
+  if (!fontsLoaded && !fontError && !fontTimeout) return <LoadingScreen />;
   return (
     <SafeAreaProvider>
       <StoreProvider>
