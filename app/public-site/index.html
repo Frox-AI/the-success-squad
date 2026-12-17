@@ -1,424 +1,246 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Success Squad with Abhishek Sir — Free CBSE Classes 1–10</title>
-<meta name="description" content="Abhishek Sir's free CBSE Classes 1–10 platform: 9,069 sample papers with marking schemes, 650 books, notes for 731 chapters, 976 practice questions, live classes and six proper games.">
+<meta name="description" content="Free CBSE Classes 1-10: live classes with Abhishek Sir, 9,069 sample papers, 650 books, notes for 731 chapters. One account for website and app.">
 <link rel="icon" href="/assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#f7f3ea; --ink:#101820; --ink2:#4a5560;
-  --accent:#0b6b4f; --line:#101820;
-  --hair:rgba(16,24,32,.22); --card:#fffdf8;
-}
-*{box-sizing:border-box}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;overflow-x:hidden}
-::selection{background:var(--accent);color:#fff}
+body{background:#050914;color:#fff;font-family:Inter,Arial,Helvetica,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.serif,h1,h2,h3{font-family:Fraunces,Georgia,serif}
-.wrap{width:min(1320px,100% - 56px);margin:0 auto;position:relative;z-index:2}
-#banner{display:none;position:relative;z-index:60;text-align:center;padding:12px 18px;font-weight:700;background:var(--ink);color:var(--paper)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 36px;position:relative}
+.glow{position:absolute;right:-160px;top:40px;width:860px;height:860px;background:radial-gradient(circle,rgba(37,99,235,.32),transparent 65%);pointer-events:none}
+.glow2{position:absolute;left:-260px;top:1500px;width:720px;height:720px;background:radial-gradient(circle,rgba(37,99,235,.16),transparent 65%);pointer-events:none}
+#banner{display:none;background:#2563eb;color:#fff;text-align:center;padding:12px 20px;font-weight:700;font-size:14px;position:relative;z-index:5}
 #banner a{text-decoration:underline}
-
-/* ---------- masthead ---------- */
-.topline{border-bottom:1px solid var(--hair);font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
-.topline .wrap{display:flex;justify-content:space-between;gap:16px;padding:10px 0}
-.topline b{color:var(--accent)}
-header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:3px double var(--line)}
-.mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:18px 0 14px}
-.mast .date{font-size:13px;color:var(--ink2);line-height:1.55}
-.mast .date b{color:var(--ink)}
-.brand{display:flex;align-items:center;gap:16px;text-align:left}
-.brand img{width:58px;height:58px;border-radius:16px;border:1px solid var(--hair)}
-.brand .name{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(28px,3.4vw,44px);line-height:.98;letter-spacing:-.01em}
-.brand .name em{display:block;font-style:italic;font-weight:700;font-size:.52em;color:var(--accent);margin-top:3px}
-.mast .actions{display:flex;gap:10px;justify-content:flex-end}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border:1px solid var(--ink);border-radius:4px;font-weight:800;font-size:15px;background:transparent;transition:transform .15s,box-shadow .15s;min-height:50px;cursor:pointer;white-space:nowrap}
-.btn:hover{background:var(--ink);color:var(--paper)}
-.btn:active{opacity:.85}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.btn.primary:hover{background:var(--ink);border-color:var(--ink)}
-.btn.solid{background:var(--ink);border-color:var(--ink);color:var(--paper)}.btn.solid:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-nav.links{display:flex;gap:0;border-top:1px solid var(--hair)}
-nav.links a{flex:1;text-align:center;padding:11px 6px;font-weight:700;font-size:14.5px;border-left:1px solid var(--hair)}
-nav.links a:first-child{border-left:0}
-nav.links a:hover{background:var(--ink);color:var(--paper)}
-
-/* ---------- hero ---------- */
-.hero{position:relative;padding:64px 0 0}
-.hero .wash{display:none}
-
-
-
-
-.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:start;padding-bottom:56px}
-.issue{font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px}
-.issue::after{content:"";flex:1;height:1px;background:var(--hair)}
-.hero h1{font-size:clamp(46px,5.4vw,80px);font-weight:900;line-height:1.02;letter-spacing:-.015em;margin:26px 0 26px}
-.hero h1 em{font-style:italic;color:var(--accent)}
-.hero h1 .u{box-shadow:inset 0 -.32em 0 rgba(11,107,79,.22)}
-.lede{font-size:19px;line-height:1.68;color:var(--ink2);max-width:600px;margin:0 0 34px}
-.lede b{color:var(--ink)}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.facts{margin:30px 0 0;padding:18px 0 0;border-top:1px solid var(--hair);display:flex;gap:28px;flex-wrap:wrap;font-size:14px;font-weight:700;color:var(--ink2)}
-.facts span::before{content:"— ";color:var(--accent);font-weight:900}
-
-/* library index card: liquid glass over the wash */
-.card{background:var(--card);border:1px solid var(--hair);border-radius:6px;padding:30px 32px 26px}
-.card h2{font-size:15px;font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px}
-.card h2 span{color:var(--accent);letter-spacing:0;text-transform:none;font-size:13px}
-.card .row{display:flex;align-items:baseline;gap:10px;padding:15px 0;border-bottom:1px solid var(--hair)}
-.card .row:last-of-type{border-bottom:0}
-.card .row b{font-family:Fraunces,Georgia,serif;font-size:34px;font-weight:900;line-height:1;min-width:118px}
-.card .row .dots{flex:1;border-bottom:2px dotted rgba(21,33,28,.4);transform:translateY(-5px)}
-.card .row span{font-weight:700;font-size:14.5px;text-align:right;color:var(--ink2)}
-.card .row span b{font-family:Inter,system-ui,sans-serif;font-size:14.5px;min-width:0;color:var(--ink)}
-.card .live{display:flex;gap:14px;align-items:center;margin-top:18px;padding:16px 18px;border-radius:12px;background:var(--ink);color:var(--paper)}
-.card .live .rec{width:12px;height:12px;border-radius:50%;background:var(--accent);flex:none;animation:pulse 1.6s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(11,107,79,.55)}70%{box-shadow:0 0 0 10px rgba(11,107,79,0)}100%{box-shadow:0 0 0 0 rgba(255,90,60,0)}}
-.card .live b{display:block;font-size:15.5px}
-.card .live span{font-size:13.5px;color:#c9d4ce}
-
-/* stats ruled table */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--ink);border-bottom:1px solid var(--ink)}
-.stat{padding:26px 28px 22px;border-left:1px solid var(--hair)}
-.stat:first-child{border-left:0;padding-left:0}
-.stat b{font-family:Fraunces,Georgia,serif;font-size:clamp(40px,4vw,58px);font-weight:900;line-height:1;display:block}
-.stat:nth-child(2) b{color:var(--accent)} .stat:nth-child(3) b{color:var(--accent)}
-.stat span{display:block;margin-top:8px;font-weight:700;font-size:14px;color:var(--ink2)}
-.live-note{font-size:13.5px;color:var(--ink2);margin:14px 0 0;font-style:italic}
-
-/* ticker */
-.ticker{margin-top:56px;background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;padding:13px 0;}
-.ticker .track{display:inline-block;animation:scroll 30s linear infinite;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:18px}
-.ticker span{margin:0 22px}.ticker i{font-style:normal;color:var(--paper);opacity:.55}
-@keyframes scroll{to{transform:translateX(-50%)}}
-
-/* ---------- sections ---------- */
-section{padding:88px 0 0}
-.sec-head{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:22px;margin-bottom:0}
-.sec-head .no{font-family:Fraunces,Georgia,serif;font-size:74px;font-weight:900;line-height:.85;color:transparent;-webkit-text-stroke:2px var(--accent)}
-.sec-head h2{font-size:clamp(36px,4.4vw,58px);font-weight:900;line-height:1.02;margin:0}
-.sec-head h2 em{font-style:italic;color:var(--accent)}
-.sec-head p{grid-column:2;color:var(--ink2);font-size:17px;line-height:1.65;margin:0;max-width:720px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;position:relative;z-index:2;gap:16px}
+.logo{font-weight:900;font-size:19px;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:9px}
+.logo span{color:#60a5fa}
+.logo small{display:block;font-size:11px;color:#8fa1bd;font-weight:700;letter-spacing:.04em}
+.links{display:flex;gap:32px;font-size:14px;color:#aebbd2;font-weight:600}
+.links a:hover{color:#fff}
+.btn{background:#2563eb;color:#fff;padding:13px 26px;border-radius:999px;font-weight:800;font-size:14px;display:inline-block;border:1px solid #2563eb;transition:.2s}
+.btn:hover{background:#1d4ed8}
+.ghost{border:1px solid #2b3a57;padding:13px 26px;border-radius:999px;font-weight:700;font-size:14px;display:inline-block;color:#fff;transition:.2s}
+.ghost:hover{border-color:#2563eb;color:#93c5fd}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:58px 0 64px;position:relative;z-index:2}
+.badge{display:inline-block;border:1px solid #2b3a57;color:#93c5fd;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:700;background:rgba(37,99,235,.08)}
+h1{font-size:clamp(48px,6vw,84px);line-height:1.02;letter-spacing:-.03em;font-weight:900;margin:28px 0 22px}
+h1 span{color:#60a5fa}
+.sub{color:#a7b4ca;font-size:18px;line-height:1.65;max-width:560px}
+.sub b{color:#fff}
+.cta{display:flex;gap:14px;margin:36px 0 18px;flex-wrap:wrap}
+.note{color:#71809c;font-size:13px}
+.phone{position:relative;display:flex;justify-content:center}
+.phone img{width:min(430px,100%);height:660px;object-fit:cover;border-radius:34px;display:block;border:1px solid #22314f}
+.float{position:absolute;background:#0b1428;border:1px solid #22314f;border-radius:16px;padding:15px 19px;box-shadow:0 24px 50px rgba(0,0,0,.5);animation:bob 5s ease-in-out infinite}
+.float b{font-size:22px}.float p{color:#93a5c2;font-size:12px;margin-top:2px}
+.f1{left:0;top:90px}.f2{right:0;bottom:110px;animation-delay:2.5s}.f2 b{color:#60a5fa}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #1d2a45;border-radius:20px;background:#081020;margin-bottom:14px;position:relative;z-index:2}
+.stat{padding:30px 20px;text-align:center;border-right:1px solid #1d2a45}.stat:last-child{border:0}
+.stat b{font-size:38px;letter-spacing:-.02em}.stat p{color:#8fa1bd;font-size:13px;margin-top:5px}
+.live-note{color:#5f708e;font-size:12px;text-align:center;margin-bottom:84px;position:relative;z-index:2}
+section{padding:0 0 88px;position:relative;z-index:2}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head .kicker{color:#60a5fa;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.sec-head h2{font-size:clamp(34px,4.4vw,52px);letter-spacing:-.025em;line-height:1.08;font-weight:900}
+.sec-head h2 span{color:#60a5fa}
+.sec-head p{color:#9db0cc;font-size:16px;line-height:1.65;margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#081020;border:1px solid #1d2a45;border-radius:20px;padding:30px;transition:.2s}
+.card:hover{border-color:#2563eb;transform:translateY(-3px)}
+.card .num{color:#2563eb;font-weight:900;font-size:14px;margin-bottom:18px}
+.card h3{font-size:20px;margin-bottom:11px;letter-spacing:-.01em}
+.card p{color:#9db0cc;line-height:1.65;font-size:15px}
+.card .tag{display:inline-block;margin-top:18px;border:1px solid #26365a;color:#93c5fd;border-radius:999px;padding:7px 14px;font-size:12px;font-weight:800}
+.gamechips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.gamechips span{border:1px solid #26365a;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:#c7d5ec}
+.classpick{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.classgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.classbtn{background:#081020;border:1px solid #1d2a45;color:#fff;border-radius:16px;padding:20px 6px;font-size:26px;font-weight:900;cursor:pointer;font-family:inherit;transition:.15s}
+.classbtn small{display:block;font-size:11px;color:#8fa1bd;font-weight:700;margin-top:3px;letter-spacing:.06em}
+.classbtn:hover{border-color:#2563eb}
+.classbtn.on{background:#2563eb;border-color:#2563eb}
+.classbtn.on small{color:#bfdbfe}
+.classpanel{background:#081020;border:1px solid #1d2a45;border-radius:20px;padding:32px}
+.classpanel h3{font-size:30px;letter-spacing:-.02em;margin-bottom:12px}
+.classpanel p{color:#9db0cc;line-height:1.65;font-size:15px;margin-bottom:20px}
+.subjects{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.subjects span{border:1px solid #26365a;border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700;color:#c7d5ec}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:#081020;border:1px solid #1d2a45;border-radius:20px;padding:32px}
+.step .n{font-size:44px;font-weight:900;color:#2563eb;letter-spacing:-.03em}
+.step h3{font-size:20px;margin:16px 0 10px}
+.step p{color:#9db0cc;line-height:1.65;font-size:15px}
+.teacher{border:1px solid #1d2a45;background:linear-gradient(135deg,#0a1730,#081020 60%);border-radius:28px;padding:52px;margin-bottom:88px;position:relative;z-index:2}
+.teacher-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.teacher blockquote{font-size:clamp(30px,3.6vw,44px);font-weight:900;letter-spacing:-.025em;line-height:1.15}
+.teacher blockquote span{color:#60a5fa}
+.teacher p{color:#9db0cc;line-height:1.7;font-size:16px;margin:20px 0 30px}
+.teacher ul{list-style:none}
+.teacher li{border-top:1px solid #1d2a45;padding:18px 0;font-weight:800;font-size:16px}
+.teacher li span{display:block;color:#8fa1bd;font-weight:500;font-size:14px;line-height:1.55;margin-top:5px}
+.faq details{background:#081020;border:1px solid #1d2a45;border-radius:16px;padding:22px 26px;margin-bottom:12px}
+.faq summary{font-weight:800;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#60a5fa;font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:#9db0cc;line-height:1.7;font-size:15px;margin-top:14px}
+.download{border:1px solid #1d2a45;background:linear-gradient(135deg,#0a1730,#081020 60%);border-radius:28px;padding:52px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;margin-bottom:88px;position:relative;z-index:2}
+.download h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.1;font-weight:900}
+.download h2 span{color:#60a5fa}
+.download p{color:#9db0cc;line-height:1.7;font-size:16px;margin:18px 0 6px}
+.download .icon{width:190px;height:190px;border-radius:42px;justify-self:center;border:1px solid #22314f;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+footer{border-top:1px solid #16233d;padding:52px 0 36px;position:relative;z-index:2}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.foot p{color:#8fa1bd;font-size:14px;line-height:1.65;margin-top:16px;max-width:340px}
+.foot h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#5f708e;margin-bottom:16px}
+.foot a.col{display:block;color:#aebbd2;font-size:14px;font-weight:600;padding:6px 0}
+.foot a.col:hover{color:#fff}
+.copy{border-top:1px solid #16233d;padding-top:24px;color:#5f708e;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-
-/* features: numbered index rows */
-.index{border-bottom:1px solid var(--ink)}
-.index article{display:grid;grid-template-columns:76px 1fr 1.15fr auto;gap:28px;align-items:center;padding:30px 14px;border-top:1px solid var(--hair);transition:background .2s}
-.index article:first-child{border-top:0}
-.index article:hover{background:var(--card)}
-.index .n{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:900;color:var(--accent)}
-.index h3{font-size:27px;font-weight:700;margin:0;line-height:1.12}
-.index p{color:var(--ink2);line-height:1.65;margin:0;font-size:15.5px}
-.index .tag{font-weight:800;font-size:13px;border:1px solid var(--hair);border-radius:999px;padding:7px 15px;white-space:nowrap;background:var(--card)}
-.gamechips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.gamechips span{padding:5px 12px;border:1px solid var(--hair);border-radius:999px;font-size:12.5px;font-weight:700;background:transparent}
-
-/* classes */
-.classpick{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;padding-top:44px;align-items:start}
-.classgrid{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ink);background:var(--card)}
-.classbtn{padding:26px 6px 20px;border:0;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);background:transparent;color:var(--ink);font-family:Fraunces,Georgia,serif;font-weight:900;font-size:34px;cursor:pointer;transition:background .15s,color .15s}
-.classbtn:nth-child(5n){border-right:0}.classbtn:nth-child(n+6){border-bottom:0}
-.classbtn small{display:block;font-family:Inter,system-ui,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
-.classbtn:hover{background:rgba(11,107,79,.08)}
-.classbtn.on{background:var(--accent);color:#fff}.classbtn.on small{color:#c9d4ce}
-.classpanel{background:var(--card);border:1px solid var(--hair);border-radius:6px;padding:34px 36px}
-.classpanel h3{font-size:40px;font-weight:900;margin:0 0 10px}
-.classpanel>p{color:var(--ink2);line-height:1.68;margin:0 0 22px;font-size:16px}
-.subjects{display:flex;flex-wrap:wrap;gap:9px}
-.subjects span{padding:9px 16px;border:1px solid var(--hair);border-radius:999px;font-weight:700;font-size:14px;background:rgba(255,255,255,.6)}
-.classpanel .btn{margin-top:26px}
-
-/* how it works: three ruled columns */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--ink)}
-.step{padding:36px 32px 38px 0;border-left:1px solid var(--hair);padding-left:32px}
-.step:first-child{border-left:0;padding-left:0}
-.step .n{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:700;font-size:21px;color:var(--accent)}
-.step h3{font-size:26px;font-weight:700;margin:14px 0 11px}
-.step p{color:var(--ink2);line-height:1.68;margin:0;font-size:15.5px}
-
-/* teacher band */
-.teacher{margin-top:88px;position:relative;border-radius:6px;overflow:hidden;background:var(--ink);color:var(--paper);padding:64px}
-.teacher .wash{display:none}
-
-
-.teacher-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.teacher blockquote{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,3.6vw,46px);font-weight:700;line-height:1.18;margin:0 0 24px}
-.teacher blockquote em{color:#8fd8bd}
-.teacher p{color:#c9d4ce;line-height:1.7;font-size:16.5px;margin:0 0 30px;max-width:560px}
-.teacher .btn{border-color:var(--paper)}
-.teacher .btn.primary{background:var(--paper);border-color:var(--paper);color:var(--ink)}.teacher .btn.primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-.teacher ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.teacher li{border-top:1px solid rgba(247,243,234,.28);padding:20px 2px;font-weight:800;font-size:16px}
-.teacher li span{display:block;color:#c9d4ce;font-weight:500;font-size:14.5px;margin-top:5px;line-height:1.6}
-
-/* faq */
-.faq{border-bottom:1px solid var(--ink)}
-details{border-top:1px solid var(--hair)}
-details:first-child{border-top:0}
-summary{padding:24px 6px;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:Inter,system-ui,sans-serif;font-weight:800;color:var(--accent);font-size:28px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{padding:0 6px 26px;margin:0;color:var(--ink2);line-height:1.72;max-width:820px;font-size:16px}
-
-/* download */
-.download{margin-top:88px;border:1px solid var(--ink);background:var(--card);padding:58px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.download h2{font-size:clamp(36px,4.2vw,56px);font-weight:900;line-height:1.02;margin:0 0 18px}
-.download h2 em{font-style:italic;color:var(--accent)}
-.download p{color:var(--ink2);font-size:17px;line-height:1.68;margin:0 0 30px;max-width:560px}
-.download .note{font-size:14px;font-weight:700;color:var(--ink2);margin:20px 0 0}
-.download .orb{justify-self:center;width:min(230px,60vw);border-radius:18%;border:1px solid var(--hair)}
-
-/* owner custom sections */
-#custom-sections section{padding-top:72px}
-#custom-sections .sec-head{grid-template-columns:1fr}
-#custom-sections .sec-head p{grid-column:1}
-
-/* footer */
-footer{margin-top:96px;background:var(--ink);color:var(--paper);padding:60px 0 38px}
-.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px}
-.foot .brand .name{color:var(--paper)}.foot .brand .name em{color:#8fd8bd}
-.foot .brand img{border-color:var(--paper);box-shadow:none}
-.foot p{color:#b9c6bf;line-height:1.68;max-width:380px;margin:20px 0 0}
-.foot h4{font-family:Fraunces,Georgia,serif;font-size:19px;margin:0 0 16px}
-.foot a.col{display:block;color:#b9c6bf;margin-bottom:12px}
-.foot a.col:hover{color:#8fd8bd}
-.copy{margin-top:46px;padding-top:22px;border-top:1px solid rgba(246,241,231,.25);color:#93a69d;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-@media(max-width:1020px){
-  .hero-grid,.classpick,.teacher-grid,.download{grid-template-columns:minmax(0,1fr)}
-  .mast{grid-template-columns:1fr auto}.mast .date{display:none}
-  .index article{grid-template-columns:56px 1fr auto}.index p{grid-column:2/4}
-  .steps{grid-template-columns:1fr}
-  .step{border-left:0;padding-left:0;border-top:1px solid var(--hair)}
-  .step:first-child{border-top:0}
-  .foot{grid-template-columns:1fr 1fr}
-  .teacher,.download{padding:38px 26px;margin-top:64px}
-}
-@media(max-width:680px){
-  .wrap{width:calc(100% - 36px)}
-  .topline .wrap{font-size:10.5px}
-  .mast{padding:14px 0 12px;gap:10px}
-  .brand{gap:10px}.brand img{width:42px;height:42px;border-radius:12px;box-shadow:none}
-  .brand .name{font-size:18.5px}
-  .mast .actions{gap:7px}.mast .btn{padding:8px 11px;font-size:12.5px;min-height:40px;box-shadow:none}
-  nav.links a{font-size:12.5px;padding:10px 2px}
-  nav.links a:nth-child(3){display:none}
-  .hero{padding-top:42px}.hero-grid{gap:42px;padding-bottom:44px}
-  .hero h1{font-size:44px}.lede{font-size:17px}
-  .card{padding:24px 22px}.card .row b{font-size:27px;min-width:92px}
-  .stats{grid-template-columns:1fr 1fr}
-  .stat{padding:20px 18px 16px}.stat:nth-child(odd){border-left:0;padding-left:0}
-  .stat:nth-child(n+3){border-top:1px solid var(--hair)}
-  section{padding-top:64px}
-  .sec-head{gap:18px}.sec-head .no{font-size:48px}
-  .index article{grid-template-columns:44px 1fr;gap:14px 16px;padding:24px 4px}
-  .index h3{font-size:23px}.index p{grid-column:2}.index .tag{grid-column:2;justify-self:start}
-  .classgrid{box-shadow:none}.classbtn{font-size:26px;padding:20px 2px 15px}
-  .classpanel{padding:26px 24px}.classpanel h3{font-size:32px}
-  .teacher,.download{padding:38px 26px;margin-top:64px}
-  .foot{grid-template-columns:1fr;gap:34px}
-  .cta .btn{flex:1}
-}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
-</style>
-</head>
+@media(max-width:960px){.links{display:none}.cards,.steps{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+.wrap{padding:0 20px}
+.hero{grid-template-columns:1fr;padding:42px 0 50px;gap:44px}
+.phone img{height:520px}
+.strip{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid #1d2a45;padding:24px 12px}.stat b{font-size:30px}
+.cards,.steps,.classpick,.teacher-grid,.download{grid-template-columns:1fr}
+.classgrid{grid-template-columns:repeat(5,1fr)}
+.teacher,.download{padding:34px 26px}
+.f1{left:4px;top:64px}.f2{right:4px;bottom:80px}
+nav .ghost{display:none}
+.download .icon{width:140px;height:140px}
+}
+</style></head>
 <body>
 <div id="banner"></div>
+<div class="wrap"><div class="glow"></div><div class="glow2"></div>
+<nav>
+  <a class="logo" href="/"><img src="/assets/icon.png" alt="Success Squad logo"><span style="color:#fff">Success<span>Squad</span><small>WITH ABHISHEK SIR</small></span></a>
+  <div class="links"><a href="#features">Features</a><a href="#classes">Classes</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+  <div style="display:flex;gap:10px;align-items:center"><a class="ghost" href="/app/">Log in</a><a class="btn" href="/app/">Sign up free</a></div>
+</nav>
 
-<div class="topline"><div class="wrap">
-  <span>CBSE · Classes 1–10 · English medium</span>
-  <span><b>Free</b> for every student</span>
-</div></div>
+<header class="hero">
+  <div>
+    <span class="badge">CBSE Classes 1–10 · 100% free</span>
+    <h1>Learn anytime.<br>From <span>your phone.</span></h1>
+    <p class="sub">Live classes with Abhishek Sir, <b><span data-count="papers">9,069</span> sample papers</b>, <b><span data-count="books">650</span> books</b> and notes for <b><span data-count="chapters">731</span> chapters</b>. One account for the website and the app.</p>
+    <div class="cta"><a class="btn" href="#download">Download the app</a><a class="ghost" href="/app/">Open in browser</a></div>
+    <p class="note">No card. No paid plan. No locked chapters.</p>
+  </div>
+  <div class="phone">
+    <img src="/assets/phone.webp" alt="Student holding a phone with the Success Squad app">
+    <div class="float f1"><b data-count="papers">9,069</b><p>Sample papers</p></div>
+    <div class="float f2"><b>● LIVE</b><p>Class with Abhishek Sir</p></div>
+  </div>
+</header>
 
-<header><div class="wrap">
-  <div class="mast">
-    <div class="date"><b>9,069 papers</b> with marking schemes<br>650 books · 731 chapters</div>
-    <a class="brand" href="/"><img src="/assets/icon.png" alt="Success Squad logo"><span class="name">The Success Squad<em>with Abhishek Sir</em></span></a>
-    <div class="actions">
-      <a class="btn" href="/app/">Log in</a>
-      <a class="btn primary" href="/app/">Sign up free</a>
+<div class="strip">
+  <div class="stat"><b data-count="questions">976</b><p>Practice questions</p></div>
+  <div class="stat"><b data-count="papers">9,069</b><p>Sample papers</p></div>
+  <div class="stat"><b data-count="books">650</b><p>Books · 10 per subject</p></div>
+  <div class="stat"><b data-count="chapters">731</b><p>Chapters with notes</p></div>
+</div>
+<p class="live-note" id="live-note">Counts load live from the server.</p>
+
+<section id="features">
+  <div class="sec-head reveal"><div class="kicker">What students get</div>
+  <h2>Everything a CBSE student needs. <span>Nothing locked.</span></h2>
+  <p>Papers to practise on, a teacher on screen, notes for revision, and proper games after homework.</p></div>
+  <div class="cards">
+    <article class="card reveal"><div class="num">01</div><h3>Papers and books, read inside the app</h3><p><span data-count="papers">9,069</span> CBSE sample and previous-year papers open as real pages in the app, marking scheme attached. The book shelf holds 10 books for every subject in every class, <span data-count="books">650</span> in total.</p><span class="tag"><span data-count="papers">9,069</span> papers</span></article>
+    <article class="card reveal"><div class="num">02</div><h3>Live classes with Abhishek Sir</h3><p>Sir teaches on a big video screen. Students watch, ask doubts in the live chat and send reactions. Attendance records itself.</p><span class="tag">In-app classroom</span></article>
+    <article class="card reveal"><div class="num">03</div><h3>Notes and flashcards for <span data-count="chapters">731</span> chapters</h3><p>Every chapter carries summary notes, key points and the exam traps students fall into, plus 2,924 flashcards. Download a chapter pack and revise with no signal.</p><span class="tag">2,924 flashcards</span></article>
+    <article class="card reveal"><div class="num">04</div><h3>Six proper games</h3><p>Chess against an engine, Sudoku, 2048, Quiz Battle, Speed Maths and Word Builder. Real rules, real scores on the leaderboard.</p><div class="gamechips"><span>Chess</span><span>Sudoku</span><span>2048</span><span>Quiz Battle</span><span>Speed Maths</span><span>Word Builder</span></div></article>
+    <article class="card reveal"><div class="num">05</div><h3>A community teachers moderate</h3><p>Students ask doubts and vote in polls. Teachers moderate every post. No private messages, and anything can be reported.</p><span class="tag">Moderated</span></article>
+    <article class="card reveal"><div class="num">06</div><h3>Mock tests that find weak chapters</h3><p>A mock test scores you chapter by chapter. Revision then targets the chapters where marks leaked, with an exam countdown, badges and certificates.</p><span class="tag">Weak-topic revision</span></article>
+  </div>
+</section>
+
+<section id="classes">
+  <div class="sec-head reveal"><div class="kicker">Classes 1–10</div>
+  <h2>Start with <span>your class</span></h2>
+  <p>65 subject slots across Classes 1–10, matched to the NCERT curriculum. Tap a class to see its subjects.</p></div>
+  <div class="classpick reveal">
+    <div class="classgrid" id="classgrid" aria-label="Choose class"></div>
+    <div class="classpanel">
+      <h3 id="cp-title">Class 10</h3>
+      <p id="cp-text"></p>
+      <div class="subjects" id="cp-subjects"></div>
+      <a class="btn" href="/app/">Start Class <span id="cp-num">10</span> free →</a>
     </div>
   </div>
-  <nav class="links" aria-label="Website">
-    <a href="#features">What students get</a><a href="#classes">Classes 1–10</a><a href="#how">How it works</a><a href="#download">Android app</a><a href="#faq">Questions</a>
-  </nav>
-</div></header>
+</section>
 
-<main>
-  <!-- HERO -->
-  <div class="hero">
-    <div class="wash" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="wrap hero-grid">
-      <div>
-        <div class="issue">Abhishek Sir's class, open to every CBSE student</div>
-        <h1><span data-count="papers">9,069</span> papers. <em>650 books.</em> A teacher who <span class="u">shows up live.</span></h1>
-        <p class="lede">Abhishek Sir built The Success Squad for his CBSE Classes 1–10 students. Sample and previous-year papers with marking schemes, <b>10 books for every subject in every class</b>, notes and flashcards for all 731 chapters, and live classes inside the app. Students pay nothing. There is no paid tier.</p>
-        <div class="cta">
-          <a class="btn primary" href="/app/">Open the app →</a>
-          <a class="btn solid" href="#download">Download Android app</a>
-        </div>
-        <p class="facts"><span>One account on website, web app and Android</span><span>No card</span><span>Login required, so the community stays safe</span></p>
-      </div>
-      <div class="card" aria-label="Library counts">
-        <h2>The library, counted <span>live from the server</span></h2>
-        <div class="row"><b data-count="papers">9,069</b><span class="dots"></span><span>sample &amp; previous-year papers<br>with <b>marking schemes</b></span></div>
-        <div class="row"><b data-count="books">650</b><span class="dots"></span><span>books, <b>10 per subject</b><br>in every class</span></div>
-        <div class="row"><b data-count="chapters">731</b><span class="dots"></span><span>chapters, each with notes,<br>exam traps &amp; <b>flashcards</b></span></div>
-        <div class="row"><b data-count="questions">976</b><span class="dots"></span><span>practice questions<br>across <b>65 subject slots</b></span></div>
-        <div class="live"><span class="rec"></span><div><b>Live class with Abhishek Sir</b><span>Big video, student chat beside it, attendance recorded.</span></div></div>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="stats reveal">
-        <div class="stat"><b data-count="questions">976</b><span>Practice questions</span></div>
-        <div class="stat"><b data-count="papers">9,069</b><span>Sample papers</span></div>
-        <div class="stat"><b data-count="books">650</b><span>Books · 10 per subject</span></div>
-        <div class="stat"><b data-count="chapters">731</b><span>Chapters with notes</span></div>
-      </div>
-      <p class="live-note" id="live-note">Counts load live from the server.</p>
-    </div>
-    <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+<section id="how">
+  <div class="sec-head reveal"><div class="kicker">How it works</div>
+  <h2>Studying within <span>a minute</span></h2>
+  <p>One free account works on this website, the web app and Android.</p></div>
+  <div class="steps">
+    <div class="step reveal"><div class="n">1</div><h3>Make the free account</h3><p>Sign up with email in the app. The same login opens the website, the web app and the Android app.</p></div>
+    <div class="step reveal"><div class="n">2</div><h3>Choose your class</h3><p>You see your class only: its subjects, chapters, books, papers and questions. Nothing from Class 3 distracting a Class 10 student.</p></div>
+    <div class="step reveal"><div class="n">3</div><h3>Learn and practise</h3><p>Watch the channel videos, join Sir's live class, answer the daily questions and climb the leaderboard.</p></div>
   </div>
+</section>
 
-  <div class="wrap">
-  <!-- FEATURES -->
-  <section id="features">
-    <div class="sec-head reveal">
-      <div class="no">01</div>
-      <h2>What a student <em>gets</em></h2>
-      <p>Six things, each with a job. Papers to practise on, a teacher on screen, notes for revision, and games worth playing after homework.</p>
-    </div>
-    <div class="index">
-      <article class="reveal">
-        <div class="n">01</div><h3>Papers and books, read inside the app</h3>
-        <p>9,069 CBSE sample and previous-year papers open as real pages in the app, marking scheme attached. The book shelf holds 10 books for every subject in every class, 650 in total.</p>
-        <span class="tag" data-count-label="papers">9,069 papers</span>
-      </article>
-      <article class="reveal">
-        <div class="n">02</div><h3>Live classes with Abhishek Sir</h3>
-        <p>Sir teaches on a big video screen. Students watch, ask in the live chat and send reactions. Attendance records itself, so nobody fills a register.</p>
-        <span class="tag">In-app classroom</span>
-      </article>
-      <article class="reveal">
-        <div class="n">03</div><h3>Notes and flashcards for 731 chapters</h3>
-        <p>Every chapter carries summary notes, key points and the exam traps students fall into, plus 2,924 flashcards. Download a chapter pack and revise on a bus with no signal.</p>
-        <span class="tag">2,924 flashcards</span>
-      </article>
-      <article class="reveal">
-        <div class="n">04</div><h3>Six proper games</h3>
-        <p>Chess against an engine, Sudoku, 2048, Quiz Battle, Speed Maths and Word Builder. Real rules, real opponents, real scores on the leaderboard.</p>
-        <div class="gamechips"><span>Chess</span><span>Sudoku</span><span>2048</span><span>Quiz Battle</span><span>Speed Maths</span><span>Word Builder</span></div>
-      </article>
-      <article class="reveal">
-        <div class="n">05</div><h3>A community teachers moderate</h3>
-        <p>Students ask doubts and vote in polls. Teachers moderate every post. There are no private messages, and anything can be reported.</p>
-        <span class="tag">Moderated</span>
-      </article>
-      <article class="reveal">
-        <div class="n">06</div><h3>Mock tests that point at weak chapters</h3>
-        <p>A mock test scores you chapter by chapter. Revision then targets the chapters where marks leaked, with an exam countdown, badges and certificates along the way.</p>
-        <span class="tag">Weak-topic revision</span>
-      </article>
-    </div>
-  </section>
-
-  <!-- CLASSES -->
-  <section id="classes">
-    <div class="sec-head reveal">
-      <div class="no">02</div>
-      <h2>Pick <em>your class</em></h2>
-      <p>65 subject slots across Classes 1–10, matched to the NCERT curriculum. Tap a class to see its subjects.</p>
-    </div>
-    <div class="classpick reveal">
-      <div class="classgrid" id="classgrid" role="tablist" aria-label="Choose class"></div>
-      <div class="classpanel">
-        <h3 id="cp-title">Class 10</h3>
-        <p id="cp-text"></p>
-        <div class="subjects" id="cp-subjects"></div>
-        <a class="btn primary" href="/app/">Start Class <span id="cp-num">10</span> free →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section id="how">
-    <div class="sec-head reveal">
-      <div class="no">03</div>
-      <h2>Studying within <em>a minute</em></h2>
-      <p>One free account works on this website, the web app and Android.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><span class="n">First,</span><h3>Make the free account</h3><p>Sign up with email in the app. The same login opens the website, the web app and the Android app.</p></div>
-      <div class="step reveal"><span class="n">Then,</span><h3>Choose your class</h3><p>You see your class only: its subjects, chapters, books, papers and questions. Nothing from Class 3 distracting a Class 10 student.</p></div>
-      <div class="step reveal"><span class="n">Every day,</span><h3>Learn and practise</h3><p>Watch the channel videos, join Sir's live class, answer the daily questions and climb the leaderboard.</p></div>
-    </div>
-  </section>
-
-  <!-- TEACHER -->
-  <div class="teacher reveal">
-    <div class="wash" aria-hidden="true"><i></i><i></i></div>
-    <div class="teacher-grid">
-      <div>
-        <blockquote>Coaching fees shut out good students. <em>This class charges none.</em></blockquote>
-        <p>Abhishek Sir teaches CBSE students who cannot all pay for coaching, so his live classes, papers, books and notes sit here at no cost. A student with a phone and an email address has everything his classroom has.</p>
-        <a class="btn primary" href="/app/">Join Abhishek Sir's class →</a>
-      </div>
-      <ul>
-        <li>Board-year ready<span>Previous-year papers, marking schemes and mock tests for Classes 9–10.</span></li>
-        <li>Safe by design<span>Login required, teacher-moderated community, no private messages.</span></li>
-        <li>Works offline<span>Downloadable chapter packs for study without internet.</span></li>
-      </ul>
-    </div>
-  </div>
-
-  <div id="custom-sections"></div>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="sec-head reveal">
-      <div class="no">04</div>
-      <h2>Parents ask <em>these first</em></h2>
-      <p>Straight answers, before you make the account.</p>
-    </div>
-    <div class="faq reveal">
-      <details><summary>Is it really free?</summary><p>Yes. Papers, books, live classes, community and games are open to every student, with no paid locks and no card. There is no paid tier.</p></details>
-      <details><summary>Which classes and subjects?</summary><p>CBSE Classes 1–10, English medium: Mathematics, English, Science, Social Science, EVS, Computer/IT, Art and Physical Education, matched to the NCERT curriculum.</p></details>
-      <details><summary>Website or app, which do I use?</summary><p>Read this website to see what is inside. Study in the app, on web or Android. One account works on both.</p></details>
-      <details><summary>Is the community safe for students?</summary><p>Login is required, teachers moderate, there are no private messages, and anything can be reported. No public personal information for minors.</p></details>
-    </div>
-  </section>
-
-  <!-- DOWNLOAD -->
-  <div class="download reveal" id="download">
+<div class="teacher reveal">
+  <div class="teacher-grid">
     <div>
-      <h2>Take the class <em>on your phone</em></h2>
-      <p>The Android app uses the same account as this website. When a new version ships, the app shows an update popup with the download link, so students never hunt for it.</p>
-      <div class="cta">
-        <a class="btn solid" id="apk-btn" data-apk-download href="https://muse.ai/files/1525404043983525/1873170540605937/r9lpwkseccbnloi9vaauu6v4/the-success-squad.apk">Download APK</a>
-        <a class="btn primary" href="/app/">Open web app</a>
-      </div>
-      <p class="note" id="apk-note">Latest Android release, or open the web app and tap “Install app”.</p>
+      <blockquote>Coaching fees shut out good students. <span>This class charges none.</span></blockquote>
+      <p>Abhishek Sir teaches CBSE students who cannot all pay for coaching, so his live classes, papers, books and notes sit here at no cost. A student with a phone and an email address has everything his classroom has.</p>
+      <a class="btn" href="/app/">Join Abhishek Sir's class →</a>
     </div>
-    <img class="orb" src="/assets/icon.png" alt="The Success Squad app icon">
+    <ul>
+      <li>Board-year ready<span>Previous-year papers, marking schemes and mock tests for Classes 9–10.</span></li>
+      <li>Safe by design<span>Login required, teacher-moderated community, no private messages.</span></li>
+      <li>Works offline<span>Downloadable chapter packs for study without internet.</span></li>
+    </ul>
   </div>
+</div>
+
+<div id="custom-sections"></div>
+
+<section id="faq">
+  <div class="sec-head reveal"><div class="kicker">FAQ</div>
+  <h2>Parents ask <span>these first</span></h2>
+  <p>Straight answers, before you make the account.</p></div>
+  <div class="faq reveal">
+    <details><summary>Is it really free?</summary><p>Yes. Papers, books, live classes, community and games are open to every student, with no paid locks and no card. There is no paid tier.</p></details>
+    <details><summary>Which classes and subjects?</summary><p>CBSE Classes 1–10, English medium: Mathematics, English, Science, Social Science, EVS, Computer/IT, Art and Physical Education, matched to the NCERT curriculum.</p></details>
+    <details><summary>Website or app, which do I use?</summary><p>Read this website to see what is inside. Study in the app, on web or Android. One account works on both.</p></details>
+    <details><summary>Is the community safe for students?</summary><p>Login is required, teachers moderate, there are no private messages, and anything can be reported. No public personal information for minors.</p></details>
+    <details><summary>How do app updates work?</summary><p>When a new Android version ships, the app shows an update popup with the download link. Students never hunt for the new version.</p></details>
   </div>
-</main>
+</section>
+
+<div class="download reveal" id="download">
+  <div>
+    <h2>Take the class <span>on your phone</span></h2>
+    <p>The Android app uses the same account as this website. When a new version ships, the app shows an update popup with the download link.</p>
+    <div class="cta">
+      <a class="btn" id="apk-btn" data-apk-download href="https://muse.ai/files/1525404043983525/29837571495868765/aiheo1kb81lmmvscul48q4al/the-success-squad-v1.0.2.apk">Download APK</a>
+      <a class="ghost" href="/app/">Open web app</a>
+    </div>
+    <p class="note" id="apk-note">Latest Android release, or open the web app and tap “Install app”.</p>
+  </div>
+  <img class="icon" src="/assets/icon.png" alt="The Success Squad app icon">
+</div>
+</div>
 
 <footer><div class="wrap">
   <div class="foot">
     <div>
-      <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span class="name">The Success Squad<em>with Abhishek Sir</em></span></a>
-      <p>Free CBSE Classes 1–10: 9,069 papers, 650 books, notes for 731 chapters, live classes with Abhishek Sir.</p>
+      <a class="logo" href="/"><img src="/assets/icon.png" alt=""><span style="color:#fff">Success<span>Squad</span><small>WITH ABHISHEK SIR</small></span></a>
+      <p>Free CBSE Classes 1–10: <span data-count="papers">9,069</span> papers, <span data-count="books">650</span> books, notes for <span data-count="chapters">731</span> chapters, live classes with Abhishek Sir.</p>
     </div>
-    <div><h4>Website</h4><a class="col" href="#features">What students get</a><a class="col" href="#classes">Classes 1–10</a><a class="col" href="#how">How it works</a><a class="col" href="#faq">Questions</a></div>
+    <div><h4>Website</h4><a class="col" href="#features">Features</a><a class="col" href="#classes">Classes 1–10</a><a class="col" href="#how">How it works</a><a class="col" href="#faq">FAQ</a></div>
     <div><h4>App</h4><a class="col" href="/app/">Open web app</a><a class="col" href="/app/">Log in</a><a class="col" href="/app/">Sign up free</a><a class="col" href="#download">Download Android</a></div>
     <div><h4>Library</h4><a class="col" href="#features"><span data-count="papers">9,069</span> sample papers</a><a class="col" href="#features"><span data-count="books">650</span> books</a><a class="col" href="#classes"><span data-count="chapters">731</span> chapters</a><a class="col" href="#features"><span data-count="questions">976</span> questions</a></div>
   </div>
@@ -428,11 +250,6 @@ footer{margin-top:96px;background:var(--ink);color:var(--paper);padding:60px 0 3
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 function fmt(n){ return Number(n).toLocaleString('en-IN'); }
-
-/* ticker */
-var words = ['Mathematics','Science','English','Social Science','Live classes','Sample papers','Marking schemes','Chess','Flashcards','Mock tests'];
-var seq = words.map(function(w){ return '<span>' + w + '</span><i>✦</i>'; }).join('');
-document.getElementById('ticker').innerHTML = seq + seq;
 
 /* class picker */
 var SUBJECTS = {
@@ -472,7 +289,7 @@ var io = new IntersectionObserver(function(entries){
 }, { threshold: 0.08 });
 document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 
-/* live counts with count-up */
+/* live counts from /api/health */
 function countUp(el, target){
   var start = null, dur = 1300;
   function tick(t){
@@ -487,9 +304,9 @@ fetch('/api/health').then(function(r){ return r.json(); }).then(function(h){
   if (!h || !h.ok) throw new Error('health');
   document.querySelectorAll('[data-count]').forEach(function(el){
     var v = h[el.getAttribute('data-count')];
-    if (el.closest('.stats')) countUp(el, v); else el.textContent = fmt(v);
+    if (typeof v !== 'number') return;
+    if (el.closest('.strip')) countUp(el, v); else el.textContent = fmt(v);
   });
-  document.querySelectorAll('[data-count-label]').forEach(function(el){ el.textContent = fmt(h[el.getAttribute('data-count-label')]) + ' papers'; });
   document.getElementById('live-note').textContent = 'Counted live from the server just now: ' + fmt(h.questions) + ' questions, ' + fmt(h.papers) + ' papers, ' + fmt(h.books) + ' books, ' + fmt(h.chapters) + ' chapters.';
 }).catch(function(){
   document.getElementById('live-note').textContent = 'Latest known counts shown.';
@@ -516,7 +333,7 @@ fetch('/api/site-config').then(function(r){ return r.json(); }).then(function(cf
   }
 }).catch(function(){});
 
-/* APK link from app-version (overrides fallback when set) */
+/* APK link from /api/app-version (overrides fallback when set) */
 fetch('/api/app-version').then(function(r){ return r.json(); }).then(function(v){
   if (v && v.apkUrl) {
     document.getElementById('apk-btn').href = v.apkUrl;
@@ -524,5 +341,4 @@ fetch('/api/app-version').then(function(r){ return r.json(); }).then(function(v)
   }
 }).catch(function(){});
 </script>
-</body>
-</html>
+</body></html>
