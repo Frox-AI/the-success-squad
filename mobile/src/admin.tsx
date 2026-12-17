@@ -1078,9 +1078,27 @@ function AiAdmin() {
   const [key, setKey] = useState('');
   const [model, setModel] = useState('');
   const [busy, setBusy] = useState(false);
+  const [testing, setTesting] = useState(false);
   const [notice, setNotice] = useState('');
   const [noticeTone, setNoticeTone] = useState<'ok' | 'error'>('ok');
   useEffect(() => { if (data.data?.model && !model) setModel(data.data.model); }, [data.data, model]);
+  const test = async () => {
+    setTesting(true); setNotice('');
+    try {
+      const r = await api.adminAiTest();
+      if (r.ok) {
+        setNoticeTone('ok');
+        setNotice(`Test passed in ${r.latencyMs ?? '?'}ms — Kilo answered "${r.answer}" (model ${r.model}, key ${r.maskedKey}). AI Tutor is live for students.`);
+      } else {
+        setNoticeTone('error');
+        setNotice(`Test failed: ${r.error}`);
+      }
+      data.refresh();
+    } catch (e) {
+      setNoticeTone('error');
+      setNotice(errText(e, 'Test could not run. Is the new server deployed?'));
+    } finally { setTesting(false); }
+  };
   const save = async () => {
     if (!key.trim() && !model.trim()) { setNoticeTone('error'); setNotice('Paste the Kilo API key first.'); return; }
     setBusy(true); setNotice('');
@@ -1090,11 +1108,15 @@ function AiAdmin() {
         ...(model.trim() ? { kiloModel: model.trim() } : {}),
       });
       setKey('');
-      setNoticeTone('ok');
-      setNotice(saved.configured
-        ? `AI Tutor is ON (key ${saved.maskedKey}, model ${saved.model}). Students can ask it now.`
-        : 'Saved, but no key is configured yet.');
       data.refresh();
+      if (saved.configured) {
+        setNoticeTone('ok');
+        setNotice(`Key saved (${saved.maskedKey}, model ${saved.model}). Now testing it live…`);
+        await test();
+      } else {
+        setNoticeTone('error');
+        setNotice('Saved, but no key is configured yet. Paste the full Kilo key and save again.');
+      }
     } catch (e) {
       setNoticeTone('error');
       setNotice(errText(e, 'AI settings did not save.'));
@@ -1107,15 +1129,20 @@ function AiAdmin() {
       <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 19, color: t.ink }}>AI Tutor (Kilo)</Text>
       <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.muted, lineHeight: 20, marginBottom: 10 }}>
         {data.data?.configured
-          ? `Status: ON — key ${data.data.maskedKey} (${data.data.source === 'env' ? 'server env' : 'saved here'}), model ${data.data.model}. Paste a new key below to replace it.`
-          : 'Status: OFF — paste your Kilo API key below and save. No server settings needed. The key is stored only on the server and never shown again.'}
+          ? `Status: key saved — ${data.data.maskedKey} (${data.data.source === 'env' ? 'server env' : 'saved here'}), model ${data.data.model}. Tap Test AI to prove it works. Paste a new key below to replace it.`
+          : 'Status: OFF — no key saved on this server. Steps: 1) Paste your full Kilo API key below. 2) Tap Save. 3) It auto-tests and shows the exact result. No Render settings needed.'}
+      </Text>
+      <Text style={{ fontFamily: FONT_BODY, fontSize: 13, color: t.muted, lineHeight: 19, marginBottom: 10 }}>
+        Note: Render free storage is wiped on every restart/redeploy, so after redeploying, paste the key here again. The key is stored only on the server (never shown again, only last 4 digits).
       </Text>
       <Field label="Kilo API key" value={key} onChangeText={setKey}
         placeholder="Paste Kilo key here" autoCapitalize="none" secureTextEntry />
       <Field label="Model (optional)" value={model} onChangeText={setModel}
         placeholder="kilo-auto/free" autoCapitalize="none" />
       <View style={{ height: 10 }} />
-      <PrimaryButton label="Save AI Tutor key" loading={busy} onPress={save} />
+      <PrimaryButton label="Save key + auto-test" loading={busy} onPress={save} />
+      <View style={{ height: 10 }} />
+      <PrimaryButton label="Test AI now" coral loading={testing} onPress={test} />
       <Notice text={notice} tone={noticeTone} />
     </Glass>
   );

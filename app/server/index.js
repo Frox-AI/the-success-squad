@@ -955,6 +955,43 @@ const kiloConfig = () => {
   };
 };
 const maskedKey = (key) => (key ? `••••${key.slice(-4)}` : "");
+const kiloBase = () => (process.env.KILO_BASE_URL || "https://api.kilo.ai/api/gateway").replace(/\/$/, "");
+/* One Kilo chat call. Returns {ok, status, answer, model} or
+   {ok:false, status, error} with the EXACT upstream error text (title +
+   message, key never included) so Admin -> Test shows the real reason
+   instead of a generic failure. */
+async function callKilo(messages, maxTokens = 1500) {
+  const { key, model } = kiloConfig();
+  if (!key) return { ok: false, status: 0, configured: false, model,
+    error: "No Kilo key saved on this server. Paste it in Admin -> AI Tutor, Save, then Test. (Render free disk is wiped on restart/redeploy, so paste it again after every redeploy.)" };
+  const started = Date.now();
+  try {
+    const r = await fetch(`${kiloBase()}/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ model, max_tokens: maxTokens, messages }),
+      signal: AbortSignal.timeout(60000),
+    });
+    const data = await r.json().catch(() => ({}));
+    const latencyMs = Date.now() - started;
+    if (!r.ok) {
+      const e = data?.error || {};
+      const exact = [e.title, e.message || e.detail || data?.message].filter(Boolean).join(": ")
+        || JSON.stringify(data).slice(0, 300);
+      return { ok: false, status: r.status, configured: true, model, latencyMs,
+        error: `Kilo returned HTTP ${r.status}: ${exact}` };
+    }
+    const answer = data?.choices?.[0]?.message?.content;
+    if (!answer) return { ok: false, status: r.status, configured: true, model, latencyMs,
+      error: "Kilo returned HTTP 200 but an empty answer. Try Test again, or set model kilo-auto/free." };
+    return { ok: true, status: r.status, configured: true, answer, model: data.model || model, latencyMs };
+  } catch (err) {
+    const timedOut = err?.name === "TimeoutError" || err?.name === "AbortError";
+    return { ok: false, status: 0, configured: true, model, latencyMs: Date.now() - started,
+      error: timedOut ? "Kilo did not answer within 60s. Tap Test again."
+        : `Could not reach Kilo (${kiloBase()}): ${err?.cause?.code || err?.message || "network error"}` };
+  }
+}
 app.get("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
   const c = kiloConfig();
   res.json({ configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
@@ -978,6 +1015,17 @@ app.put("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
   const c = kiloConfig();
   res.json({ ok: true, configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
 });
+/* Admin-only live check: sends one tiny question to Kilo with the saved
+   key/model and reports the exact result. Always HTTP 200 with ok true/
+   false so the Admin screen can show the precise error. Students get 403
+   via requireRole, signed-out 401. */
+app.post("/api/admin/ai-settings/test", requireRole("admin"), async (req, res) => {
+  const c = kiloConfig();
+  const r = await callKilo([{ role: "user", content: "Reply in one short sentence: what is 2+2?" }], 200);
+  res.json({ ok: r.ok, configured: r.configured, source: c.source, maskedKey: maskedKey(c.key),
+    model: r.model, upstreamStatus: r.status, latencyMs: r.latencyMs ?? null,
+    ...(r.ok ? { answer: String(r.answer).slice(0, 300) } : { error: r.error }) });
+});
 const aiTutorHits = new Map();
 app.post("/api/ai-tutor", requireAuth, async (req, res) => {
   const question = String(req.body?.question || "").trim().slice(0, 1000);
@@ -986,29 +1034,18 @@ app.post("/api/ai-tutor", requireAuth, async (req, res) => {
   const hits = (aiTutorHits.get(req.user.id) || []).filter((t) => now - t < 3600_000);
   if (hits.length >= 20) return res.status(429).json({ error: "AI tutor limit reached for this hour. Try again later." });
   hits.push(now); aiTutorHits.set(req.user.id, hits);
-  const { key, model } = kiloConfig();
-  if (!key) return res.status(503).json({ error: "AI tutor is not set up yet. Admin: paste the Kilo API key in Admin panel -> AI Tutor. Prepared topic help below still works.", configured: false });
-  const base = (process.env.KILO_BASE_URL || "https://api.kilo.ai/api/gateway").replace(/\/$/, "");
   const cls = req.body?.classLevel || req.user.classLevel || "";
   const subject = String(req.body?.subject || "").slice(0, 60);
-  try {
-    const r = await fetch(`${base}/chat/completions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
-      body: JSON.stringify({ model, max_tokens: 1500, messages: [
-        { role: "system", content: `You are the AI tutor inside The Success Squad, a free CBSE Classes 1-10 platform. You are an AI, NOT Abhishek Sir; never claim to be him. Student class: ${cls || "unknown"}. Subject: ${subject || "general"}. Explain step by step in simple English suitable for that class, with one small example and a quick check question at the end. Stay on school study topics; politely redirect anything else. No personal data requests.` },
-        { role: "user", content: question },
-      ] }),
-      signal: AbortSignal.timeout(60000),
-    });
-    const data = await r.json().catch(() => ({}));
-    if (!r.ok) return res.status(502).json({ error: "AI tutor service error. Try again shortly.", detail: data?.error?.title || r.status });
-    const answer = data?.choices?.[0]?.message?.content;
-    if (!answer) return res.status(502).json({ error: "AI tutor returned an empty answer. Try again." });
-    res.json({ answer, model: data.model || model, ai: true, note: "AI-generated answer, not from Abhishek Sir. Check important answers with your teacher/book." });
-  } catch {
-    res.status(502).json({ error: "Could not reach the AI tutor. Check connection and try again." });
+  const r = await callKilo([
+    { role: "system", content: `You are the AI tutor inside The Success Squad, a free CBSE Classes 1-10 platform. You are an AI, NOT Abhishek Sir; never claim to be him. Student class: ${cls || "unknown"}. Subject: ${subject || "general"}. Explain step by step in simple English suitable for that class, with one small example and a quick check question at the end. Stay on school study topics; politely redirect anything else. No personal data requests.` },
+    { role: "user", content: question },
+  ]);
+  if (!r.ok) {
+    if (!r.configured) return res.status(503).json({ error: "AI tutor is not set up yet. Admin: paste the Kilo API key in Admin panel -> AI Tutor, Save, then tap Test AI. Prepared topic help below still works.", configured: false });
+    const isAdminUser = req.user.role === "admin";
+    return res.status(502).json({ error: isAdminUser ? r.error : "AI tutor service error. Try again shortly.", detail: r.status || undefined });
   }
+  res.json({ answer: r.answer, model: r.model, ai: true, note: "AI-generated answer, not from Abhishek Sir. Check important answers with your teacher/book." });
 });
 app.get("/api/tutor", (req, res) => {
   res.json({ demo: true, note: "Prepared demo topics only. No AI API is connected yet; answers are not from Abhishek Sir.", topics: curriculum.tutorTopics.map((t) => t.title) });

@@ -1,10 +1,11 @@
 import { Platform } from 'react-native';
 
 // Web export is served same-origin by the Express server at /app, so relative
-// URLs are correct there. Native builds use EXPO_PUBLIC_API_URL (set it to a
-// LAN/public address for a real device), defaulting to localhost for dev.
+// URLs are correct there. Native builds use EXPO_PUBLIC_API_URL when set at
+// bundle time, defaulting to the production Render server so a shipped APK
+// always talks to the live backend (never a dev machine).
 export const API_BASE: string =
-  Platform.OS === 'web' ? '' : (process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3000');
+  Platform.OS === 'web' ? '' : (process.env.EXPO_PUBLIC_API_URL ?? 'https://the-success-squad.onrender.com');
 
 export type Role = 'student' | 'teacher' | 'admin';
 export interface User {
@@ -512,6 +513,10 @@ export const api = {
   adminAiSettingsSave: (body: { kiloApiKey?: string; kiloModel?: string }) =>
     request<{ ok: boolean; configured: boolean; source: string; maskedKey: string; model: string }>(
       '/api/admin/ai-settings', { method: 'PUT', body: JSON.stringify(body) }),
+  adminAiTest: () =>
+    request<{ ok: boolean; configured: boolean; source: string; maskedKey: string; model: string;
+      upstreamStatus: number; latencyMs: number | null; answer?: string; error?: string }>(
+      '/api/admin/ai-settings/test', { method: 'POST', body: '{}' }),
   adminUsers: async (): Promise<User[]> => {
     const r = await request<{ users?: User[] } | User[]>('/api/admin/users');
     return Array.isArray(r) ? r : (r.users ?? []);
