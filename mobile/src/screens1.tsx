@@ -804,7 +804,7 @@ export function SubjectScreen({ nav, subject }: { nav: Nav; subject: string }) {
         {chapters.data?.map((c, i) => (
           <Rise key={`${c.bookTitle ?? ''}-${c.n ?? i}-${c.title}`} index={i % 10}
             style={{ width: layout.mobile ? '100%' : colWidth(layout.desktop ? 3 : 2) }}>
-            <Glass style={[styles.card, { alignItems: 'flex-start', height: '100%' }]}>
+            <Glass style={[styles.card, { alignItems: 'flex-start' }]}>
               <Text style={{ fontFamily: FONT_MED, fontSize: 12, color: t.coral }}>
                 {c.n ? `Chapter ${c.n}` : 'Chapter'}{c.bookTitle ? ` · ${c.bookTitle}` : ''}
               </Text>

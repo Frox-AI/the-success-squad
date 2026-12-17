@@ -369,7 +369,7 @@ export function FormulasScreen({ nav }: { nav: Nav }) {
         {shown.map((f, i) => (
           <Rise key={f.id ?? `${f.title}-${i}`} index={i % 10}
             style={{ width: layout.mobile ? '100%' : colWidth(layout.desktop ? 3 : 2) }}>
-            <Glass strong style={{ padding: 18, gap: 8, marginBottom: 12, height: '100%' }}>
+            <Glass strong style={{ padding: 18, gap: 8, marginBottom: 12 }}>
               <Text style={{ fontFamily: FONT_MED, fontSize: 12, color: t.coral }}>
                 {[f.subject, f.classLevel ? `Class ${f.classLevel}` : null].filter(Boolean).join(' · ')}
               </Text>

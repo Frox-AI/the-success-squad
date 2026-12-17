@@ -722,7 +722,7 @@ const styles = StyleSheet.create({
   mockMeta: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 },
   stepNum: { width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center', marginTop: 1 },
   toggleRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 14, minHeight: 56 },
-  gameCard: { padding: 20, gap: 10, marginBottom: 12, minHeight: 196, height: '100%' },
+  gameCard: { padding: 20, gap: 10, marginBottom: 12, minHeight: 196 },
   gameIcon: {
     width: 56, height: 56, borderRadius: 19, borderWidth: 1,
     alignItems: 'center', justifyContent: 'center',
@@ -737,6 +737,6 @@ const styles = StyleSheet.create({
   gameBackBtn: { width: 44, height: 44, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   moreRow: {
     flexDirection: 'row', alignItems: 'center', gap: 16, padding: 18,
-    marginBottom: 12, minHeight: 84, height: '100%',
+    marginBottom: 12, minHeight: 84,
   },
 });

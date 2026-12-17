@@ -1197,7 +1197,7 @@ export function AdminScreen({ nav }: { nav: Nav }) {
 const styles = StyleSheet.create({
   rowCenter: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   tileGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
-  statCard: { padding: 18, gap: 6, marginBottom: 12, height: '100%' },
+  statCard: { padding: 18, gap: 6, marginBottom: 12 },
   userCard: { padding: 16, gap: 10, marginBottom: 4 },
   avatar: {
     width: 40, height: 40, borderRadius: 20,

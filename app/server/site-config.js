@@ -35,8 +35,8 @@ const MAX_CUSTOM_SECTIONS = 20;
 
 const defaultAppVersion = () => ({
   currentServerVersion: "1.0.2",
-  latestApkVersion: "1.0.1",
-  apkUrl: "https://muse.ai/files/1525404043983525/1873170540605937/r9lpwkseccbnloi9vaauu6v4/the-success-squad.apk",
+  latestApkVersion: "1.0.2",
+  apkUrl: "https://muse.ai/files/1525404043983525/29837571495868765/aiheo1kb81lmmvscul48q4al/the-success-squad-v1.0.2.apk",
   changelog: "",
   forceUpdate: false,
   minSupportedVersion: "1.0.0",

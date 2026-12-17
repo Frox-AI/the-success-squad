@@ -1293,7 +1293,7 @@ const styles = StyleSheet.create({
   },
   liveCard: { padding: 16, gap: 14, marginBottom: 16 },
   tileGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
-  videoCard: { padding: 14, gap: 10, marginBottom: 12, height: '100%' },
+  videoCard: { padding: 14, gap: 10, marginBottom: 12 },
   thumb: { width: '100%', aspectRatio: 16 / 9, borderRadius: 14 },
   thumbEmpty: { alignItems: 'center', justifyContent: 'center' },
   playBadge: {

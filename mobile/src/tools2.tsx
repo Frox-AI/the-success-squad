@@ -566,7 +566,7 @@ const styles = StyleSheet.create({
   },
   badgeCard: {
     padding: 18, gap: 8, alignItems: 'center', marginBottom: 12,
-    minHeight: 168, height: '100%',
+    minHeight: 168,
   },
   badgeIcon: {
     width: 54, height: 54, borderRadius: 27, borderWidth: 1,

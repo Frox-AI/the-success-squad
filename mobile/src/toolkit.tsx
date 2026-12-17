@@ -127,7 +127,7 @@ export const toolStyles = StyleSheet.create({
 });
 
 const styles = StyleSheet.create({
-  card: { padding: 18, gap: 8, minHeight: 138, height: '100%', marginBottom: 12 },
+  card: { padding: 18, gap: 8, minHeight: 138, marginBottom: 12 },
   iconBadge: {
     width: 48, height: 48, borderRadius: 16, borderWidth: 1,
     alignItems: 'center', justifyContent: 'center',
