@@ -310,7 +310,7 @@ const qs = (params: Record<string, string | number | undefined>) => {
 
 export const api = {
   health: () => request<Health>('/api/health'),
-  register: (body: { name: string; email: string; password: string; classLevel: number }) =>
+  register: (body: { name: string; email: string; password: string; classLevel: number; adminClaimCode?: string }) =>
     request<{ token: string; user: User }>('/api/auth/register', { method: 'POST', body: JSON.stringify(body) }),
   login: (body: { email: string; password: string }) =>
     request<{ token: string; user: User }>('/api/auth/login', { method: 'POST', body: JSON.stringify(body) }),
@@ -456,8 +456,8 @@ export const api = {
 
   /* ---- live classes ---- */
   live: async (): Promise<{ live: LiveSession[]; upcoming: LiveSession[]; past: LiveSession[] }> => {
-    const r = await request<{ live?: LiveSession[]; upcoming?: LiveSession[]; past?: LiveSession[] }>('/api/live');
-    return { live: r.live ?? [], upcoming: r.upcoming ?? [], past: r.past ?? [] };
+    const r = await request<{ live?: LiveSession[]; liveNow?: LiveSession[]; upcoming?: LiveSession[]; past?: LiveSession[] }>('/api/live');
+    return { live: r.liveNow ?? r.live ?? [], upcoming: r.upcoming ?? [], past: r.past ?? [] };
   },
   liveJoin: (id: string) =>
     request<{ ok: boolean; attendees?: number; attendance?: number; session?: LiveSession }>(
