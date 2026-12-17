@@ -4,8 +4,8 @@ import {
 } from 'react-native';
 import { Text } from './text';
 import {
-  Bell, CalendarClock, Check, ClipboardList, Flag, Heart, Megaphone, MessageCircle,
-  Pin, Play, Radio, Search, Send, ShieldCheck, Trash2, Trophy, Users, Video,
+  Bell, CalendarClock, Check, ClipboardList, Flag, Flame, Heart, Megaphone, MessageCircle,
+  Pin, Play, Radio, Search, Send, ShieldCheck, Sparkles, ThumbsUp, Trash2, Trophy, Users, Video,
 } from 'lucide-react-native';
 import {
   api, isAdmin, isStaff, type Announcement, type Assignment, type CommunityComment,
@@ -337,8 +337,11 @@ export function LiveScreen({ nav }: { nav: Nav }) {
 export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSession }) {
   const { t, user, profile } = useStore();
   const layout = useLayout();
-  const [attendees, setAttendees] = useState<number | undefined>(
-    session.attendees ?? session.attendance);
+  const staff = isStaff(user); // teacher/admin broadcast; students watch-only
+  const [viewers, setViewers] = useState<number>(
+    session.attendeeCount ?? session.attendees ?? session.attendance ?? 0);
+  const [reactions, setReactions] = useState<Record<string, number>>(
+    session.reactions ?? { heart: 0, like: 0, fire: 0, clap: 0 });
   const [messages, setMessages] = useState<LiveChatMessage[]>([]);
   const [draft, setDraft] = useState('');
   const [notice, setNotice] = useState('');
@@ -346,32 +349,67 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
   const leftRef = useRef(false);
   const name = user?.name || profile.name || 'Student';
 
+  // YouTube-live style embed, fully in-app (never opens a new page):
+  // teacher = normal broadcast controls; student = watch-only, mic/cam
+  // muted, no meeting toolbar, no filmstrip/tile, no self view.
   const roomUrl = useMemo(() => {
-    const base = session.jitsiUrl
-      || (session.roomName ? `https://meet.jit.si/${encodeURIComponent(session.roomName)}` : '');
-    if (!base) return '';
-    const hash = `#config.prejoinPageEnabled=false&config.disableDeepLinking=true`
-      + `&userInfo.displayName=${encodeURIComponent(JSON.stringify(name))}`;
-    return base.includes('#') ? base : `${base}${hash}`;
-  }, [session.jitsiUrl, session.roomName, name]);
+    const base = `https://meet.jit.si/${encodeURIComponent(session.roomName || '')}`;
+    if (!session.roomName) return '';
+    const cfg: Record<string, string> = {
+      'config.prejoinPageEnabled': 'false',
+      'config.disableDeepLinking': 'true',
+      'config.disableTileView': 'true',
+      'config.filmstrip.disableStageFilmstrip': 'true',
+      'config.hideConferenceSubject': 'true',
+      'config.disableInviteFunctions': 'true',
+      'config.enableClosePage': 'false',
+      'config.doNotStoreRoom': 'true',
+      'config.requireDisplayName': 'false',
+      'interfaceConfig.SHOW_JITSI_WATERMARK': 'false',
+      'interfaceConfig.MOBILE_APP_PROMO': 'false',
+      'interfaceConfig.DISABLE_JOIN_LEAVE_NOTIFICATIONS': 'true',
+      'userInfo.displayName': JSON.stringify(name),
+    };
+    if (staff) {
+      cfg['config.startWithAudioMuted'] = 'false';
+      cfg['config.startWithVideoMuted'] = 'false';
+      cfg['config.toolbarButtons'] = JSON.stringify(
+        ['microphone', 'camera', 'desktop', 'fullscreen']);
+    } else {
+      cfg['config.startWithAudioMuted'] = 'true';
+      cfg['config.startWithVideoMuted'] = 'true';
+      cfg['config.disableSelfView'] = 'true';
+      cfg['config.toolbarButtons'] = JSON.stringify(['fullscreen']);
+      cfg['interfaceConfig.TOOLBAR_BUTTONS'] = JSON.stringify(['fullscreen']);
+      cfg['interfaceConfig.FILM_STRIP_MAX_HEIGHT'] = '0';
+    }
+    const hash = Object.entries(cfg)
+      .map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+    return `${base}#${hash}`;
+  }, [session.roomName, name, staff]);
 
   useEffect(() => {
     let live = true;
-    api.liveJoin(session.id)
-      .then((r) => {
-        if (!live) return;
-        const n = r.attendees ?? r.attendance ?? r.session?.attendees ?? r.session?.attendance;
-        if (typeof n === 'number') setAttendees(n);
-      })
-      .catch(() => { /* room still opens; attendance is best-effort */ });
-    const poll = () => {
+    api.liveJoin(session.id).catch(() => { /* attendance best-effort */ });
+    const pollChat = () => {
       api.liveChat(session.id).then((m) => { if (live) setMessages(m); }).catch(() => {});
     };
-    poll();
-    const id = setInterval(poll, 3000);
+    const pollMeta = () => {
+      api.live().then((r) => {
+        if (!live) return;
+        const s = [...r.live, ...r.upcoming].find((x) => x.id === session.id);
+        if (s) {
+          if (typeof s.attendeeCount === 'number') setViewers(s.attendeeCount);
+          if (s.reactions) setReactions(s.reactions);
+        }
+      }).catch(() => {});
+    };
+    pollChat(); pollMeta();
+    const a = setInterval(pollChat, 3000);
+    const b = setInterval(pollMeta, 5000);
     return () => {
       live = false;
-      clearInterval(id);
+      clearInterval(a); clearInterval(b);
       if (!leftRef.current) api.liveLeave(session.id).catch(() => {});
     };
   }, [session.id]);
@@ -388,30 +426,50 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
     try {
       const r = await api.liveChatPost(session.id, text);
       setDraft('');
-      if (r.message) setMessages((m) => [...m, r.message as LiveChatMessage]);
-      else setMessages(await api.liveChat(session.id).catch(() => messages));
+      if (r.message) {
+        const m: any = r.message;
+        setMessages((prev) => [...prev, {
+          id: m.id, text: m.text,
+          userName: m.userName || m.name || name, at: m.at || m.createdAt,
+        }]);
+      } else setMessages(await api.liveChat(session.id).catch(() => messages));
     } catch (e) {
       setNotice(e instanceof Error ? e.message : 'Message did not send. Try again.');
     } finally { setSending(false); }
   };
+  const react = (kind: 'heart' | 'like' | 'fire' | 'clap') => {
+    setReactions((r) => ({ ...r, [kind]: (r[kind] || 0) + 1 }));
+    api.liveReact(session.id, kind)
+      .then((r) => setReactions(r.reactions)).catch(() => {});
+  };
+
+  const reactionBtn = (kind: 'heart' | 'like' | 'fire' | 'clap',
+    Icon: any, label: string, color: string) => (
+    <Press onPress={() => react(kind)} label={label}>
+      <View style={[styles.reactionBtn, { backgroundColor: t.chip, borderColor: t.border }]}>
+        <Icon size={17} color={color} />
+        <Text style={{ fontFamily: FONT_SEMI, fontSize: 13, color: t.ink }}>
+          {reactions[kind] || 0}
+        </Text>
+      </View>
+    </Press>
+  );
 
   const chat = (
     <Glass strong style={{ padding: 16, gap: 10, flex: layout.desktop ? 1 : undefined }}>
       <View style={styles.rowCenter}>
         <MessageCircle size={19} color={t.mint} />
         <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 16, color: t.ink, flex: 1 }}>
-          Class chat
+          Live chat
         </Text>
-        {typeof attendees === 'number' && (
-          <View style={styles.rowCenter}>
-            <Users size={15} color={t.muted} />
-            <Text style={{ fontFamily: FONT_MED, fontSize: 13, color: t.muted }}>
-              {attendees} in class
-            </Text>
-          </View>
-        )}
+        <View style={styles.rowCenter}>
+          <Users size={15} color={t.muted} />
+          <Text style={{ fontFamily: FONT_MED, fontSize: 13, color: t.muted }}>
+            {viewers} watching
+          </Text>
+        </View>
       </View>
-      <ScrollView style={{ maxHeight: layout.desktop ? 380 : 260 }} nestedScrollEnabled
+      <ScrollView style={{ maxHeight: layout.desktop ? 420 : 280 }} nestedScrollEnabled
         showsVerticalScrollIndicator={false}>
         {messages.length === 0 ? (
           <Text style={{ fontFamily: FONT_BODY, fontSize: 13, color: t.muted, lineHeight: 19 }}>
@@ -431,8 +489,8 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
       </ScrollView>
       <View style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-end' }}>
         <View style={{ flex: 1 }}>
-          <Field label="Message" value={draft} onChangeText={setDraft}
-            placeholder="Type to the class…" returnKeyType="send"
+          <Field label="Chat" value={draft} onChangeText={setDraft}
+            placeholder="Chat with the class…" returnKeyType="send"
             onSubmitEditing={send} />
         </View>
         <Press onPress={send} label="Send message" disabled={sending}>
@@ -445,12 +503,55 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
     </Glass>
   );
 
+  const broadcast = (
+    <View style={{ flex: layout.desktop ? 2 : undefined, gap: 12 }}>
+      <View style={{ borderRadius: 20, overflow: 'hidden', backgroundColor: '#000' }}>
+        {roomUrl ? (
+          <Embed uri={roomUrl} title={session.title}
+            height={layout.desktop ? 540 : 260} />
+        ) : (
+          <View style={{ height: 260, alignItems: 'center', justifyContent: 'center', padding: 24 }}>
+            <Text style={{ fontFamily: FONT_BODY, fontSize: 15, color: '#fff', textAlign: 'center' }}>
+              Stream is starting… ask your teacher to start the class again if this stays.
+            </Text>
+          </View>
+        )}
+      </View>
+      <View style={[styles.rowCenter, { flexWrap: 'wrap', gap: 10 }]}>
+        <View style={[styles.liveBadge, { backgroundColor: t.coral }]}>
+          <Radio size={13} color="#2A0B06" />
+          <Text style={{ fontFamily: FONT_SEMI, fontSize: 12, color: '#2A0B06' }}>LIVE</Text>
+        </View>
+        <View style={styles.rowCenter}>
+          <Users size={15} color={t.muted} />
+          <Text style={{ fontFamily: FONT_MED, fontSize: 13, color: t.muted }}>
+            {viewers} watching now
+          </Text>
+        </View>
+        <View style={{ flex: 1 }} />
+        {reactionBtn('heart', Heart, 'Love reaction', t.coral)}
+        {reactionBtn('like', ThumbsUp, 'Like reaction', t.mint)}
+        {reactionBtn('fire', Flame, 'Fire reaction', t.coral)}
+        {reactionBtn('clap', Sparkles, 'Clap reaction', t.ice)}
+      </View>
+      <View>
+        <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 22, color: t.ink, lineHeight: 28 }}>
+          {session.title}
+        </Text>
+        <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.muted, marginTop: 4 }}>
+          {[
+            session.classLevel ? `Class ${session.classLevel}` : null,
+            session.subject,
+            session.hostName ? `with ${session.hostName}` : null,
+            staff ? 'You are broadcasting' : 'Watch-only — your mic and camera are off',
+          ].filter(Boolean).join(' · ')}
+        </Text>
+      </View>
+    </View>
+  );
+
   return (
-    <Screen title={session.title}
-      subtitle={[
-        session.classLevel ? `Class ${session.classLevel}` : null,
-        session.subject, session.hostName ? `with ${session.hostName}` : null,
-      ].filter(Boolean).join(' · ') || 'Live class'}
+    <Screen title="Live class" subtitle={session.subject || 'Live now'}
       onBack={leave}
       right={(
         <Press onPress={leave} label="Leave class">
@@ -459,24 +560,14 @@ export function LiveRoomScreen({ nav, session }: { nav: Nav; session: LiveSessio
           </View>
         </Press>
       )}>
-      {roomUrl ? (
-        layout.desktop ? (
-          <View style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start' }}>
-            <View style={{ flex: 2 }}>
-              <Embed uri={roomUrl} title={session.title} height={560} />
-            </View>
-            {chat}
-          </View>
-        ) : (
-          <View style={{ gap: 16 }}>
-            <Embed uri={roomUrl} title={session.title} height={420} />
-            {chat}
-          </View>
-        )
+      {layout.desktop ? (
+        <View style={{ flexDirection: 'row', gap: 18, alignItems: 'flex-start' }}>
+          {broadcast}
+          {chat}
+        </View>
       ) : (
         <View style={{ gap: 16 }}>
-          <EmptyState title="Room link is not ready yet"
-            body="This class has no meeting room attached yet. Chat below still works; ask your teacher to start the class again." />
+          {broadcast}
           {chat}
         </View>
       )}
@@ -1214,6 +1305,14 @@ const styles = StyleSheet.create({
   sendBtn: {
     width: 52, height: 52, borderRadius: 16, marginBottom: 14,
     alignItems: 'center', justifyContent: 'center',
+  },
+  liveBadge: {
+    flexDirection: 'row', alignItems: 'center', gap: 5,
+    paddingHorizontal: 10, paddingVertical: 5, borderRadius: 8,
+  },
+  reactionBtn: {
+    flexDirection: 'row', alignItems: 'center', gap: 6,
+    paddingHorizontal: 12, paddingVertical: 8, borderRadius: 999, borderWidth: 1,
   },
   leaveBtn: {
     minHeight: 44, paddingHorizontal: 18, borderRadius: 14,
