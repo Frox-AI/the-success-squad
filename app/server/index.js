@@ -207,22 +207,21 @@ for (const u of users) {
 }
 
 function authSecret() {
-  if (process.env.AUTH_SECRET) {
-    if (process.env.AUTH_SECRET.length < 32) {
-      throw new Error("AUTH_SECRET must be at least 32 characters. Generate one: openssl rand -hex 32");
-    }
+  if (process.env.AUTH_SECRET && process.env.AUTH_SECRET.length >= 32) {
     return process.env.AUTH_SECRET;
   }
-  if (process.env.NODE_ENV === "production") {
-    throw new Error("AUTH_SECRET env var is required in production (openssl rand -hex 32). Refusing to start with a generated/ephemeral secret, which would log every student out on redeploy.");
-  }
+  // Missing/short AUTH_SECRET must not crash the deploy (Render manual
+  // form). Generate a strong random secret instead; sessions reset when
+  // the instance/disk is replaced. Set AUTH_SECRET >=32 chars in the
+  // host env for stable sessions across redeploys.
+  console.warn("[auth] WARNING: AUTH_SECRET env var missing or shorter than 32 characters. Generating a strong random ephemeral secret; login sessions will reset on restart/redeploy. Set AUTH_SECRET to a long random value (openssl rand -hex 32) for stable sessions.");
   const secretPath = path.join(stateDir, ".auth-secret");
   try {
     const existing = readFileSync(secretPath, "utf8").trim();
     if (existing.length >= 32) return existing;
   } catch { /* generate below */ }
   const secret = randomBytes(32).toString("hex");
-  writeFileSync(secretPath, secret + "\n", { mode: 0o600 });
+  try { writeFileSync(secretPath, secret + "\n", { mode: 0o600 }); } catch { /* ephemeral in-memory only */ }
   return secret;
 }
 const AUTH_SECRET = authSecret();
