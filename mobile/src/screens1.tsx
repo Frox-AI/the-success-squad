@@ -210,6 +210,7 @@ export function AuthScreen({ nav, gate }: { nav: Nav; gate?: boolean }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [cls, setCls] = useState(profile.classLevel);
+  const [adminClaimCode, setAdminClaimCode] = useState('');
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [formError, setFormError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -290,7 +291,7 @@ export function AuthScreen({ nav, gate }: { nav: Nav; gate?: boolean }) {
     setLoading(true);
     try {
       const r = mode === 'signup'
-        ? await api.register({ name: name.trim(), email: email.trim(), password, classLevel: cls })
+        ? await api.register({ name: name.trim(), email: email.trim(), password, classLevel: cls, adminClaimCode: adminClaimCode.trim() || undefined })
         : await api.login({ email: email.trim(), password });
       finish(r.token, r.user);
     } catch (err) {
@@ -328,7 +329,7 @@ export function AuthScreen({ nav, gate }: { nav: Nav; gate?: boolean }) {
 
   return (
     <Screen title={tab === 'otp' ? 'Log in with a code' : mode === 'login' ? 'Welcome back' : 'Join the squad'}
-      subtitle="One account for the website and the app — same email, same profile, bookmarks, notes and progress everywhere. Signing up with the owner/teacher email gets admin/teacher access automatically."
+      subtitle="One account for the website and the app — same email, same profile, bookmarks, notes and progress everywhere."
       onBack={gate ? undefined : nav.pop}>
       <View style={styles.narrow}>
         <Glass style={{ padding: 20 }}>
@@ -363,6 +364,8 @@ export function AuthScreen({ nav, gate }: { nav: Nav; gate?: boolean }) {
                       <Chip key={c} label={`${c}`} active={cls === c} onPress={() => setCls(c)} />
                     ))}
                   </View>
+                  <Field label="Teacher/admin code (only if given one)" value={adminClaimCode} onChangeText={setAdminClaimCode}
+                    placeholder="Leave blank if you are a student" autoCapitalize="none" secureTextEntry />
                 </>
               )}
               {formError ? (
