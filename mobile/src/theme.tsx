@@ -98,7 +98,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     (async () => {
       try {
-        const raw = await AsyncStorage.getItem(KEY);
+        const raw = await Promise.race([AsyncStorage.getItem(KEY), new Promise<null>((r) => setTimeout(() => r(null), 3000))]);
         if (raw) {
           const stored = JSON.parse(raw) as Partial<Persisted>;
           const parsed: Persisted = {
@@ -136,8 +136,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
             }
           }
         }
-      } catch { /* first run */ }
-      setReady(true);
+      } catch { /* first run */ } finally { setReady(true); }
     })();
     AccessibilityInfo.isReduceMotionEnabled().then(setSystemReduce).catch(() => {});
     const sub = AccessibilityInfo.addEventListener('reduceMotionChanged', setSystemReduce);
