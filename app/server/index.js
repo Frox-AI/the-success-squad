@@ -195,13 +195,39 @@ const ADMIN_EMAILS = (process.env.ADMIN_EMAILS !== undefined
   .split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
 const ROLES = ["student", "teacher", "admin"];
 const ADMIN_CLAIM_CODE = process.env.ADMIN_CLAIM_CODE || "";
+// First-run setup (no env edits needed): public repo reveals the admin
+// email and the free-tier disk resets users on redeploy, so email alone
+// must NEVER grant admin. If ADMIN_CLAIM_CODE env is set, that code is
+// required. Otherwise, while no admin account exists, the server
+// generates a one-time claim code at boot and prints it ONLY to the
+// server log (Render dashboard -> Logs). The owner signs up with an
+// ADMIN_EMAILS address + that code (signup field "Teacher/admin code")
+// and becomes admin; the code then stops working. A restart before
+// claiming generates a fresh code — always use the latest log line.
+const hasAdmin = () => users.some((u) => u.role === "admin" && !u.disabled);
+let setupClaimCode = "";
+if (!ADMIN_CLAIM_CODE && !hasAdmin()) {
+  setupClaimCode = randomBytes(6).toString("hex").toUpperCase().replace(/(.{4})(.{4})(.{4})/, "$1-$2-$3");
+  console.log("============================================================");
+  console.log("[setup] NO ADMIN ACCOUNT YET. One-time admin claim code:");
+  console.log(`[setup] ADMIN CLAIM CODE: ${setupClaimCode}`);
+  console.log(`[setup] Sign up in the app/website with ${ADMIN_EMAILS[0] || "the admin email"}`);
+  console.log("[setup] and enter this code in the 'Teacher/admin code' field.");
+  console.log("[setup] Code works once, only until an admin exists. A server");
+  console.log("[setup] restart before claiming prints a NEW code — use the");
+  console.log("[setup] latest one in the logs. Never share this code.");
+  console.log("============================================================");
+}
 const roleForNewUser = (email, claimCode) => {
   if (!ADMIN_EMAILS.includes(email)) return "student";
-  // Admin claim hardening: public repo reveals admin email, and free-tier
-  // disk resets users on redeploy, so email alone must not grant admin
-  // when a claim code is configured. Set ADMIN_CLAIM_CODE in host env.
-  if (ADMIN_CLAIM_CODE && claimCode !== ADMIN_CLAIM_CODE) return "student";
-  return "admin";
+  const code = String(claimCode || "").trim().toUpperCase();
+  if (ADMIN_CLAIM_CODE) return code === ADMIN_CLAIM_CODE.toUpperCase() ? "admin" : "student";
+  if (setupClaimCode && !hasAdmin() && code === setupClaimCode) {
+    setupClaimCode = ""; // one-time: burned on successful claim
+    console.log("[setup] Admin claimed. One-time claim code disabled.");
+    return "admin";
+  }
+  return "student";
 };
 // Normalise pre-role accounts: missing/invalid role defaults to student,
 // except an ADMIN_EMAILS address, which becomes admin (owner who signed
@@ -391,10 +417,17 @@ app.post("/api/auth/register", authRateLimit, (req, res) => {
   if (users.some((u) => u.email === cleanEmail)) {
     return res.status(409).json({ error: "An account with this email already exists. Sign in instead." });
   }
+  // Anti-squat: the admin email (public in repo) can only register WITH
+  // a valid claim code; otherwise anyone could register it first as a
+  // student and lock the owner out / confuse the claim flow.
+  const role = roleForNewUser(cleanEmail, String(adminClaimCode || ""));
+  if (ADMIN_EMAILS.includes(cleanEmail) && role !== "admin") {
+    return res.status(403).json({ error: "This email is reserved for the owner. Enter the admin claim code from the server logs (Render -> Logs -> ADMIN CLAIM CODE) in the Teacher/admin code field." });
+  }
   const { salt, passHash } = hashPassword(password);
   const user = {
     id: randomUUID(), name: cleanName, email: cleanEmail, passHash, salt,
-    role: roleForNewUser(cleanEmail, String(adminClaimCode || "")), disabled: false, leaderboardOptIn: false,
+    role, disabled: false, leaderboardOptIn: false,
     classLevel: classLevel == null ? null : Number(classLevel),
     goal: "", preferences: {}, createdAt: new Date().toISOString(),
   };
@@ -637,7 +670,7 @@ const moduleCtx = {
   getUsers: () => users, saveUsers,
   // For otp.js: token signing, role claim, password hashing, and an
   // HMAC (keyed by the auth secret) so OTP codes are never stored plain.
-  signToken, roleForNewUser, hashPassword,
+  signToken, roleForNewUser, hashPassword, isAdminEmail: (e) => ADMIN_EMAILS.includes(String(e||'').toLowerCase()),
   hashOtp: (email, code) =>
     createHmac("sha256", AUTH_SECRET).update(`otp:${email}:${code}`).digest("hex"),
   readStore, writeStore, DATA_DIR, stateDir, dataDir, appDir,
@@ -903,8 +936,48 @@ app.get("/api/resources", (req, res) => res.json(curriculum.resources));
 app.get("/api/words", (req, res) => res.json(curriculum.words));
 app.get("/api/roadmap", (req, res) => res.json(curriculum.roadmap));
 
-/* AI tutor via Kilo gateway (OpenAI-compatible). Production key ONLY via
-   Render env KILO_API_KEY; never in repo. Model env KILO_MODEL. */
+/* AI tutor via Kilo gateway (OpenAI-compatible). Key from Render env
+   KILO_API_KEY, or pasted by the admin in Admin -> AI Tutor (stored in
+   DATA_DIR/secrets.json, mode 0600, masked in every response, never in
+   repo). Env wins when both are set. */
+const aiSecrets = () => {
+  const s = readStore("secrets.json", {});
+  return s && typeof s === "object" && !Array.isArray(s) ? s : {};
+};
+const kiloConfig = () => {
+  const stored = aiSecrets();
+  const envKey = process.env.KILO_API_KEY || "";
+  const storedKey = typeof stored.kiloApiKey === "string" ? stored.kiloApiKey : "";
+  return {
+    key: envKey || storedKey,
+    source: envKey ? "env" : storedKey ? "admin" : "none",
+    model: process.env.KILO_MODEL || stored.kiloModel || "kilo-auto/free",
+  };
+};
+const maskedKey = (key) => (key ? `••••${key.slice(-4)}` : "");
+app.get("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
+  const c = kiloConfig();
+  res.json({ configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
+});
+app.put("/api/admin/ai-settings", requireRole("admin"), (req, res) => {
+  const body = req.body || {};
+  const stored = aiSecrets();
+  if (body.kiloApiKey !== undefined) {
+    const key = String(body.kiloApiKey || "").trim();
+    if (key && (key.length < 10 || key.length > 500 || /\s/.test(key))) {
+      return res.status(400).json({ error: "That does not look like a Kilo API key. Paste the full key with no spaces." });
+    }
+    if (key) stored.kiloApiKey = key; else delete stored.kiloApiKey;
+  }
+  if (body.kiloModel !== undefined) {
+    const model = String(body.kiloModel || "").trim().slice(0, 120);
+    if (model) stored.kiloModel = model; else delete stored.kiloModel;
+  }
+  try { writeStore("secrets.json", stored); }
+  catch { return res.status(500).json({ error: "Could not save. Try again." }); }
+  const c = kiloConfig();
+  res.json({ ok: true, configured: Boolean(c.key), source: c.source, maskedKey: maskedKey(c.key), model: c.model });
+});
 const aiTutorHits = new Map();
 app.post("/api/ai-tutor", requireAuth, async (req, res) => {
   const question = String(req.body?.question || "").trim().slice(0, 1000);
@@ -913,9 +986,8 @@ app.post("/api/ai-tutor", requireAuth, async (req, res) => {
   const hits = (aiTutorHits.get(req.user.id) || []).filter((t) => now - t < 3600_000);
   if (hits.length >= 20) return res.status(429).json({ error: "AI tutor limit reached for this hour. Try again later." });
   hits.push(now); aiTutorHits.set(req.user.id, hits);
-  const key = process.env.KILO_API_KEY;
-  if (!key) return res.status(503).json({ error: "AI tutor is not set up on the server yet (KILO_API_KEY missing). Prepared topic help below still works.", configured: false });
-  const model = process.env.KILO_MODEL || "kilo-auto/free";
+  const { key, model } = kiloConfig();
+  if (!key) return res.status(503).json({ error: "AI tutor is not set up yet. Admin: paste the Kilo API key in Admin panel -> AI Tutor. Prepared topic help below still works.", configured: false });
   const base = (process.env.KILO_BASE_URL || "https://api.kilo.ai/api/gateway").replace(/\/$/, "");
   const cls = req.body?.classLevel || req.user.classLevel || "";
   const subject = String(req.body?.subject || "").slice(0, 60);
@@ -1022,6 +1094,18 @@ app.use("/_expo", (req, res, next) => {
   if (!mobileStatic) mobileStatic = express.static(mobileDistDir);
   req.url = "/_expo" + req.url;
   mobileStatic(req, res, next);
+});
+// Legacy service-worker trap: an old root-scoped SW may poll /sw.js;
+// serving website HTML there breaks its update. Serve a kill-switch SW
+// that clears caches and unregisters itself. Real app SW is /app/sw.js.
+app.get("/sw.js", (req, res) => {
+  res.setHeader("Content-Type", "application/javascript");
+  res.setHeader("Cache-Control", "no-cache");
+  res.send("self.addEventListener('install',()=>self.skipWaiting());" +
+    "self.addEventListener('activate',e=>{e.waitUntil((async()=>{" +
+    "for(const k of await caches.keys()) await caches.delete(k);" +
+    "await self.registration.unregister();" +
+    "for(const c of await self.clients.matchAll()) c.navigate(c.url);})());});");
 });
 app.get("/favicon.ico", (req, res, next) => {
   const icon = path.join(mobileDistDir, "favicon.ico");
