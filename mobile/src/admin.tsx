@@ -23,12 +23,12 @@ import { RoleBadge, fmtDay, fmtWhen } from './social';
 import type { Nav } from './nav';
 
 type Section = 'overview' | 'channel' | 'users' | 'announcements'
-  | 'assignments' | 'timetable' | 'live' | 'moderation' | 'updates' | 'website';
+  | 'assignments' | 'timetable' | 'live' | 'moderation' | 'updates' | 'website' | 'ai';
 const SECTIONS: [Section, string][] = [
   ['overview', 'Overview'], ['channel', 'YouTube channel'], ['users', 'Users'],
   ['announcements', 'Announcements'], ['assignments', 'Assignments'],
   ['timetable', 'Timetable'], ['live', 'Live manager'], ['moderation', 'Moderation'],
-  ['updates', 'App updates'], ['website', 'Website controls'],
+  ['updates', 'App updates'], ['website', 'Website controls'], ['ai', 'AI Tutor'],
 ];
 
 function Notice({ text, tone }: { text: string; tone?: 'error' | 'ok' }) {
@@ -1070,6 +1070,57 @@ function WebsiteAdmin() {
   );
 }
 
+
+/* ---------------- AI Tutor (Kilo key) ---------------- */
+function AiAdmin() {
+  const { t } = useStore();
+  const data = useFetch(() => api.adminAiSettings(), []);
+  const [key, setKey] = useState('');
+  const [model, setModel] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState('');
+  const [noticeTone, setNoticeTone] = useState<'ok' | 'error'>('ok');
+  useEffect(() => { if (data.data?.model && !model) setModel(data.data.model); }, [data.data, model]);
+  const save = async () => {
+    if (!key.trim() && !model.trim()) { setNoticeTone('error'); setNotice('Paste the Kilo API key first.'); return; }
+    setBusy(true); setNotice('');
+    try {
+      const saved = await api.adminAiSettingsSave({
+        ...(key.trim() ? { kiloApiKey: key.trim() } : {}),
+        ...(model.trim() ? { kiloModel: model.trim() } : {}),
+      });
+      setKey('');
+      setNoticeTone('ok');
+      setNotice(saved.configured
+        ? `AI Tutor is ON (key ${saved.maskedKey}, model ${saved.model}). Students can ask it now.`
+        : 'Saved, but no key is configured yet.');
+      data.refresh();
+    } catch (e) {
+      setNoticeTone('error');
+      setNotice(errText(e, 'AI settings did not save.'));
+    } finally { setBusy(false); }
+  };
+  if (data.loading) return <><Skeleton /><Skeleton /></>;
+  if (data.error) return <ErrorState message={data.error} onRetry={data.retry} />;
+  return (
+    <Glass strong style={{ padding: 20, gap: 4 }}>
+      <Text style={{ fontFamily: FONT_DISPLAY, fontSize: 19, color: t.ink }}>AI Tutor (Kilo)</Text>
+      <Text style={{ fontFamily: FONT_BODY, fontSize: 14, color: t.muted, lineHeight: 20, marginBottom: 10 }}>
+        {data.data?.configured
+          ? `Status: ON — key ${data.data.maskedKey} (${data.data.source === 'env' ? 'server env' : 'saved here'}), model ${data.data.model}. Paste a new key below to replace it.`
+          : 'Status: OFF — paste your Kilo API key below and save. No server settings needed. The key is stored only on the server and never shown again.'}
+      </Text>
+      <Field label="Kilo API key" value={key} onChangeText={setKey}
+        placeholder="Paste Kilo key here" autoCapitalize="none" secureTextEntry />
+      <Field label="Model (optional)" value={model} onChangeText={setModel}
+        placeholder="kilo-auto/free" autoCapitalize="none" />
+      <View style={{ height: 10 }} />
+      <PrimaryButton label="Save AI Tutor key" loading={busy} onPress={save} />
+      <Notice text={notice} tone={noticeTone} />
+    </Glass>
+  );
+}
+
 /* ---------------- Admin shell ---------------- */
 export function AdminScreen({ nav }: { nav: Nav }) {
   const { t, user } = useStore();
@@ -1097,7 +1148,7 @@ export function AdminScreen({ nav }: { nav: Nav }) {
       <ScrollView horizontal showsHorizontalScrollIndicator={false}
         contentContainerStyle={{ gap: 8, paddingVertical: 2, marginBottom: 18 }}>
         {SECTIONS.filter(([id]) => isAdmin(user)
-          || (id !== 'updates' && id !== 'website')).map(([id, label]) => (
+          || (id !== 'updates' && id !== 'website' && id !== 'ai')).map(([id, label]) => (
           <Chip key={id} label={label} active={section === id} onPress={() => setSection(id)} />
         ))}
       </ScrollView>
@@ -1111,6 +1162,7 @@ export function AdminScreen({ nav }: { nav: Nav }) {
       {section === 'moderation' && <Moderation nav={nav} />}
       {section === 'updates' && isAdmin(user) && <UpdatesAdmin />}
       {section === 'website' && isAdmin(user) && <WebsiteAdmin />}
+      {section === 'ai' && isAdmin(user) && <AiAdmin />}
     </Screen>
   );
 }
