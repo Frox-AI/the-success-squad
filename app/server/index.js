@@ -194,7 +194,15 @@ const ADMIN_EMAILS = (process.env.ADMIN_EMAILS !== undefined
   : "froxai07@gmail.com")
   .split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
 const ROLES = ["student", "teacher", "admin"];
-const roleForNewUser = (email) => (ADMIN_EMAILS.includes(email) ? "admin" : "student");
+const ADMIN_CLAIM_CODE = process.env.ADMIN_CLAIM_CODE || "";
+const roleForNewUser = (email, claimCode) => {
+  if (!ADMIN_EMAILS.includes(email)) return "student";
+  // Admin claim hardening: public repo reveals admin email, and free-tier
+  // disk resets users on redeploy, so email alone must not grant admin
+  // when a claim code is configured. Set ADMIN_CLAIM_CODE in host env.
+  if (ADMIN_CLAIM_CODE && claimCode !== ADMIN_CLAIM_CODE) return "student";
+  return "admin";
+};
 // Normalise pre-role accounts: missing/invalid role defaults to student,
 // except an ADMIN_EMAILS address, which becomes admin (owner who signed
 // up before roles existed). A valid stored role is never overridden, so
@@ -350,7 +358,7 @@ app.use((req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("X-Frame-Options", "SAMEORIGIN");
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
-  res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+  res.setHeader("Permissions-Policy", 'camera=(self "https://meet.jit.si"), microphone=(self "https://meet.jit.si"), display-capture=(self "https://meet.jit.si"), geolocation=()');
   res.setHeader("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
   if (req.secure || req.headers["x-forwarded-proto"] === "https") {
     res.setHeader("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
@@ -370,7 +378,7 @@ app.use("/api", (req, res, next) => {
 });
 
 app.post("/api/auth/register", authRateLimit, (req, res) => {
-  const { name, email, password, classLevel } = req.body || {};
+  const { name, email, password, classLevel, adminClaimCode } = req.body || {};
   const cleanName = String(name || "").trim().slice(0, 80);
   const cleanEmail = String(email || "").trim().toLowerCase();
   if (!cleanName) return res.status(400).json({ error: "Name is required." });
@@ -386,7 +394,7 @@ app.post("/api/auth/register", authRateLimit, (req, res) => {
   const { salt, passHash } = hashPassword(password);
   const user = {
     id: randomUUID(), name: cleanName, email: cleanEmail, passHash, salt,
-    role: roleForNewUser(cleanEmail), disabled: false, leaderboardOptIn: false,
+    role: roleForNewUser(cleanEmail, String(adminClaimCode || "")), disabled: false, leaderboardOptIn: false,
     classLevel: classLevel == null ? null : Number(classLevel),
     goal: "", preferences: {}, createdAt: new Date().toISOString(),
   };
