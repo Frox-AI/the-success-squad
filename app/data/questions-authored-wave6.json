@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "w6-001",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Communication Skills-I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is an example of non-verbal communication?",
+  "options_en": [
+   "Facial expressions and gestures",
+   "Sending an email",
+   "Writing an essay",
+   "Giving a speech"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Non-verbal communication conveys meaning without words, through expressions, gestures, posture and eye contact.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-002",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Communication Skills-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In the communication cycle, what is the role of feedback?",
+  "options_en": [
+   "It starts the message",
+   "It tells the sender whether the message was understood",
+   "It encodes the message into symbols",
+   "It removes the receiver"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Feedback is the receiver's response, which shows the sender whether the message was received and understood correctly.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-003",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Self-Management Skills-I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In a SMART goal, what does the letter 'M' stand for?",
+  "options_en": [
+   "Motivating",
+   "Memorable",
+   "Measurable",
+   "Mandatory"
+  ],
+  "answer_index": 2,
+  "explanation_en": "SMART goals are Specific, Measurable, Achievable, Relevant and Time-bound.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-004",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Self-Management Skills-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which habit best helps manage stress before an examination?",
+  "options_en": [
+   "Skipping sleep to study all night",
+   "Comparing marks with friends constantly",
+   "Avoiding all practice questions",
+   "Planning revision in short sessions with breaks"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Planned short study sessions with breaks and enough sleep reduce stress and improve recall.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-005",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Basic Information and Communication Technology Skills-I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is an output device?",
+  "options_en": [
+   "Monitor",
+   "Mouse",
+   "Keyboard",
+   "Scanner"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A monitor displays output from the computer; keyboard, mouse and scanner send input to it.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-006",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Basic Information and Communication Technology Skills-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the main job of an operating system?",
+  "options_en": [
+   "To write documents",
+   "To manage hardware and run other programs",
+   "To connect only to printers",
+   "To store photographs"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The operating system manages the computer's hardware resources and provides a platform for applications to run.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-007",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Entrepreneurial Skills-I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "An entrepreneur is best described as a person who:",
+  "options_en": [
+   "Only works for a fixed salary",
+   "Avoids all new ideas",
+   "Starts and runs a business, taking financial risk",
+   "Sells only imported goods"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Entrepreneurs organise resources, take calculated risks and build a business around an idea.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-008",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Entrepreneurial Skills-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which quality helps an entrepreneur most when a first attempt fails?",
+  "options_en": [
+   "Giving up immediately",
+   "Blaming customers",
+   "Hiding the loss from everyone",
+   "Learning from the failure and adapting"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Resilience - learning from setbacks and adjusting the plan - is a key entrepreneurial quality.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-009",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Green Skills-I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which set of actions follows the 3Rs of waste management?",
+  "options_en": [
+   "Reduce, reuse, recycle",
+   "Read, write, revise",
+   "Run, rest, repeat",
+   "Buy, use, throw"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Reduce, reuse and recycle cut waste and save resources.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-010",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Green Skills-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Sustainable development means development that:",
+  "options_en": [
+   "Uses resources as fast as possible",
+   "Meets present needs without harming future generations' ability to meet theirs",
+   "Stops all industry",
+   "Depends only on fossil fuels"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Sustainability balances present needs with protecting resources and the environment for the future.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-011",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Introduction to IT-ITeS Industry",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "ITeS stands for:",
+  "options_en": [
+   "Internet Technology e-Services",
+   "Integrated Technical e-Systems",
+   "Information Technology enabled Services",
+   "Information Transfer e-Software"
+  ],
+  "answer_index": 2,
+  "explanation_en": "ITeS means Information Technology enabled Services, such as BPO and customer support services.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-012",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Introduction to IT-ITeS Industry",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these is an example of an ITeS job?",
+  "options_en": [
+   "Tailor in a shop",
+   "Farmer in a field",
+   "Bus driver",
+   "Customer support executive in a call centre"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Call-centre customer support is an IT-enabled service delivered using computers and telecom networks.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-013",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Data Entry & Keyboarding Skills",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "On a QWERTY keyboard, the home row keys for the left hand are:",
+  "options_en": [
+   "A S D F",
+   "Q W E R",
+   "Z X C V",
+   "1 2 3 4"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Touch typing starts with the left fingers resting on A, S, D and F, and the right fingers on J, K, L and ;.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-014",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Data Entry & Keyboarding Skills",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Typing speed is commonly measured in:",
+  "options_en": [
+   "Kilometres per hour",
+   "Words per minute (WPM)",
+   "Pages per day",
+   "Keys per second only"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Keyboarding speed is measured in words per minute, usually along with accuracy.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-015",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Digital Documentation",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The default file extension of a LibreOffice Writer document is:",
+  "options_en": [
+   ".odp",
+   ".ods",
+   ".odt",
+   ".odb"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Writer saves text documents as .odt; .ods is Calc, .odp is Impress and .odb is Base.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-016",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Digital Documentation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In LibreOffice Writer, the Find and Replace dialog is opened with:",
+  "options_en": [
+   "Ctrl+F",
+   "Ctrl+P",
+   "Ctrl+R",
+   "Ctrl+H"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Ctrl+H opens Find and Replace; Ctrl+F opens the Find toolbar.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-017",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Electronic Spreadsheet",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In a spreadsheet, the cell at the intersection of column C and row 5 is named:",
+  "options_en": [
+   "C5",
+   "5C",
+   "C-5",
+   "RowC5"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Cell addresses are written as column letter followed by row number, so column C, row 5 is C5.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-018",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Electronic Spreadsheet",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A formula in LibreOffice Calc must begin with which symbol?",
+  "options_en": [
+   "#",
+   "=",
+   "@",
+   "+"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Every Calc formula starts with =, for example =B2+B3.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-019",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Digital Presentation",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In a presentation, a transition is applied:",
+  "options_en": [
+   "To a single word",
+   "To the printer",
+   "Between two slides",
+   "To a table cell"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Transitions are effects shown when moving from one slide to the next; animations apply to objects on a slide.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-020",
+  "class": 9,
+  "subject": "Information Technology",
+  "chapter": "Digital Presentation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which view is best for arranging the order of many slides at once?",
+  "options_en": [
+   "Outline of one slide",
+   "Notes view",
+   "Reading view",
+   "Slide Sorter view"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Slide Sorter shows thumbnails of all slides so they can be reordered easily.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-021",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Communication Skills-II",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Active listening mainly involves:",
+  "options_en": [
+   "Paying full attention and responding to show understanding",
+   "Interrupting to give your opinion",
+   "Checking your phone while someone speaks",
+   "Memorising every word silently"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Active listening means focusing on the speaker and responding, for example by paraphrasing, to confirm understanding.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-022",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Communication Skills-II",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Assertive communication means:",
+  "options_en": [
+   "Shouting until others agree",
+   "Expressing your views clearly and respectfully",
+   "Staying silent about your needs",
+   "Agreeing with everything"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Assertiveness is stating your needs and opinions honestly while respecting others.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-023",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Self-Management Skills-II",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In time management, tasks that are both urgent and important should be:",
+  "options_en": [
+   "Done last",
+   "Deleted",
+   "Done first",
+   "Given to someone else always"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The urgent-important matrix puts urgent and important tasks first.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-024",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Self-Management Skills-II",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Self-motivation is best shown by:",
+  "options_en": [
+   "Waiting for praise before starting work",
+   "Avoiding difficult tasks",
+   "Copying a friend's timetable exactly",
+   "Setting your own goals and working towards them"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Self-motivated people set personal goals and keep working without needing constant external push.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-025",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Information and Communication Technology Skills-II",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Antivirus software is used to:",
+  "options_en": [
+   "Detect and remove malicious software",
+   "Speed up the internet",
+   "Create presentations",
+   "Increase screen brightness"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Antivirus programs scan for, block and remove malware such as viruses and trojans.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-026",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Information and Communication Technology Skills-II",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Keeping a backup of important files means:",
+  "options_en": [
+   "Deleting old files",
+   "Storing a second copy in another location",
+   "Renaming the file",
+   "Printing every file"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A backup is an extra copy kept separately so data can be restored if the original is lost or damaged.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-027",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Entrepreneurial Skills-II",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A business plan mainly helps an entrepreneur to:",
+  "options_en": [
+   "Avoid all competition",
+   "Guarantee profit",
+   "Define goals, market, costs and steps before starting",
+   "Skip market research"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A business plan sets out the idea, target market, finances and action steps, and helps raise support.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-028",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Entrepreneurial Skills-II",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Market research is done to understand:",
+  "options_en": [
+   "Only the owner's preferences",
+   "Office furniture prices",
+   "Government holidays",
+   "Customer needs and competitors"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Market research studies customers, demand and competitors so the product fits the market.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-029",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Green Skills-II",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "E-waste refers to:",
+  "options_en": [
+   "Discarded electronic devices",
+   "Food waste",
+   "Garden waste",
+   "Paper waste"
+  ],
+  "answer_index": 0,
+  "explanation_en": "E-waste is end-of-life electronic equipment such as old phones, computers and batteries.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-030",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Green Skills-II",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The safest way to dispose of e-waste is to:",
+  "options_en": [
+   "Burn it in the open",
+   "Give it to an authorised e-waste recycler",
+   "Throw it in a river",
+   "Bury it in the school garden"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Authorised recyclers recover useful materials and handle toxic parts of e-waste safely.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-031",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Digital Documentation (Advanced) using LibreOffice Writer",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A table of contents in Writer is generated automatically from:",
+  "options_en": [
+   "Page numbers typed by hand",
+   "The file name",
+   "Heading styles applied in the document",
+   "Images in the document"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Writer builds a table of contents from paragraphs formatted with heading styles.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-032",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Digital Documentation (Advanced) using LibreOffice Writer",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Track Changes in Writer is used to:",
+  "options_en": [
+   "Lock the document forever",
+   "Change the document password",
+   "Convert the file to a spreadsheet",
+   "Record edits so they can be reviewed and accepted or rejected"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Track Changes marks insertions and deletions so reviewers can accept or reject each edit.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-033",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Electronic Spreadsheet (Advanced) using LibreOffice Calc",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In Calc, the reference $A$1 is called:",
+  "options_en": [
+   "An absolute reference",
+   "A relative reference",
+   "A mixed reference",
+   "A named range"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Dollar signs fix both column and row, so $A$1 does not change when the formula is copied.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-034",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Electronic Spreadsheet (Advanced) using LibreOffice Calc",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "The Goal Seek tool in Calc is used to:",
+  "options_en": [
+   "Sort data alphabetically",
+   "Find the input value needed to reach a desired result",
+   "Draw a chart",
+   "Protect the sheet with a password"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Goal Seek works backwards from a target result to find the input value that produces it.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-035",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Electronic Spreadsheet (Advanced) using LibreOffice Calc",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which formula returns 'Pass' when the marks in B2 are 40 or more, and 'Fail' otherwise?",
+  "options_en": [
+   "=SUM(B2,\"Pass\")",
+   "=IF(B2<40,\"Pass\",\"Fail\")",
+   "=IF(B2>=40,\"Pass\",\"Fail\")",
+   "=IF(B2=40,\"Fail\",\"Pass\")"
+  ],
+  "answer_index": 2,
+  "explanation_en": "IF tests a condition: =IF(B2>=40,\"Pass\",\"Fail\") returns Pass when B2 is at least 40.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-036",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Database Management System using LibreOffice Base",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In a database table, a record is:",
+  "options_en": [
+   "A single column",
+   "A type of query",
+   "The table name",
+   "One complete row of data"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Each row in a table is a record; each column is a field.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-037",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Database Management System using LibreOffice Base",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A query in LibreOffice Base is used to:",
+  "options_en": [
+   "Retrieve and filter data matching chosen criteria",
+   "Print the whole database only",
+   "Design the table colours",
+   "Delete the database"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Queries extract records that meet specified conditions from one or more tables.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-038",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Database Management System using LibreOffice Base",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Which data type is most suitable for storing a student's date of birth?",
+  "options_en": [
+   "Text",
+   "Date",
+   "Boolean",
+   "Image"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The Date type stores calendar dates and allows date calculations and sorting.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-039",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Maintain Healthy, Safe and Secure Working Environment",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The 20-20-20 rule for reducing eye strain says every 20 minutes you should:",
+  "options_en": [
+   "Close your eyes for 20 minutes",
+   "Blink 20 times quickly",
+   "Look at something 20 feet away for 20 seconds",
+   "Turn off the monitor for 20 seconds"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Looking at a distant object for 20 seconds every 20 minutes relaxes the eye muscles.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-040",
+  "class": 10,
+  "subject": "Information Technology",
+  "chapter": "Maintain Healthy, Safe and Secure Working Environment",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A strong password should:",
+  "options_en": [
+   "Be your date of birth",
+   "Be the same for every account",
+   "Be shared with close friends",
+   "Mix letters, numbers and symbols and stay private"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Strong, unique passwords that are never shared protect accounts from unauthorised access.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-041",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Patterns in Mathematics",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the next number in the pattern 3, 6, 11, 18, ...?",
+  "options_en": [
+   "24",
+   "25",
+   "27",
+   "30"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The differences grow by 2 each time: +3, +5, +7, so the next step is +9, giving 27.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-042",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Lines and Angles",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A straight angle measures:",
+  "options_en": [
+   "90 degrees",
+   "180 degrees",
+   "270 degrees",
+   "360 degrees"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A straight line forms an angle of 180 degrees; a right angle is 90 degrees.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-043",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Number Play",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The sum of an even number and an odd number is always:",
+  "options_en": [
+   "Even",
+   "A multiple of 10",
+   "Odd",
+   "Zero"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Even + odd always gives an odd number, for example 4 + 3 = 7.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-044",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Data Handling and Presentation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a pictograph, one symbol represents 5 students. A row with 4 symbols represents:",
+  "options_en": [
+   "9 students",
+   "15 students",
+   "20 students",
+   "45 students"
+  ],
+  "answer_index": 2,
+  "explanation_en": "4 symbols x 5 students per symbol = 20 students.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-045",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Prime Time",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "How many prime numbers are there between 10 and 20?",
+  "options_en": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The primes between 10 and 20 are 11, 13, 17 and 19 - four in all.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-046",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Perimeter and Area",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The perimeter of a square with side 7 cm is:",
+  "options_en": [
+   "14 cm",
+   "21 cm",
+   "28 cm",
+   "49 cm"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Perimeter of a square = 4 x side = 4 x 7 = 28 cm.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-047",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Fractions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is 3/4 of 24?",
+  "options_en": [
+   "12",
+   "16",
+   "18",
+   "20"
+  ],
+  "answer_index": 2,
+  "explanation_en": "One quarter of 24 is 6, so three quarters is 3 x 6 = 18.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-048",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Symmetry",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "How many lines of symmetry does a square have?",
+  "options_en": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A square can be folded along both diagonals and both midlines - 4 lines of symmetry.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-049",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "The Other Side of Zero",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these temperatures is the coldest?",
+  "options_en": [
+   "-2 degrees C",
+   "0 degrees C",
+   "-9 degrees C",
+   "3 degrees C"
+  ],
+  "answer_index": 2,
+  "explanation_en": "On the number line, -9 lies furthest left, so it is the smallest and coldest value.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-050",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Introduction to Artificial Intelligence and Everyday Examples",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is an everyday example of Artificial Intelligence?",
+  "options_en": [
+   "A bicycle bell",
+   "A voice assistant that answers questions",
+   "A printed calendar",
+   "A wooden ruler"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Voice assistants use AI to understand speech and respond, unlike simple mechanical objects.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-051",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Basic Data Concepts",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Data is best described as:",
+  "options_en": [
+   "Only pictures",
+   "A type of computer",
+   "Raw facts and figures that can be processed",
+   "Finished reports only"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Data is raw facts and figures; processing it gives meaningful information.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-052",
+  "class": 6,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Ethics and Digital Responsibility",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which action shows digital responsibility?",
+  "options_en": [
+   "Sharing a friend's photo without asking",
+   "Posting mean comments anonymously",
+   "Copying homework from the internet",
+   "Using a strong password and keeping it private"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Keeping passwords private and respecting others' consent are part of responsible digital behaviour.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-053",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Large Numbers Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "One lakh is equal to:",
+  "options_en": [
+   "10,000",
+   "100,000",
+   "1,000,000",
+   "10,000,000"
+  ],
+  "answer_index": 1,
+  "explanation_en": "One lakh = 100 thousand = 100,000.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-054",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Arithmetic Expressions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The value of 3 + 4 x 2 is:",
+  "options_en": [
+   "14",
+   "11",
+   "24",
+   "9"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Multiplication is done before addition: 4 x 2 = 8, then 3 + 8 = 11.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-055",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "A Peek Beyond the Point",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The decimal 0.5 is equal to which fraction?",
+  "options_en": [
+   "1/5",
+   "1/50",
+   "5/10 simplified to 1/2",
+   "5/1"
+  ],
+  "answer_index": 2,
+  "explanation_en": "0.5 means 5 tenths, which simplifies to 1/2.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-056",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Expressions using Letter-Numbers",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "If x + 5 = 12, then x equals:",
+  "options_en": [
+   "5",
+   "6",
+   "7",
+   "17"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Subtracting 5 from both sides gives x = 12 - 5 = 7.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-057",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Parallel and Intersecting Lines",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Parallel lines in a plane:",
+  "options_en": [
+   "Never meet and stay the same distance apart",
+   "Meet at one point",
+   "Always form a triangle",
+   "Cross at right angles"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Parallel lines never intersect and remain equidistant.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-058",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Number Play",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A number is divisible by 3 when:",
+  "options_en": [
+   "Its last digit is 3",
+   "The sum of its digits is divisible by 3",
+   "It ends with an even digit",
+   "It has exactly 3 digits"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The divisibility rule for 3 uses the sum of the digits.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-059",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "A Tale of Three Intersecting Lines",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Two angles of a triangle are 50 degrees and 60 degrees. The third angle is:",
+  "options_en": [
+   "60 degrees",
+   "70 degrees",
+   "80 degrees",
+   "110 degrees"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Angles of a triangle sum to 180 degrees, so the third is 180 - 50 - 60 = 70 degrees.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-060",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Working with Fractions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "2/3 + 1/6 equals:",
+  "options_en": [
+   "3/9",
+   "5/6",
+   "3/6",
+   "1/2"
+  ],
+  "answer_index": 1,
+  "explanation_en": "2/3 = 4/6, and 4/6 + 1/6 = 5/6.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-061",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "AI Domains and Applications",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "An AI system that identifies objects in photos mainly uses which domain?",
+  "options_en": [
+   "Computer Vision",
+   "Natural Language Processing",
+   "Robotics only",
+   "Data entry"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Computer Vision deals with understanding images and video.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-062",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "AI in Industries",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In healthcare, AI is commonly used to:",
+  "options_en": [
+   "Replace all doctors",
+   "Support doctors by analysing medical images and records",
+   "Manufacture medicines by itself",
+   "Build hospital buildings"
+  ],
+  "answer_index": 1,
+  "explanation_en": "AI assists healthcare professionals, for example by flagging patterns in scans; it does not replace them.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-063",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Data Visualization and Analysis",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which chart is best for showing how temperature changes over a week?",
+  "options_en": [
+   "Pie chart",
+   "Pictograph",
+   "Line graph",
+   "Table of names"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Line graphs show trends and changes over time.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-064",
+  "class": 7,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Ethics and AI Bias Awareness",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "AI bias most often occurs when:",
+  "options_en": [
+   "The computer is too fast",
+   "Users ask too many questions",
+   "The screen is too bright",
+   "Training data is unrepresentative or unfair"
+  ],
+  "answer_index": 3,
+  "explanation_en": "If training data does not represent everyone fairly, the AI can learn biased patterns.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-065",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "A Square and A Cube",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The square of 12 is:",
+  "options_en": [
+   "24",
+   "124",
+   "144",
+   "122"
+  ],
+  "answer_index": 2,
+  "explanation_en": "12 squared = 12 x 12 = 144.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-066",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "A Square and A Cube",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The cube of 5 is:",
+  "options_en": [
+   "15",
+   "25",
+   "75",
+   "125"
+  ],
+  "answer_index": 3,
+  "explanation_en": "5 cubed = 5 x 5 x 5 = 125.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-067",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Power Play",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "2 raised to the power 5 (2^5) equals:",
+  "options_en": [
+   "10",
+   "16",
+   "25",
+   "32"
+  ],
+  "answer_index": 3,
+  "explanation_en": "2^5 = 2 x 2 x 2 x 2 x 2 = 32.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-068",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "A Story of Numbers",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "The binary number 101 represents which decimal number?",
+  "options_en": [
+   "3",
+   "5",
+   "6",
+   "101"
+  ],
+  "answer_index": 1,
+  "explanation_en": "101 in binary = 1x4 + 0x2 + 1x1 = 5.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-069",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Quadrilaterals",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The sum of the interior angles of a quadrilateral is:",
+  "options_en": [
+   "180 degrees",
+   "270 degrees",
+   "360 degrees",
+   "540 degrees"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A quadrilateral splits into two triangles, so its angles sum to 2 x 180 = 360 degrees.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-070",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Number Play",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The HCF of 12 and 18 is:",
+  "options_en": [
+   "3",
+   "6",
+   "9",
+   "36"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Common factors of 12 and 18 are 1, 2, 3 and 6; the highest is 6.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-071",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "We Distribute, Yet Things Multiply",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Using the distributive property, 7 x 98 can be calculated as:",
+  "options_en": [
+   "70 x 98",
+   "7 x 90 + 8",
+   "7 x 100 - 7 x 2",
+   "7 x 100 + 7 x 2"
+  ],
+  "answer_index": 2,
+  "explanation_en": "98 = 100 - 2, so 7 x 98 = 700 - 14 = 686.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-072",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Proportional Reasoning-1",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "If 3 pens cost Rs 45, then 5 pens of the same kind cost:",
+  "options_en": [
+   "Rs 60",
+   "Rs 65",
+   "Rs 90",
+   "Rs 75"
+  ],
+  "answer_index": 3,
+  "explanation_en": "One pen costs Rs 15, so 5 pens cost 5 x 15 = Rs 75.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-073",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "AI Project Lifecycle",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the first stage of the AI project lifecycle?",
+  "options_en": [
+   "Problem Scoping",
+   "Evaluation",
+   "Modelling",
+   "Data Exploration"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The lifecycle begins with Problem Scoping - defining the problem and goals - before collecting data.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-074",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "AI Project Lifecycle",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "In the AI project lifecycle, model evaluation is done to:",
+  "options_en": [
+   "Collect more raw data",
+   "Check how well the model performs on test data",
+   "Design the app logo",
+   "Delete the training data"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Evaluation measures the model's accuracy and fairness on data it has not been trained on.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-075",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Artificial Intelligence and Its Applications",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A chatbot that understands and replies in human language mainly uses:",
+  "options_en": [
+   "Computer Vision",
+   "3D printing",
+   "Natural Language Processing",
+   "Spreadsheet formulas"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Natural Language Processing (NLP) lets computers understand and generate human language.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-076",
+  "class": 8,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Data and Fairness in AI",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "To make an AI system fairer, its training data should be:",
+  "options_en": [
+   "From only one group of people",
+   "As small as possible",
+   "Kept secret from everyone",
+   "Balanced and representative of all users"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Representative, balanced data reduces bias and improves fairness for all groups.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-077",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "School Kitchen Garden",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is best added to soil to make it richer for vegetables?",
+  "options_en": [
+   "Compost",
+   "Plastic pieces",
+   "Sand only",
+   "Broken glass"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Compost adds nutrients and improves soil structure for healthy plant growth.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-078",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "School Kitchen Garden",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Seedlings are usually transplanted when they:",
+  "options_en": [
+   "Have just sprouted one tiny root",
+   "Have a few true leaves and are sturdy",
+   "Are fully grown plants",
+   "Have produced fruit"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Seedlings with a few true leaves are strong enough to survive transplanting.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-079",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "Biodiversity Register",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A biodiversity register records:",
+  "options_en": [
+   "Only the school timetable",
+   "Marks of students",
+   "Plants and animals found in an area",
+   "Books in the library"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A biodiversity register documents the variety of living species in a locality.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-080",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "Maker Skills",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Before using a craft knife or saw, the most important step is to:",
+  "options_en": [
+   "Work as fast as possible",
+   "Skip measuring",
+   "Ask a friend to hold the blade",
+   "Check safety rules and use protective gear if needed"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Safety first: know the tool, follow rules and use protective equipment.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-081",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "Animation and Games",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Animation creates movement by:",
+  "options_en": [
+   "Displaying a sequence of images quickly",
+   "Showing a single still picture",
+   "Playing loud music",
+   "Using only text"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Rapidly showing slightly different frames creates the illusion of motion.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-082",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "School Museum",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Labels in a school museum help visitors by:",
+  "options_en": [
+   "Hiding the objects",
+   "Giving information about each exhibit",
+   "Making objects heavier",
+   "Replacing the exhibits"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Labels explain what an exhibit is, where it came from and why it matters.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-083",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "Cooking without Fire",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which dish can be prepared without using fire?",
+  "options_en": [
+   "Boiled rice",
+   "Fried snacks",
+   "Fruit salad",
+   "Baked cake"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Fruit salad needs only washing, cutting and mixing - no cooking.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-084",
+  "class": 6,
+  "subject": "Vocational Education",
+  "chapter": "Maker Skills",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Measuring and marking before cutting material helps to:",
+  "options_en": [
+   "Waste more material",
+   "Slow down teamwork",
+   "Make tools blunt",
+   "Cut accurately and reduce mistakes"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Accurate measurement and marking lead to correct cuts and less wastage.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-085",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Plant Nursery",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A plant nursery is a place where:",
+  "options_en": [
+   "Young plants are grown and cared for before planting out",
+   "Only fruits are sold",
+   "Old trees are cut",
+   "Seeds are stored forever"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Nurseries raise seedlings and saplings until they are ready for gardens or fields.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-086",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "School Habitat Garden",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A habitat garden supports wildlife mainly by providing:",
+  "options_en": [
+   "Concrete paths",
+   "Native plants, water and shelter",
+   "Bright floodlights all night",
+   "Plastic flowers"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Native plants, water sources and shelter attract and support birds, butterflies and insects.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-087",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Tie and Dye",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In tie and dye, patterns are created by:",
+  "options_en": [
+   "Painting with a brush only",
+   "Cutting holes in cloth",
+   "Tying parts of cloth so dye cannot reach them",
+   "Ironing the cloth"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Tied or folded areas resist the dye, leaving patterns when the cloth is opened.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-088",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "AI Assistant",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A voice-based AI assistant works by first:",
+  "options_en": [
+   "Printing the answer",
+   "Opening a book",
+   "Calling a teacher",
+   "Converting speech to text and understanding the request"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Speech recognition turns voice into text, then the assistant interprets and responds.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-089",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Storytime with Puppets",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Puppets are useful in storytelling because they:",
+  "options_en": [
+   "Bring characters to life and hold attention",
+   "Make stories longer only",
+   "Replace the story",
+   "Need no practice"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Puppets visualise characters and actions, making stories engaging.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-090",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Family Health Handbook",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A family health handbook is useful for:",
+  "options_en": [
+   "Storing money",
+   "Recording vaccinations, illnesses and health check-ups",
+   "Writing poems",
+   "Planning holidays only"
+  ],
+  "answer_index": 1,
+  "explanation_en": "It keeps an organised record of each family member's health history.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-091",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Planning for Kaushal Mela",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The first step in planning a Kaushal Mela stall is to:",
+  "options_en": [
+   "Spend the whole budget",
+   "Wait for visitors",
+   "Decide the product, roles and budget",
+   "Close the stall"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Planning the product, team roles and budget first makes the stall run smoothly.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-092",
+  "class": 7,
+  "subject": "Vocational Education",
+  "chapter": "Plant Nursery",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Seedlings in a nursery need regular watering mainly to:",
+  "options_en": [
+   "Wash the leaves for display",
+   "Attract insects",
+   "Make pots heavier",
+   "Keep the soil moist so roots can absorb water and nutrients"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Moist soil lets roots take up water and dissolved nutrients for growth.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-093",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Hydroponics - Growing Plants without Soil",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In hydroponics, plants grow in:",
+  "options_en": [
+   "Nutrient-rich water without soil",
+   "Dry sand only",
+   "Concrete",
+   "Oil"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Hydroponics feeds plant roots with a water solution containing dissolved nutrients.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-094",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Hydroponics - Growing Plants without Soil",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "One advantage of hydroponics is that it:",
+  "options_en": [
+   "Uses more land than fields",
+   "Can grow plants in small spaces using less water",
+   "Needs no nutrients",
+   "Works only in winter"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Hydroponic systems recycle water and fit in small spaces, using less water than soil farming.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-095",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Feeding and Caring for Farm Animals",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Farm animals need clean drinking water:",
+  "options_en": [
+   "Once a week",
+   "Only in summer",
+   "Available every day",
+   "Never, they get water from fodder only"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Animals need fresh, clean water daily for health and productivity.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-096",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Working with Wood and Bamboo",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Bamboo is considered an eco-friendly material because it:",
+  "options_en": [
+   "Grows very slowly",
+   "Is made of plastic",
+   "Cannot be reused",
+   "Grows fast and regrows after harvesting"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Bamboo grows rapidly and regenerates, making it a renewable material.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-097",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Home Automation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A home automation system that switches lights on when someone enters uses:",
+  "options_en": [
+   "A motion sensor",
+   "A thermometer only",
+   "A door lock",
+   "A water pump"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Motion sensors detect movement and trigger lights or alarms automatically.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-098",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Water Audit for Water Management",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A water audit in a school mainly helps to:",
+  "options_en": [
+   "Increase water bills",
+   "Find where water is used and wasted so it can be saved",
+   "Count students",
+   "Clean the tanks"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Auditing water use identifies leaks and wastage, guiding conservation steps.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-099",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Creating Advertisements for Small Businesses",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A good advertisement for a small business should clearly show:",
+  "options_en": [
+   "Only the owner's photo",
+   "Long paragraphs of history",
+   "The product, its benefit and how to buy it",
+   "Competitors' prices only"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Effective ads highlight the product, its benefit and contact or buying details.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-100",
+  "class": 8,
+  "subject": "Vocational Education",
+  "chapter": "Planning for Kaushal Mela",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "If a stall spends Rs 400 on materials and sells products worth Rs 650, its profit is:",
+  "options_en": [
+   "Rs 150",
+   "Rs 1,050",
+   "Rs 450",
+   "Rs 250"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Profit = selling price - cost = 650 - 400 = Rs 250.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-101",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Introduction to Agricultural Practices",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Crop rotation means:",
+  "options_en": [
+   "Growing different crops in sequence on the same field",
+   "Growing the same crop every season",
+   "Turning the field round",
+   "Watering crops in a circle"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Rotating crops maintains soil fertility and reduces pest build-up.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-102",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Introduction to Agricultural Practices",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which practice helps conserve soil moisture in farming?",
+  "options_en": [
+   "Burning all crop residue",
+   "Mulching the soil surface",
+   "Deep ploughing daily",
+   "Removing all plants"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Mulch covers soil, reducing evaporation and weed growth.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-103",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Rooftop Gardening",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A key requirement for rooftop gardening is:",
+  "options_en": [
+   "Very tall trees",
+   "No sunlight at all",
+   "A roof that can bear the weight of soil and water",
+   "A swimming pool"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The roof structure must safely support containers, soil and water weight.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-104",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Rooftop Gardening",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Lightweight growing medium is preferred on rooftops because it:",
+  "options_en": [
+   "Looks better",
+   "Grows plants without sunlight",
+   "Needs no water",
+   "Reduces load on the roof structure"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Cocopeat and similar light media reduce structural load while holding moisture.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-105",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Precision Farming",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Precision farming uses technology mainly to:",
+  "options_en": [
+   "Give each part of the field exactly what it needs",
+   "Apply the same amount of fertiliser everywhere",
+   "Replace seeds with sensors",
+   "Avoid measuring anything"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Sensors, GPS and data help apply water and fertiliser precisely where needed.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-106",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Precision Farming",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Soil moisture sensors in precision farming help farmers to:",
+  "options_en": [
+   "Predict market prices",
+   "Irrigate only when and where the soil is dry",
+   "Harvest automatically",
+   "Change the weather"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Moisture data prevents over- and under-watering, saving water and improving yield.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-107",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Additional Vocations - Work with Life Forms",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Beekeeping is mainly valued because bees:",
+  "options_en": [
+   "Eat crop pests",
+   "Make soil fertile directly",
+   "Pollinate crops and produce honey",
+   "Guard the fields"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Bees pollinate many crops and also yield honey and wax.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-108",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Shaping Materials",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which tool is used to smooth a wooden surface?",
+  "options_en": [
+   "Hammer",
+   "Pliers",
+   "Screwdriver",
+   "Sandpaper"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Sandpaper abrades and smooths wood surfaces.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-109",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Shaping Materials",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Clay must be kneaded before pottery mainly to:",
+  "options_en": [
+   "Remove air bubbles and make it uniform",
+   "Change its colour",
+   "Make it dry faster",
+   "Add water"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Wedging clay removes air pockets that could crack the piece during firing.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-110",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Construction",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The foundation of a building is important because it:",
+  "options_en": [
+   "Decorates the building",
+   "Transfers the building's load safely to the ground",
+   "Stores water",
+   "Holds the roof tiles"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Foundations spread the structure's weight onto firm ground.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-111",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Construction",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A plumb line (sahul) is used in construction to check:",
+  "options_en": [
+   "Horizontal level of floors",
+   "Depth of digging",
+   "Vertical alignment of walls",
+   "Colour of paint"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A plumb bob hangs vertically under gravity, showing true vertical alignment.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-112",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Apparel",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Before stitching a garment, the first step is to:",
+  "options_en": [
+   "Iron the finished garment",
+   "Wash the cloth after stitching",
+   "Attach buttons",
+   "Take body measurements"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Accurate measurements are needed before drafting and cutting the pattern.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-113",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Apparel",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Seam allowance in stitching refers to:",
+  "options_en": [
+   "Extra cloth left beyond the stitching line",
+   "The length of thread",
+   "A discount on cloth",
+   "The size of buttons"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Seam allowance is the margin between the cut edge and the stitch line.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-114",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Additional Vocations - Work with Machines and Materials",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Before repairing any electrical appliance, one must first:",
+  "options_en": [
+   "Open it while plugged in",
+   "Switch off and unplug the power supply",
+   "Pour water on it",
+   "Remove all screws quickly"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Disconnecting power prevents electric shock during repair.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-115",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Personal and Lifestyle Services",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In personal services such as a salon, hygiene is maintained by:",
+  "options_en": [
+   "Reusing towels for all clients",
+   "Skipping hand washing",
+   "Cleaning and disinfecting tools after each client",
+   "Sharing combs without cleaning"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Disinfecting tools between clients prevents spread of infections.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-116",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Personal and Lifestyle Services",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Good customer service in lifestyle services includes:",
+  "options_en": [
+   "Ignoring customer preferences",
+   "Refusing feedback",
+   "Rushing every client",
+   "Listening to the customer and explaining options politely"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Listening and clear, polite communication build customer trust.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-117",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Healthcare",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Hand hygiene in healthcare is important because it:",
+  "options_en": [
+   "Prevents the spread of infections",
+   "Makes hands look clean only",
+   "Replaces all medicines",
+   "Is needed only for doctors"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Proper hand washing is one of the most effective ways to stop infection spread.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-118",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Healthcare",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A normal adult resting pulse rate is roughly:",
+  "options_en": [
+   "20-30 beats per minute",
+   "60-100 beats per minute",
+   "120-150 beats per minute",
+   "200 beats per minute"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A healthy adult's resting heart rate is typically 60-100 beats per minute.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-119",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Tourism",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A tour guide's main role is to:",
+  "options_en": [
+   "Sell tickets only",
+   "Drive every vehicle",
+   "Inform and assist visitors about places they visit",
+   "Cook for tourists"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Guides explain the history and significance of places and help visitors.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w6-120",
+  "class": 9,
+  "subject": "Skill Education",
+  "chapter": "Additional Vocations - Work in Human Services",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Human services work, such as caring for the elderly, requires most of all:",
+  "options_en": [
+   "Physical strength only",
+   "Knowledge of machines",
+   "Fast typing",
+   "Empathy, patience and communication skills"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Caring roles depend on empathy, patience and clear, kind communication.",
+  "source": "authored-wave6",
+  "source_label": "Success Squad authored practice"
+ }
+]

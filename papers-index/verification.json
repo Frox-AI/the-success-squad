@@ -1,0 +1,161 @@
+{
+ "sampled": 85,
+ "ok": 79,
+ "by_source": {
+  "Adda247": [
+   "200",
+   "200",
+   "206",
+   "200",
+   "200"
+  ],
+  "BYJU'S Maths/Physics": [
+   "200"
+  ],
+  "CBSE (official previous-year papers)": [
+   "206",
+   "206",
+   "206",
+   "206",
+   "206"
+  ],
+  "CBSE Academic (official)": [
+   "404",
+   "206",
+   "206",
+   "206",
+   "206"
+  ],
+  "CBSEAcademic.in (independent)": [
+   "206",
+   "206",
+   "206",
+   "206",
+   "206"
+  ],
+  "CBSETuts": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "CollegeDunia": [
+   "403",
+   "403",
+   "403",
+   "403",
+   "403"
+  ],
+  "Extramarks": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "FreshersLive": [
+   "200"
+  ],
+  "Hindustan Times Education": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "Jagran Josh": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "KopyKitab": [
+   "206",
+   "206",
+   "200",
+   "206",
+   "206"
+  ],
+  "LearnCBSE": [
+   "206",
+   "200",
+   "200",
+   "206",
+   "206"
+  ],
+  "Oliveboard": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "Physics Wallah": [
+   "206",
+   "206",
+   "206"
+  ],
+  "SchoolMyKids": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "StudiesToday": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "Vedantu": [
+   "200",
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "myCBSEguide": [
+   "206",
+   "200",
+   "200",
+   "200",
+   "200"
+  ]
+ },
+ "failures": [
+  {
+   "source": "CBSE Academic (official)",
+   "code": "404",
+   "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2020_21/Arabic-MS.pdf"
+  },
+  {
+   "source": "CollegeDunia",
+   "code": "403",
+   "url": "https://collegedunia.com/articles/e-734-cbse-class-10-science-question-paper-2016-with-answer-key-march-2-set-3-531-3"
+  },
+  {
+   "source": "CollegeDunia",
+   "code": "403",
+   "url": "https://collegedunia.com/articles/e-734-cbse-class-10-science-question-paper-2016-with-answer-key-march-2-set-2-31-2-2"
+  },
+  {
+   "source": "CollegeDunia",
+   "code": "403",
+   "url": "https://collegedunia.com/articles/e-734-cbse-class-10-odia-question-paper-2019-with-answer-key-march-5"
+  },
+  {
+   "source": "CollegeDunia",
+   "code": "403",
+   "url": "https://collegedunia.com/articles/e-734-cbse-class-10-assamese-question-paper-2018-with-answer-key-march-20-set-4"
+  },
+  {
+   "source": "CollegeDunia",
+   "code": "403",
+   "url": "https://collegedunia.com/articles/e-734-cbse-class-10-nepali-question-paper-2016-with-answer-key-march-21-set-4-17"
+  }
+ ]
+}

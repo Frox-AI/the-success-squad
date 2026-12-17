@@ -1,0 +1,581 @@
+{
+ "note": "Curated school vocabulary for word-of-the-day and dictionary lookup.",
+ "items": [
+  {
+   "word": "abundant",
+   "partOfSpeech": "adjective",
+   "definition": "Present in large quantities; more than enough.",
+   "example": "The garden had abundant sunlight all day."
+  },
+  {
+   "word": "accurate",
+   "partOfSpeech": "adjective",
+   "definition": "Correct and exact, without mistakes.",
+   "example": "Please give an accurate measurement of the room."
+  },
+  {
+   "word": "achieve",
+   "partOfSpeech": "verb",
+   "definition": "To succeed in reaching a goal through effort.",
+   "example": "With daily practice, you can achieve your target score."
+  },
+  {
+   "word": "ancient",
+   "partOfSpeech": "adjective",
+   "definition": "Very old; belonging to a long time ago.",
+   "example": "We read about ancient Egypt in history class."
+  },
+  {
+   "word": "apparent",
+   "partOfSpeech": "adjective",
+   "definition": "Clearly visible or understood; obvious.",
+   "example": "It was apparent that she had studied well."
+  },
+  {
+   "word": "approach",
+   "partOfSpeech": "verb",
+   "definition": "To come near to something or someone.",
+   "example": "The train began to approach the station."
+  },
+  {
+   "word": "arrange",
+   "partOfSpeech": "verb",
+   "definition": "To put things in a neat or planned order.",
+   "example": "Arrange the books by subject on the shelf."
+  },
+  {
+   "word": "brilliant",
+   "partOfSpeech": "adjective",
+   "definition": "Extremely clever or impressive; very bright.",
+   "example": "She gave a brilliant answer in the quiz."
+  },
+  {
+   "word": "calm",
+   "partOfSpeech": "adjective",
+   "definition": "Peaceful and not worried or excited.",
+   "example": "Stay calm and read the question again."
+  },
+  {
+   "word": "capture",
+   "partOfSpeech": "verb",
+   "definition": "To catch or take control of something.",
+   "example": "The photograph captured the sunset perfectly."
+  },
+  {
+   "word": "careful",
+   "partOfSpeech": "adjective",
+   "definition": "Taking care to avoid mistakes or danger.",
+   "example": "Be careful while crossing the road."
+  },
+  {
+   "word": "challenge",
+   "partOfSpeech": "noun",
+   "definition": "Something difficult that tests your ability.",
+   "example": "The last maths problem was a real challenge."
+  },
+  {
+   "word": "chapter",
+   "partOfSpeech": "noun",
+   "definition": "A main division of a book.",
+   "example": "We finished the first chapter today."
+  },
+  {
+   "word": "collect",
+   "partOfSpeech": "verb",
+   "definition": "To gather things together.",
+   "example": "Collect your worksheets before leaving."
+  },
+  {
+   "word": "compare",
+   "partOfSpeech": "verb",
+   "definition": "To examine how two things are similar or different.",
+   "example": "Compare the two fractions before answering."
+  },
+  {
+   "word": "complete",
+   "partOfSpeech": "adjective",
+   "definition": "Having all parts; finished.",
+   "example": "The puzzle is now complete."
+  },
+  {
+   "word": "concentrate",
+   "partOfSpeech": "verb",
+   "definition": "To focus your attention on one thing.",
+   "example": "Turn off the TV so you can concentrate."
+  },
+  {
+   "word": "confident",
+   "partOfSpeech": "adjective",
+   "definition": "Feeling sure about your abilities.",
+   "example": "He felt confident before the exam."
+  },
+  {
+   "word": "consider",
+   "partOfSpeech": "verb",
+   "definition": "To think carefully about something.",
+   "example": "Consider all the options before choosing."
+  },
+  {
+   "word": "constant",
+   "partOfSpeech": "adjective",
+   "definition": "Happening all the time; not changing.",
+   "example": "The fan made a constant humming sound."
+  },
+  {
+   "word": "curious",
+   "partOfSpeech": "adjective",
+   "definition": "Eager to know or learn something.",
+   "example": "Curious students ask good questions."
+  },
+  {
+   "word": "decide",
+   "partOfSpeech": "verb",
+   "definition": "To choose after thinking.",
+   "example": "We must decide which project to do first."
+  },
+  {
+   "word": "delicate",
+   "partOfSpeech": "adjective",
+   "definition": "Easily damaged; needing careful handling.",
+   "example": "The delicate glass vase sits on the top shelf."
+  },
+  {
+   "word": "describe",
+   "partOfSpeech": "verb",
+   "definition": "To say what something is like in words.",
+   "example": "Describe the water cycle in your own words."
+  },
+  {
+   "word": "discover",
+   "partOfSpeech": "verb",
+   "definition": "To find something for the first time.",
+   "example": "Scientists discover new species every year."
+  },
+  {
+   "word": "effort",
+   "partOfSpeech": "noun",
+   "definition": "The energy or work used to do something.",
+   "example": "Your effort in practice shows in your marks."
+  },
+  {
+   "word": "enormous",
+   "partOfSpeech": "adjective",
+   "definition": "Extremely large in size.",
+   "example": "An enormous elephant stood by the river."
+  },
+  {
+   "word": "essential",
+   "partOfSpeech": "adjective",
+   "definition": "Absolutely necessary; very important.",
+   "example": "Water is essential for all living things."
+  },
+  {
+   "word": "estimate",
+   "partOfSpeech": "verb",
+   "definition": "To roughly calculate a value.",
+   "example": "Estimate the answer before solving exactly."
+  },
+  {
+   "word": "evidence",
+   "partOfSpeech": "noun",
+   "definition": "Facts or signs that show something is true.",
+   "example": "The footprints were evidence that someone had passed."
+  },
+  {
+   "word": "exactly",
+   "partOfSpeech": "adverb",
+   "definition": "Precisely; in every detail.",
+   "example": "The bell rang at exactly nine o'clock."
+  },
+  {
+   "word": "examine",
+   "partOfSpeech": "verb",
+   "definition": "To look at something closely and carefully.",
+   "example": "Examine the leaf under a magnifying glass."
+  },
+  {
+   "word": "example",
+   "partOfSpeech": "noun",
+   "definition": "Something that shows what a group is like.",
+   "example": "Give an example of a prime number."
+  },
+  {
+   "word": "explain",
+   "partOfSpeech": "verb",
+   "definition": "To make something clear by describing it.",
+   "example": "Please explain how you got this answer."
+  },
+  {
+   "word": "explore",
+   "partOfSpeech": "verb",
+   "definition": "To travel through or investigate a place or idea.",
+   "example": "We will explore the museum on Saturday."
+  },
+  {
+   "word": "familiar",
+   "partOfSpeech": "adjective",
+   "definition": "Well known from experience.",
+   "example": "This song sounds familiar to me."
+  },
+  {
+   "word": "frequent",
+   "partOfSpeech": "adjective",
+   "definition": "Happening often.",
+   "example": "Frequent revision helps you remember better."
+  },
+  {
+   "word": "generous",
+   "partOfSpeech": "adjective",
+   "definition": "Willing to give or share freely.",
+   "example": "She is generous with her time and notes."
+  },
+  {
+   "word": "genuine",
+   "partOfSpeech": "adjective",
+   "definition": "Real and sincere, not fake.",
+   "example": "He showed genuine interest in science."
+  },
+  {
+   "word": "gradual",
+   "partOfSpeech": "adjective",
+   "definition": "Happening slowly over time.",
+   "example": "There was a gradual improvement in her handwriting."
+  },
+  {
+   "word": "habit",
+   "partOfSpeech": "noun",
+   "definition": "Something you do regularly, often without thinking.",
+   "example": "Reading daily is a good habit."
+  },
+  {
+   "word": "honest",
+   "partOfSpeech": "adjective",
+   "definition": "Truthful and sincere.",
+   "example": "An honest answer is always respected."
+  },
+  {
+   "word": "identify",
+   "partOfSpeech": "verb",
+   "definition": "To recognise and name something.",
+   "example": "Identify the noun in this sentence."
+  },
+  {
+   "word": "imagine",
+   "partOfSpeech": "verb",
+   "definition": "To form a picture or idea in your mind.",
+   "example": "Imagine life on another planet."
+  },
+  {
+   "word": "improve",
+   "partOfSpeech": "verb",
+   "definition": "To become or make something better.",
+   "example": "Practice will improve your speed."
+  },
+  {
+   "word": "include",
+   "partOfSpeech": "verb",
+   "definition": "To have something as part of a whole.",
+   "example": "The price includes a free notebook."
+  },
+  {
+   "word": "increase",
+   "partOfSpeech": "verb",
+   "definition": "To become larger in amount or number.",
+   "example": "Prices increase when demand is high."
+  },
+  {
+   "word": "independent",
+   "partOfSpeech": "adjective",
+   "definition": "Free from control by others; able to act alone.",
+   "example": "India became independent in 1947."
+  },
+  {
+   "word": "journey",
+   "partOfSpeech": "noun",
+   "definition": "Travel from one place to another.",
+   "example": "The journey to the hills took six hours."
+  },
+  {
+   "word": "knowledge",
+   "partOfSpeech": "noun",
+   "definition": "Information and understanding gained through learning.",
+   "example": "Knowledge grows when it is shared."
+  },
+  {
+   "word": "library",
+   "partOfSpeech": "noun",
+   "definition": "A place or collection of books for reading or borrowing.",
+   "example": "Our school library has thousands of books."
+  },
+  {
+   "word": "measure",
+   "partOfSpeech": "verb",
+   "definition": "To find the size, length or amount of something.",
+   "example": "Measure the line with a ruler."
+  },
+  {
+   "word": "memory",
+   "partOfSpeech": "noun",
+   "definition": "The ability to remember things.",
+   "example": "Music helps improve memory."
+  },
+  {
+   "word": "necessary",
+   "partOfSpeech": "adjective",
+   "definition": "Needed; required.",
+   "example": "It is necessary to revise before the test."
+  },
+  {
+   "word": "observe",
+   "partOfSpeech": "verb",
+   "definition": "To watch something carefully.",
+   "example": "Observe how the plant grows each week."
+  },
+  {
+   "word": "opportunity",
+   "partOfSpeech": "noun",
+   "definition": "A chance to do something.",
+   "example": "This competition is a great opportunity."
+  },
+  {
+   "word": "ordinary",
+   "partOfSpeech": "adjective",
+   "definition": "Normal; not special or unusual.",
+   "example": "It was an ordinary school day."
+  },
+  {
+   "word": "organise",
+   "partOfSpeech": "verb",
+   "definition": "To arrange things in a planned way.",
+   "example": "Organise your notes chapter by chapter."
+  },
+  {
+   "word": "patient",
+   "partOfSpeech": "adjective",
+   "definition": "Able to wait calmly without getting annoyed.",
+   "example": "Be patient while the experiment finishes."
+  },
+  {
+   "word": "peculiar",
+   "partOfSpeech": "adjective",
+   "definition": "Strange or unusual.",
+   "example": "There was a peculiar smell in the lab."
+  },
+  {
+   "word": "perhaps",
+   "partOfSpeech": "adverb",
+   "definition": "Maybe; possibly.",
+   "example": "Perhaps we will finish early today."
+  },
+  {
+   "word": "popular",
+   "partOfSpeech": "adjective",
+   "definition": "Liked by many people.",
+   "example": "Cricket is a popular sport in India."
+  },
+  {
+   "word": "prepare",
+   "partOfSpeech": "verb",
+   "definition": "To get ready for something.",
+   "example": "Prepare your bag the night before."
+  },
+  {
+   "word": "prevent",
+   "partOfSpeech": "verb",
+   "definition": "To stop something from happening.",
+   "example": "Washing hands helps prevent illness."
+  },
+  {
+   "word": "produce",
+   "partOfSpeech": "verb",
+   "definition": "To make or create something.",
+   "example": "Plants produce oxygen during photosynthesis."
+  },
+  {
+   "word": "protect",
+   "partOfSpeech": "verb",
+   "definition": "To keep someone or something safe.",
+   "example": "Trees protect the soil from erosion."
+  },
+  {
+   "word": "provide",
+   "partOfSpeech": "verb",
+   "definition": "To give or supply something needed.",
+   "example": "The school will provide the worksheets."
+  },
+  {
+   "word": "purpose",
+   "partOfSpeech": "noun",
+   "definition": "The reason for doing something.",
+   "example": "The purpose of the experiment is to test the idea."
+  },
+  {
+   "word": "rapid",
+   "partOfSpeech": "adjective",
+   "definition": "Happening very quickly.",
+   "example": "The river had a rapid current."
+  },
+  {
+   "word": "reason",
+   "partOfSpeech": "noun",
+   "definition": "A cause or explanation for something.",
+   "example": "Give a reason for your answer."
+  },
+  {
+   "word": "recent",
+   "partOfSpeech": "adjective",
+   "definition": "Happening a short time ago.",
+   "example": "In recent years, online classes have grown."
+  },
+  {
+   "word": "regular",
+   "partOfSpeech": "adjective",
+   "definition": "Happening at fixed times; usual.",
+   "example": "Regular practice builds strong skills."
+  },
+  {
+   "word": "remember",
+   "partOfSpeech": "verb",
+   "definition": "To keep something in your mind or bring it back.",
+   "example": "Remember to carry your admit card."
+  },
+  {
+   "word": "require",
+   "partOfSpeech": "verb",
+   "definition": "To need something.",
+   "example": "This question requires careful reading."
+  },
+  {
+   "word": "respect",
+   "partOfSpeech": "noun",
+   "definition": "Admiration and polite regard for someone.",
+   "example": "We should show respect to our teachers."
+  },
+  {
+   "word": "responsible",
+   "partOfSpeech": "adjective",
+   "definition": "Having a duty to take care of something.",
+   "example": "Each student is responsible for their own bag."
+  },
+  {
+   "word": "result",
+   "partOfSpeech": "noun",
+   "definition": "Something that happens because of an action.",
+   "example": "The result of the test was announced today."
+  },
+  {
+   "word": "scientific",
+   "partOfSpeech": "adjective",
+   "definition": "Relating to science or its methods.",
+   "example": "Use a scientific method to test your idea."
+  },
+  {
+   "word": "separate",
+   "partOfSpeech": "verb",
+   "definition": "To divide into different parts.",
+   "example": "Separate the mixture using a filter."
+  },
+  {
+   "word": "similar",
+   "partOfSpeech": "adjective",
+   "definition": "Almost the same, but not exactly.",
+   "example": "These two triangles look similar."
+  },
+  {
+   "word": "solution",
+   "partOfSpeech": "noun",
+   "definition": "An answer to a problem; a mixture of substances dissolved in a liquid.",
+   "example": "We found the solution to the equation."
+  },
+  {
+   "word": "specific",
+   "partOfSpeech": "adjective",
+   "definition": "Clearly defined; particular.",
+   "example": "Give a specific example from the chapter."
+  },
+  {
+   "word": "suggest",
+   "partOfSpeech": "verb",
+   "definition": "To put forward an idea for consideration.",
+   "example": "I suggest revising one chapter every day."
+  },
+  {
+   "word": "support",
+   "partOfSpeech": "verb",
+   "definition": "To help or hold up something.",
+   "example": "Friends support each other during exams."
+  },
+  {
+   "word": "surround",
+   "partOfSpeech": "verb",
+   "definition": "To be all around something.",
+   "example": "Tall trees surround the school ground."
+  },
+  {
+   "word": "therefore",
+   "partOfSpeech": "adverb",
+   "definition": "For that reason; as a result.",
+   "example": "It rained heavily; therefore, the match was postponed."
+  },
+  {
+   "word": "thorough",
+   "partOfSpeech": "adjective",
+   "definition": "Complete and careful in every detail.",
+   "example": "Do a thorough revision of the chapter."
+  },
+  {
+   "word": "tradition",
+   "partOfSpeech": "noun",
+   "definition": "A custom passed down over time.",
+   "example": "Lighting diyas is a Diwali tradition."
+  },
+  {
+   "word": "unique",
+   "partOfSpeech": "adjective",
+   "definition": "Being the only one of its kind.",
+   "example": "Every fingerprint is unique."
+  },
+  {
+   "word": "valuable",
+   "partOfSpeech": "adjective",
+   "definition": "Worth a lot; very useful or important.",
+   "example": "Time is valuable during an exam."
+  },
+  {
+   "word": "various",
+   "partOfSpeech": "adjective",
+   "definition": "Several different kinds.",
+   "example": "We studied various types of rocks."
+  },
+  {
+   "word": "victory",
+   "partOfSpeech": "noun",
+   "definition": "Success in a competition or battle.",
+   "example": "The team celebrated their victory."
+  },
+  {
+   "word": "visible",
+   "partOfSpeech": "adjective",
+   "definition": "Able to be seen.",
+   "example": "Stars become visible after sunset."
+  },
+  {
+   "word": "vocabulary",
+   "partOfSpeech": "noun",
+   "definition": "The words known or used by a person or language.",
+   "example": "Reading builds your vocabulary."
+  },
+  {
+   "word": "volunteer",
+   "partOfSpeech": "noun",
+   "definition": "A person who offers to do something without being paid.",
+   "example": "She is a volunteer at the school library."
+  },
+  {
+   "word": "wisdom",
+   "partOfSpeech": "noun",
+   "definition": "Good judgement gained from knowledge and experience.",
+   "example": "Wisdom comes from learning from mistakes."
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "generatedAt": "2026-12-14T01:15:45.538Z",
+ "base": "http://localhost:3100",
+ "indexTotal": 10605,
+ "sampled": 148,
+ "estimatedInSite": 9828,
+ "summary": {
+  "StudiesToday": {
+   "indexTotal": 6300,
+   "sampled": 24,
+   "ok": 24,
+   "counts": {
+    "pdf-extracted": 22,
+    "reader": 2
+   },
+   "estimatedInSite": 6300,
+   "failures": []
+  },
+  "CBSE Academic (official)": {
+   "indexTotal": 974,
+   "sampled": 12,
+   "ok": 12,
+   "counts": {
+    "pdf": 12
+   },
+   "estimatedInSite": 974,
+   "failures": []
+  },
+  "LearnCBSE": {
+   "indexTotal": 775,
+   "sampled": 12,
+   "ok": 1,
+   "counts": {
+    "fail": 11,
+    "reader": 1
+   },
+   "estimatedInSite": 65,
+   "failures": [
+    {
+     "title": "Cbse Sample Papers For Class 8 Social Science Set 1",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-class-8-social-science-set-1/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 9 Hindi B Set 6",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-class-9-hindi-b-set-6/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Pre Mid Term Exam Class 9 Social Science Paper 1",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-pre-mid-term-exam-class-9-social-science-paper-1/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Solved Cbse Sample Papers For Class 9 Science Set 6",
+     "url": "https://www.learncbse.in/solved-cbse-sample-papers-for-class-9-science-set-6/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Previous Year Question Papers Class 10 English 2019 Outside Delhi",
+     "url": "https://www.learncbse.in/cbse-previous-year-question-papers-class-10-english-2019-outside-delhi/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Class 10 Maths Question Paper 2015 Delhi",
+     "url": "https://www.learncbse.in/cbse-class-10-maths-question-paper-2015-delhi/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Previous Year Question Papers Class 10 Social Science Sa2 Delhi 2015",
+     "url": "https://www.learncbse.in/cbse-previous-year-question-papers-class-10-social-science-sa2-delhi-2015/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 English Set 11",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-class-10-english-set-11/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 Maths Basic Set 5",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-class-10-maths-basic-set-5/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 Social Science Set 1",
+     "url": "https://www.learncbse.in/cbse-sample-papers-for-class-10-social-science-set-1/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Solved Cbse Sample Papers For Class 10 Hindi A Set 2",
+     "url": "https://www.learncbse.in/solved-cbse-sample-papers-for-class-10-hindi-a-set-2/",
+     "reason": "upstream_blocked",
+     "status": 502
+    }
+   ]
+  },
+  "Vedantu": {
+   "indexTotal": 773,
+   "sampled": 12,
+   "ok": 12,
+   "counts": {
+    "pdf-extracted": 11,
+    "reader": 1
+   },
+   "estimatedInSite": 773,
+   "failures": []
+  },
+  "KopyKitab": {
+   "indexTotal": 521,
+   "sampled": 10,
+   "ok": 10,
+   "counts": {
+    "reader": 3,
+    "pdf-extracted": 7
+   },
+   "estimatedInSite": 521,
+   "failures": []
+  },
+  "CBSE (official previous-year papers)": {
+   "indexTotal": 500,
+   "sampled": 12,
+   "ok": 12,
+   "counts": {
+    "pdf": 12
+   },
+   "estimatedInSite": 500,
+   "failures": []
+  },
+  "Extramarks": {
+   "indexTotal": 216,
+   "sampled": 8,
+   "ok": 8,
+   "counts": {
+    "reader": 8
+   },
+   "estimatedInSite": 216,
+   "failures": []
+  },
+  "myCBSEguide": {
+   "indexTotal": 154,
+   "sampled": 8,
+   "ok": 8,
+   "counts": {
+    "reader": 8
+   },
+   "estimatedInSite": 154,
+   "failures": []
+  },
+  "Jagran Josh": {
+   "indexTotal": 115,
+   "sampled": 8,
+   "ok": 8,
+   "counts": {
+    "reader": 4,
+    "pdf-extracted": 4
+   },
+   "estimatedInSite": 115,
+   "failures": []
+  },
+  "CBSETuts": {
+   "indexTotal": 108,
+   "sampled": 8,
+   "ok": 3,
+   "counts": {
+    "reader": 3,
+    "fail": 5
+   },
+   "estimatedInSite": 41,
+   "failures": [
+    {
+     "title": "Cbse Sample Papers For Class 9 Science Paper 5",
+     "url": "https://www.cbsetuts.com/cbse-sample-papers-for-class-9-science-paper-5/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 English Communicative Set 3",
+     "url": "https://www.cbsetuts.com/cbse-sample-papers-for-class-10-english-communicative-set-3/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 English Set 5",
+     "url": "https://www.cbsetuts.com/cbse-sample-papers-for-class-10-english-set-5/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 Maths Standard Set 4",
+     "url": "https://www.cbsetuts.com/cbse-sample-papers-for-class-10-maths-standard-set-4/",
+     "reason": "upstream_blocked",
+     "status": 502
+    },
+    {
+     "title": "Cbse Sample Papers For Class 10 Science Set 2",
+     "url": "https://www.cbsetuts.com/cbse-sample-papers-for-class-10-science-set-2/",
+     "reason": "upstream_blocked",
+     "status": 502
+    }
+   ]
+  },
+  "Adda247": {
+   "indexTotal": 67,
+   "sampled": 6,
+   "ok": 6,
+   "counts": {
+    "pdf-extracted": 3,
+    "reader": 3
+   },
+   "estimatedInSite": 67,
+   "failures": []
+  },
+  "Oliveboard": {
+   "indexTotal": 45,
+   "sampled": 6,
+   "ok": 6,
+   "counts": {
+    "reader": 5,
+    "pdf-extracted": 1
+   },
+   "estimatedInSite": 45,
+   "failures": []
+  },
+  "Hindustan Times Education": {
+   "indexTotal": 30,
+   "sampled": 6,
+   "ok": 6,
+   "counts": {
+    "pdf-extracted": 2,
+    "reader": 4
+   },
+   "estimatedInSite": 30,
+   "failures": []
+  },
+  "CBSEAcademic.in (independent)": {
+   "indexTotal": 13,
+   "sampled": 6,
+   "ok": 6,
+   "counts": {
+    "reader": 5,
+    "pdf-extracted": 1
+   },
+   "estimatedInSite": 13,
+   "failures": []
+  },
+  "SchoolMyKids": {
+   "indexTotal": 9,
+   "sampled": 5,
+   "ok": 5,
+   "counts": {
+    "reader": 5
+   },
+   "estimatedInSite": 9,
+   "failures": []
+  },
+  "Physics Wallah": {
+   "indexTotal": 3,
+   "sampled": 3,
+   "ok": 3,
+   "counts": {
+    "reader": 3
+   },
+   "estimatedInSite": 3,
+   "failures": []
+  },
+  "BYJU'S Maths/Physics": {
+   "indexTotal": 1,
+   "sampled": 1,
+   "ok": 1,
+   "counts": {
+    "reader": 1
+   },
+   "estimatedInSite": 1,
+   "failures": []
+  },
+  "FreshersLive": {
+   "indexTotal": 1,
+   "sampled": 1,
+   "ok": 1,
+   "counts": {
+    "reader": 1
+   },
+   "estimatedInSite": 1,
+   "failures": []
+  }
+ }
+}

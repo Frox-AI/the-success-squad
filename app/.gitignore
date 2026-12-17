@@ -1,0 +1,7 @@
+# Never ship/commit secrets or the live user store.
+data/.auth-secret
+data/users.json
+data/users.json.tmp-*
+.paper-cache/
+node_modules/
+dist/

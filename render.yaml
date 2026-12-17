@@ -1,0 +1,30 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# One free web service: website + API on a single https URL, so the same
+# email account works on the website and in the APK. See DEPLOY.md.
+services:
+  - type: web
+    name: the-success-squad
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: singapore # closest free region to India; change if you prefer
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_EMAILS
+        value: froxai07@gmail.com
+      # REQUIRED. Render generates a strong random value on first deploy.
+      # Never commit a real secret to the repo.
+      - key: AUTH_SECRET
+        generateValue: true
+      # Writable state dir inside the container. On the FREE plan the disk
+      # is EPHEMERAL: users/bookmarks/notes reset on every redeploy/restart
+      # and the service sleeps after ~15 min idle (first open ~30-60s).
+      # For real student accounts add a Render persistent disk (paid,
+      # mount at /data) or move accounts to Supabase/Postgres (DEPLOY.md).
+      - key: DATA_DIR
+        value: /data
+      # PORT is injected by Render automatically; do not set it here.

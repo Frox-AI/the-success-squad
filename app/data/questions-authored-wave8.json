@@ -1,0 +1,2510 @@
+[
+ {
+  "id": "w8-001",
+  "class": 1,
+  "subject": "English",
+  "chapter": "Two Little Hands",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Ravi claps his ____ together to make a sound.",
+  "options_en": [
+   "hands",
+   "feet",
+   "ears",
+   "eyes"
+  ],
+  "answer_index": 0,
+  "explanation_en": "We clap with our two hands.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-002",
+  "class": 1,
+  "subject": "English",
+  "chapter": "Greetings",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the morning, Sara says to her teacher, \"Good ____, teacher!\" Which word completes the greeting?",
+  "options_en": [
+   "night",
+   "morning",
+   "evening",
+   "afternoon"
+  ],
+  "answer_index": 1,
+  "explanation_en": "We say good morning at the start of the day.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-003",
+  "class": 1,
+  "subject": "English",
+  "chapter": "Picture Time",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which word begins with the same sound as 'sun'?",
+  "options_en": [
+   "cat",
+   "ball",
+   "sock",
+   "fish"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Sun and sock both begin with the 's' sound.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-004",
+  "class": 1,
+  "subject": "English",
+  "chapter": "The Cap-seller and the Monkeys",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A cap-seller carries caps in a basket. Some monkeys take the caps and sit on a tree. Where are the monkeys?",
+  "options_en": [
+   "In the basket",
+   "On the road",
+   "In a river",
+   "On a tree"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The monkeys take the caps and sit on a tree.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-005",
+  "class": 1,
+  "subject": "English",
+  "chapter": "A Farm",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which farm animal says 'moo'?",
+  "options_en": [
+   "Cow",
+   "Duck",
+   "Hen",
+   "Goat"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A cow makes a moo sound.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-006",
+  "class": 1,
+  "subject": "English",
+  "chapter": "Fun with Pictures",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the word that completes the sentence: \"I see a red ____.\"",
+  "options_en": [
+   "run",
+   "apple",
+   "happy",
+   "jump"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Apple is a naming word, so it completes the sentence correctly.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-007",
+  "class": 1,
+  "subject": "English",
+  "chapter": "The Food we Eat",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is a fruit?",
+  "options_en": [
+   "Rice",
+   "Bread",
+   "Mango",
+   "Milk"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A mango is a fruit.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-008",
+  "class": 1,
+  "subject": "English",
+  "chapter": "The Four Seasons",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "It is very cold, snow is falling, and Meera wears a warm coat. Which season is it?",
+  "options_en": [
+   "Summer",
+   "Rainy season",
+   "Spring",
+   "Winter"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Snow and very cold weather come in winter.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-009",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "Finding the Furry Cat!",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A cat is under a chair and a dog is on a mat. Where is the cat?",
+  "options_en": [
+   "Under the chair",
+   "On the mat",
+   "Behind the door",
+   "Inside a box"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The cat is under the chair.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-010",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "What is Long? What is Round?",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these objects is round?",
+  "options_en": [
+   "Book",
+   "Ball",
+   "Ruler",
+   "Notebook"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A ball is round and can roll.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-011",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "Mango Treat",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Sara has 6 mangoes. She gives 2 mangoes to her friend. How many mangoes are left with Sara?",
+  "options_en": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer_index": 2,
+  "explanation_en": "6 take away 2 leaves 4 mangoes.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-012",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "Making 10",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which number completes the sum 7 + ____ = 10?",
+  "options_en": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer_index": 3,
+  "explanation_en": "7 and 3 together make 10.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-013",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "How do I Spend my Day?",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The short hand of a clock points to 4 and the long hand points to 12. What time is it?",
+  "options_en": [
+   "4 o'clock",
+   "12 o'clock",
+   "5 o'clock",
+   "3 o'clock"
+  ],
+  "answer_index": 0,
+  "explanation_en": "When the long hand is on 12, the short hand shows the hour, so it is 4 o'clock.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-014",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "Vegetable Farm",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "There are 2 rows of tomato plants with 4 plants in each row. How many tomato plants are there in all?",
+  "options_en": [
+   "6",
+   "8",
+   "7",
+   "9"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Two groups of 4 make 8 plants in all.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-015",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "Fun with Numbers",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which number comes just before 19?",
+  "options_en": [
+   "20",
+   "17",
+   "18",
+   "16"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Counting back from 19, the number just before it is 18.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-016",
+  "class": 1,
+  "subject": "Mathematics",
+  "chapter": "How Much Can We Spend?",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A pencil costs 5 rupees and an eraser costs 3 rupees. You pay with a 10-rupee coin. How much money should you get back?",
+  "options_en": [
+   "3 rupees",
+   "1 rupee",
+   "5 rupees",
+   "2 rupees"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The pencil and eraser cost 8 rupees in all, and 10 take away 8 leaves 2 rupees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-017",
+  "class": 2,
+  "subject": "English",
+  "chapter": "Fun with Friends",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Aman and I are friends. ____ play together every day. Which word completes the sentence?",
+  "options_en": [
+   "We",
+   "She",
+   "It",
+   "He"
+  ],
+  "answer_index": 0,
+  "explanation_en": "We is used for Aman and me together.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-018",
+  "class": 2,
+  "subject": "English",
+  "chapter": "Going Places",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "We travel to another city by train. A train runs on ____.",
+  "options_en": [
+   "water",
+   "tracks",
+   "the sky",
+   "stairs"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Trains run on railway tracks.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-019",
+  "class": 2,
+  "subject": "English",
+  "chapter": "Life Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is a living thing?",
+  "options_en": [
+   "Stone",
+   "Chair",
+   "Tree",
+   "Bag"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A tree is alive and grows, so it is a living thing.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-020",
+  "class": 2,
+  "subject": "English",
+  "chapter": "Harmony",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Sharing toys and speaking politely helps friends live together in ____.",
+  "options_en": [
+   "noise",
+   "anger",
+   "hurry",
+   "harmony"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Harmony means living together peacefully and happily.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-021",
+  "class": 2,
+  "subject": "English",
+  "chapter": "Between Home and School",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Nina leaves home, walks across a park, and then reaches school. Where does she go after the park?",
+  "options_en": [
+   "School",
+   "Home",
+   "Market",
+   "Library"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Nina crosses the park and then reaches school.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-022",
+  "class": 2,
+  "subject": "English",
+  "chapter": "This is My Town",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Where can we borrow books to read in our town?",
+  "options_en": [
+   "Hospital",
+   "Library",
+   "Bakery",
+   "Bus stop"
+  ],
+  "answer_index": 1,
+  "explanation_en": "We borrow books to read from a library.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-023",
+  "class": 2,
+  "subject": "English",
+  "chapter": "A Show of Clouds",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Dark clouds cover the sky and drops of water begin to fall. What is happening?",
+  "options_en": [
+   "It is snowing.",
+   "The sun is shining brightly.",
+   "It is raining.",
+   "It is a clear, dry day."
+  ],
+  "answer_index": 2,
+  "explanation_en": "Drops of water falling from clouds mean it is raining.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-024",
+  "class": 2,
+  "subject": "English",
+  "chapter": "My Name",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which sentence is written correctly?",
+  "options_en": [
+   "my name is Tara.",
+   "My name is tara.",
+   "my Name Is Tara.",
+   "My name is Tara."
+  ],
+  "answer_index": 3,
+  "explanation_en": "A sentence begins with a capital letter, and a name also begins with a capital letter.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-025",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "A Day at the Beach (Counting in Groups)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Kavya collects shells in 3 groups of 5 shells each. How many shells does she collect in all?",
+  "options_en": [
+   "15",
+   "10",
+   "20",
+   "12"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Three groups of 5 make 15 shells in all.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-026",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Shapes Around Us (3D Shapes)",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these objects is shaped like a cube?",
+  "options_en": [
+   "Ball",
+   "Ice cube",
+   "Egg",
+   "Bottle"
+  ],
+  "answer_index": 1,
+  "explanation_en": "An ice cube has flat square faces, like a cube.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-027",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Fun with Numbers (Numbers 1 to 100)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which number has 6 tens and 4 ones?",
+  "options_en": [
+   "46",
+   "60",
+   "64",
+   "40"
+  ],
+  "answer_index": 2,
+  "explanation_en": "6 tens and 4 ones make the number 64.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-028",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Shadow Story (2D Shapes)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which shape has 4 equal sides and 4 corners?",
+  "options_en": [
+   "Triangle",
+   "Circle",
+   "Rectangle",
+   "Square"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A square has 4 equal sides and 4 corners.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-029",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Decoration for Festival (Addition and Subtraction)",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "What is 46 + 27?",
+  "options_en": [
+   "73",
+   "63",
+   "72",
+   "83"
+  ],
+  "answer_index": 0,
+  "explanation_en": "46 + 20 = 66, and 66 + 7 = 73.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-030",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Grouping and Sharing (Multiplication and Division)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "20 sweets are shared equally among 5 children. How many sweets does each child get?",
+  "options_en": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Sharing 20 equally into 5 groups gives 4 sweets in each group.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-031",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Which Season is it? (Measurement of Time)",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A class starts at 10 o'clock and ends at 11 o'clock. How long does the class last?",
+  "options_en": [
+   "30 minutes",
+   "2 hours",
+   "1 hour",
+   "10 minutes"
+  ],
+  "answer_index": 2,
+  "explanation_en": "From 10 o'clock to 11 o'clock is 1 hour.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-032",
+  "class": 2,
+  "subject": "Mathematics",
+  "chapter": "Fun at the Fair (Money)",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A ride ticket costs 25 rupees and popcorn costs 20 rupees. You pay with 50 rupees. How much money should you get back?",
+  "options_en": [
+   "15 rupees",
+   "10 rupees",
+   "25 rupees",
+   "5 rupees"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The ticket and popcorn cost 45 rupees in all, and 50 take away 45 leaves 5 rupees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-033",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Colours",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "If red paint and white paint are mixed together, which colour is made?",
+  "options_en": [
+   "Pink",
+   "Green",
+   "Brown",
+   "Purple"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Mixing red paint with white paint makes pink.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-034",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Best Friends",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which word is the opposite of 'kind'?",
+  "options_en": [
+   "Gentle",
+   "Cruel",
+   "Friendly",
+   "Helpful"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Cruel is the opposite of kind.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-035",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Out in the Garden",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the plural of the word 'leaf'?",
+  "options_en": [
+   "Leafs",
+   "Leafes",
+   "Leaves",
+   "Leavs"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The plural of leaf is leaves.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-036",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Paper Boats",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the sentence 'The paper boat floats on the water', which word is the action word?",
+  "options_en": [
+   "Paper",
+   "Boat",
+   "Water",
+   "Floats"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Floats tells what the boat does, so it is the action word.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-037",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Night",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct word: 'Stars ___ brightly in the night sky.'",
+  "options_en": [
+   "shine",
+   "shines",
+   "is shine",
+   "was shines"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Stars is plural, so the correct verb form is shine.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-038",
+  "class": 3,
+  "subject": "English",
+  "chapter": "Chandrayaan",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which sentence about a rocket is written correctly?",
+  "options_en": [
+   "The rocket go up.",
+   "The rocket goes up.",
+   "The rocket going up.",
+   "The rocket gone up."
+  ],
+  "answer_index": 1,
+  "explanation_en": "With the singular subject 'the rocket', the correct verb form is goes.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-039",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "Double Century",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is 238 rounded to the nearest hundred?",
+  "options_en": [
+   "100",
+   "300",
+   "200",
+   "240"
+  ],
+  "answer_index": 2,
+  "explanation_en": "238 is closer to 200 than to 300, so it rounds to 200.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-040",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "Fun with Shapes",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these shapes has no corners?",
+  "options_en": [
+   "Triangle",
+   "Square",
+   "Rectangle",
+   "Circle"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A circle is round and has no corners.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-041",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "House of Hundreds-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which is the expanded form of 365?",
+  "options_en": [
+   "300 + 60 + 5",
+   "300 + 6 + 5",
+   "30 + 60 + 5",
+   "300 + 60 + 50"
+  ],
+  "answer_index": 0,
+  "explanation_en": "365 has 3 hundreds, 6 tens and 5 ones, so it is 300 + 60 + 5.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-042",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "Fair Share",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "18 sweets are shared equally among 3 friends. How many sweets does each friend get?",
+  "options_en": [
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Sharing 18 equally into 3 groups gives 6 sweets in each group.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-043",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "Give and Take",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A notebook costs 47 rupees and a pen costs 38 rupees. How much do they cost together?",
+  "options_en": [
+   "75 rupees",
+   "80 rupees",
+   "85 rupees",
+   "95 rupees"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Adding 47 and 38 gives 85 rupees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-044",
+  "class": 3,
+  "subject": "Mathematics",
+  "chapter": "Time Goes On",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A class starts at 9:00 and ends at 9:45. How long does the class last?",
+  "options_en": [
+   "15 minutes",
+   "30 minutes",
+   "40 minutes",
+   "45 minutes"
+  ],
+  "answer_index": 3,
+  "explanation_en": "From 9:00 to 9:45 is 45 minutes.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-045",
+  "class": 3,
+  "subject": "EVS",
+  "chapter": "Getting to Know Plants",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which part of a plant mainly makes food for the plant?",
+  "options_en": [
+   "Leaf",
+   "Root",
+   "Stem",
+   "Flower"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Leaves make food for the plant using sunlight, air and water.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-046",
+  "class": 3,
+  "subject": "EVS",
+  "chapter": "Water—A Precious Gift",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which action helps to save water at home?",
+  "options_en": [
+   "Leaving the tap open while brushing",
+   "Turning off the tap while brushing",
+   "Washing one plate under a running tap",
+   "Filling a bucket and throwing the water away"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Turning off the tap while brushing stops water from being wasted.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-047",
+  "class": 3,
+  "subject": "EVS",
+  "chapter": "Food We Eat",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these foods comes directly from a plant?",
+  "options_en": [
+   "Milk",
+   "Egg",
+   "Rice",
+   "Honey"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Rice comes from a plant, while milk, eggs and honey come from animals.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-048",
+  "class": 3,
+  "subject": "EVS",
+  "chapter": "Taking Charge of Waste",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Where should a banana peel be put so that it can rot and become compost?",
+  "options_en": [
+   "With plastic bottles",
+   "With glass pieces",
+   "With metal cans",
+   "In the compost or wet-waste bin"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A banana peel is wet waste that rots, so it belongs in compost or the wet-waste bin.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-049",
+  "class": 4,
+  "subject": "English",
+  "chapter": "Together We Can",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which pronoun can replace 'Ravi and I' in a sentence?",
+  "options_en": [
+   "We",
+   "They",
+   "He",
+   "She"
+  ],
+  "answer_index": 0,
+  "explanation_en": "When the speaker is included with another person, the pronoun is we.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-050",
+  "class": 4,
+  "subject": "English",
+  "chapter": "Be Smart, Be Safe",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which is the correct spelling?",
+  "options_en": [
+   "Saftey",
+   "Safety",
+   "Safty",
+   "Safetey"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The correct spelling is safety.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-051",
+  "class": 4,
+  "subject": "English",
+  "chapter": "One Thing at a Time",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Choose the correct word: '___ wash your hands, then sit down to eat.'",
+  "options_en": [
+   "Last",
+   "Never",
+   "First",
+   "Later"
+  ],
+  "answer_index": 2,
+  "explanation_en": "First shows the step that must be done before eating.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-052",
+  "class": 4,
+  "subject": "English",
+  "chapter": "Braille",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Braille helps a person who cannot see well to read by using which sense?",
+  "options_en": [
+   "Hearing",
+   "Smell",
+   "Taste",
+   "Touch"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Braille uses raised dots that are read by touching them with the fingers.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-053",
+  "class": 4,
+  "subject": "English",
+  "chapter": "The Swing",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which word rhymes with 'swing'?",
+  "options_en": [
+   "Sing",
+   "Tree",
+   "Play",
+   "High"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Sing and swing end with the same sound, so they rhyme.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-054",
+  "class": 4,
+  "subject": "English",
+  "chapter": "A Journey to the Magical Mountains",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In the sentence 'We climbed the snowy peak slowly', which word describes the peak?",
+  "options_en": [
+   "Climbed",
+   "Snowy",
+   "Slowly",
+   "Peak"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Snowy describes the peak, so it is the describing word.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-055",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Shapes Around Us",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A triangle has sides of length 5 cm, 6 cm and 7 cm. What is its perimeter?",
+  "options_en": [
+   "16 cm",
+   "17 cm",
+   "18 cm",
+   "20 cm"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The perimeter is the sum of all sides: 5 + 6 + 7 = 18 cm.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-056",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Patterns Around Us",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What comes next in the pattern 5, 10, 20, 40, ...?",
+  "options_en": [
+   "45",
+   "50",
+   "60",
+   "80"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Each number is doubled, so the next number is 80.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-057",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Thousands Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the number 4,608, which digit is in the hundreds place?",
+  "options_en": [
+   "6",
+   "4",
+   "0",
+   "8"
+  ],
+  "answer_index": 0,
+  "explanation_en": "In 4,608 the digits are 4 thousands, 6 hundreds, 0 tens and 8 ones.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-058",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Measuring Length",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "How many centimetres are there in 3 metres 25 centimetres?",
+  "options_en": [
+   "3250 cm",
+   "325 cm",
+   "3025 cm",
+   "225 cm"
+  ],
+  "answer_index": 1,
+  "explanation_en": "3 metres is 300 centimetres, and 300 + 25 = 325 centimetres.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-059",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Weigh It, Pour It",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "How many millilitres are there in half a litre?",
+  "options_en": [
+   "50 ml",
+   "100 ml",
+   "500 ml",
+   "1000 ml"
+  ],
+  "answer_index": 2,
+  "explanation_en": "One litre is 1000 millilitres, so half a litre is 500 millilitres.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-060",
+  "class": 4,
+  "subject": "Mathematics",
+  "chapter": "Equal Groups",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "56 counters are put into equal groups of 8. How many groups are made?",
+  "options_en": [
+   "6",
+   "8",
+   "9",
+   "7"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Dividing 56 by 8 gives 7 groups.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-061",
+  "class": 4,
+  "subject": "EVS",
+  "chapter": "Nature Trail",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these does a green plant NOT need in order to grow?",
+  "options_en": [
+   "Plastic",
+   "Sunlight",
+   "Water",
+   "Air"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Plants need sunlight, water and air to grow, but they do not need plastic.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-062",
+  "class": 4,
+  "subject": "EVS",
+  "chapter": "Food for Health",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which nutrient in food mainly helps to build and repair our muscles?",
+  "options_en": [
+   "Fat",
+   "Protein",
+   "Sugar",
+   "Salt"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Protein helps to build and repair muscles and other body tissues.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-063",
+  "class": 4,
+  "subject": "EVS",
+  "chapter": "Happy and Healthy Living",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which habit helps to keep germs away from our food?",
+  "options_en": [
+   "Eating with dirty hands",
+   "Sharing a used spoon",
+   "Washing hands before eating",
+   "Keeping food uncovered"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Washing hands before eating removes germs from our hands.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-064",
+  "class": 4,
+  "subject": "EVS",
+  "chapter": "Our Sky",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these moves around the Earth?",
+  "options_en": [
+   "The Sun",
+   "A star",
+   "Mars",
+   "The Moon"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The Moon moves around the Earth.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-065",
+  "class": 5,
+  "subject": "English",
+  "chapter": "Papa's Spectacles",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which word means the same as 'spectacles'?",
+  "options_en": [
+   "Glasses",
+   "Shoes",
+   "Gloves",
+   "Scarf"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Spectacles are also called glasses.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-066",
+  "class": 5,
+  "subject": "English",
+  "chapter": "The Rainbow",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A rainbow can be seen in the sky when sunlight passes through what?",
+  "options_en": [
+   "Dry sand",
+   "Raindrops in the air",
+   "Smoke from a fire",
+   "Thick fog at night"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Sunlight passing through raindrops in the air forms a rainbow.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-067",
+  "class": 5,
+  "subject": "English",
+  "chapter": "The Wise Parrot",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the past tense of the word 'speak'?",
+  "options_en": [
+   "Speaks",
+   "Speaking",
+   "Spoke",
+   "Speak"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The past tense of speak is spoke.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-068",
+  "class": 5,
+  "subject": "English",
+  "chapter": "What a Tank!",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct word: 'This is the ___ tank in the village.'",
+  "options_en": [
+   "big",
+   "bigger",
+   "more big",
+   "biggest"
+  ],
+  "answer_index": 3,
+  "explanation_en": "With 'the' and a comparison against all others, the correct form is biggest.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-069",
+  "class": 5,
+  "subject": "English",
+  "chapter": "Vocation",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A person whose job is to make clay pots is called a ___?",
+  "options_en": [
+   "Potter",
+   "Carpenter",
+   "Tailor",
+   "Blacksmith"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A potter makes clay pots.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-070",
+  "class": 5,
+  "subject": "English",
+  "chapter": "Glass Bangles",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "In the sentence 'The glass bangles clinked softly', which word tells how the bangles clinked?",
+  "options_en": [
+   "Glass",
+   "Softly",
+   "Bangles",
+   "Clinked"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Softly tells how the bangles clinked, so it is the adverb.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-071",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Fractions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is 3/4 of 20?",
+  "options_en": [
+   "10",
+   "12",
+   "15",
+   "16"
+  ],
+  "answer_index": 2,
+  "explanation_en": "One quarter of 20 is 5, so three quarters is 15.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-072",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Angles as Turns",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "How many degrees are there in a half turn?",
+  "options_en": [
+   "45 degrees",
+   "90 degrees",
+   "270 degrees",
+   "180 degrees"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A full turn is 360 degrees, so a half turn is 180 degrees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-073",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Weight and Capacity",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "How many grams are there in 2 kilograms 500 grams?",
+  "options_en": [
+   "2500 g",
+   "2050 g",
+   "250 g",
+   "2005 g"
+  ],
+  "answer_index": 0,
+  "explanation_en": "2 kilograms is 2000 grams, and 2000 + 500 = 2500 grams.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-074",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Coconut Farm",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A farm has 24 coconut trees. Each tree gives 15 coconuts. How many coconuts are there in all?",
+  "options_en": [
+   "320",
+   "360",
+   "340",
+   "380"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Multiplying 24 by 15 gives 360 coconuts.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-075",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Grandmother's Quilt",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A rectangular quilt is 6 units long and 4 units wide. What is its area?",
+  "options_en": [
+   "10 square units",
+   "20 square units",
+   "24 square units",
+   "28 square units"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The area of a rectangle is length multiplied by width: 6 x 4 = 24 square units.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-076",
+  "class": 5,
+  "subject": "Mathematics",
+  "chapter": "Maps and Locations",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "On a map, 1 cm stands for 2 km. Two places are 5 cm apart on the map. How far apart are they in real life?",
+  "options_en": [
+   "5 km",
+   "7 km",
+   "12 km",
+   "10 km"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Each centimetre stands for 2 km, so 5 cm stands for 10 km.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-077",
+  "class": 5,
+  "subject": "EVS",
+  "chapter": "Water - The Essence of Life",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "When water is heated and changes into vapour, the process is called ___?",
+  "options_en": [
+   "Evaporation",
+   "Condensation",
+   "Freezing",
+   "Melting"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The change of liquid water into vapour is called evaporation.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-078",
+  "class": 5,
+  "subject": "EVS",
+  "chapter": "Journey of a River",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The place where a river begins is called its ___?",
+  "options_en": [
+   "Mouth",
+   "Source",
+   "Bank",
+   "Delta"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A river begins at its source and flows towards its mouth.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-079",
+  "class": 5,
+  "subject": "EVS",
+  "chapter": "Energy - How Things Work",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A solar panel makes electricity by using energy from what?",
+  "options_en": [
+   "Wind",
+   "Flowing water",
+   "Sunlight",
+   "Burning coal"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Solar panels use energy from sunlight to make electricity.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-080",
+  "class": 5,
+  "subject": "EVS",
+  "chapter": "Earth - Our Shared Home",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which action helps to protect the Earth?",
+  "options_en": [
+   "Burning plastic waste",
+   "Wasting clean water",
+   "Cutting down all trees",
+   "Reusing cloth bags"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Reusing cloth bags reduces waste and helps to protect the Earth.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-081",
+  "class": 6,
+  "subject": "English",
+  "chapter": "Fables and Folk Tales",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A young crow practised flying a little farther every day. After a month, it could cross the river easily. What lesson does this fable teach?",
+  "options_en": [
+   "Wait for others to do the work",
+   "Fly only when the weather is perfect",
+   "Steady practice leads to success",
+   "Give up after the first failure"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The crow improves through small, regular efforts, so the lesson is that steady practice leads to success.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-082",
+  "class": 6,
+  "subject": "English",
+  "chapter": "Friendship",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the sentence 'A loyal friend supports us in difficult times', the word 'loyal' most nearly means ____.",
+  "options_en": [
+   "faithful and supportive",
+   "rich and famous",
+   "quiet and shy",
+   "clever and quick"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A loyal person remains faithful and supportive.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-083",
+  "class": 6,
+  "subject": "English",
+  "chapter": "Nurturing Nature",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct word: Each of the saplings ____ watered every morning.",
+  "options_en": [
+   "are",
+   "were",
+   "have",
+   "is"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The subject 'each' is singular, so it takes the singular verb 'is'.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-084",
+  "class": 6,
+  "subject": "English",
+  "chapter": "Sports and Wellness",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Choose the correct word: Asha runs ____ than Kabir.",
+  "options_en": [
+   "fast",
+   "faster",
+   "fastest",
+   "most fast"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The comparative form 'faster' is used when comparing two runners with 'than'.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-085",
+  "class": 6,
+  "subject": "English",
+  "chapter": "Culture and Tradition",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A custom or practice passed down from one generation to the next is called a ____.",
+  "options_en": [
+   "journey",
+   "season",
+   "tradition",
+   "competition"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A tradition is a custom or practice handed down through generations.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-086",
+  "class": 6,
+  "subject": "Mathematics",
+  "chapter": "Patterns in Mathematics",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What comes next in the pattern 1, 4, 9, 16, 25, ...?",
+  "options_en": [
+   "36",
+   "30",
+   "32",
+   "49"
+  ],
+  "answer_index": 0,
+  "explanation_en": "These are square numbers: 1, 4, 9, 16 and 25. The next square number is 36.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-087",
+  "class": 6,
+  "subject": "Mathematics",
+  "chapter": "Lines and Angles",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the complement of an angle measuring 35 degrees?",
+  "options_en": [
+   "35 degrees",
+   "65 degrees",
+   "145 degrees",
+   "55 degrees"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Complementary angles add up to 90 degrees, and 90 minus 35 equals 55 degrees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-088",
+  "class": 6,
+  "subject": "Mathematics",
+  "chapter": "Prime Time",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these numbers is a prime number?",
+  "options_en": [
+   "51",
+   "61",
+   "57",
+   "63"
+  ],
+  "answer_index": 1,
+  "explanation_en": "61 has only two factors, 1 and 61, so it is prime. The other numbers are divisible by 3.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-089",
+  "class": 6,
+  "subject": "Mathematics",
+  "chapter": "Fractions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is 5/8 of 40?",
+  "options_en": [
+   "20",
+   "32",
+   "25",
+   "15"
+  ],
+  "answer_index": 2,
+  "explanation_en": "One eighth of 40 is 5, so five eighths of 40 is 5 times 5, which equals 25.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-090",
+  "class": 6,
+  "subject": "Mathematics",
+  "chapter": "Perimeter and Area",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A square has a perimeter of 36 cm. What is its area?",
+  "options_en": [
+   "81 square cm",
+   "36 square cm",
+   "18 square cm",
+   "72 square cm"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Each side measures 36 divided by 4, which is 9 cm. The area is 9 times 9, which equals 81 square cm.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-091",
+  "class": 6,
+  "subject": "Science",
+  "chapter": "Exploring Magnets",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What happens when the north poles of two magnets are brought close to each other?",
+  "options_en": [
+   "They attract strongly",
+   "They melt",
+   "They lose all magnetism",
+   "They repel each other"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Like poles of magnets repel each other, while unlike poles attract.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-092",
+  "class": 6,
+  "subject": "Science",
+  "chapter": "Measurement of Length and Motion",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A road is 4.5 km long. What is this length in metres?",
+  "options_en": [
+   "450 m",
+   "4500 m",
+   "45 m",
+   "45000 m"
+  ],
+  "answer_index": 1,
+  "explanation_en": "One kilometre equals 1000 metres, so 4.5 km equals 4500 m.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-093",
+  "class": 6,
+  "subject": "Science",
+  "chapter": "Materials Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which material is most suitable for a window pane because light can pass through it clearly?",
+  "options_en": [
+   "Wood",
+   "Cardboard",
+   "Glass",
+   "Clay"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Glass is transparent, so light passes through it and we can see through a window pane.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-094",
+  "class": 6,
+  "subject": "Science",
+  "chapter": "A Journey through States of Water",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Droplets of water appear on the outer surface of a glass filled with ice-cold water. This happens because of ____.",
+  "options_en": [
+   "condensation of water vapour from the air",
+   "evaporation of the ice",
+   "melting of the glass",
+   "freezing of the air"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Water vapour in the air cools on the cold outer surface and condenses into droplets.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-095",
+  "class": 6,
+  "subject": "Science",
+  "chapter": "Methods of Separation in Everyday Life",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A farmer tosses threshed grain into the air so that the wind blows away the lighter husk. This method is called ____.",
+  "options_en": [
+   "filtration",
+   "sieving",
+   "evaporation",
+   "winnowing"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Winnowing uses wind to separate lighter husk from heavier grain.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-096",
+  "class": 6,
+  "subject": "Social Science",
+  "chapter": "Locating Places on the Earth",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the latitude of the Equator?",
+  "options_en": [
+   "90 degrees north",
+   "0 degrees",
+   "180 degrees",
+   "23.5 degrees north"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The Equator is the 0-degree line of latitude dividing Earth into northern and southern hemispheres.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-097",
+  "class": 6,
+  "subject": "Social Science",
+  "chapter": "Oceans and Continents",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which is the largest ocean on Earth?",
+  "options_en": [
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The Pacific Ocean is the largest ocean on Earth.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-098",
+  "class": 6,
+  "subject": "Social Science",
+  "chapter": "Landforms and Life",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A plateau is best described as ____.",
+  "options_en": [
+   "an elevated landform with a fairly flat top",
+   "a narrow strip of land between two seas",
+   "a deep valley filled with water",
+   "a low area where a river meets the sea"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A plateau is raised land with a fairly flat top.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-099",
+  "class": 6,
+  "subject": "Social Science",
+  "chapter": "Timeline and Sources of History",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these is a primary source for studying the past?",
+  "options_en": [
+   "A modern history textbook",
+   "A film about ancient kings",
+   "A novel set in the past",
+   "An inscription carved at the time on stone"
+  ],
+  "answer_index": 3,
+  "explanation_en": "An inscription made at the time is a primary source because it comes directly from the period studied.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-100",
+  "class": 6,
+  "subject": "Social Science",
+  "chapter": "Grassroots Democracy—Part 2: Local Government in Rural Areas",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The Gram Sabha in a village consists of ____.",
+  "options_en": [
+   "only the sarpanch",
+   "all adult voters of the village",
+   "the district collector",
+   "only the panchayat secretary"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The Gram Sabha includes all adult voters registered in the village.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-101",
+  "class": 7,
+  "subject": "English",
+  "chapter": "Learning Together",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct word: ____ it was raining, the class still planted the saplings together.",
+  "options_en": [
+   "Because",
+   "Unless",
+   "Although",
+   "So that"
+  ],
+  "answer_index": 2,
+  "explanation_en": "'Although' shows the contrast between the rain and the class still planting the saplings.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-102",
+  "class": 7,
+  "subject": "English",
+  "chapter": "Wit and Humour",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A joke that plays on words with similar sounds but different meanings is called a ____.",
+  "options_en": [
+   "pun",
+   "summary",
+   "paragraph",
+   "headline"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A pun is a humorous play on words with similar sounds or different meanings.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-103",
+  "class": 7,
+  "subject": "English",
+  "chapter": "Dreams and Discoveries",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the sentence 'Her ambition is to design a spacecraft', the word 'ambition' means ____.",
+  "options_en": [
+   "a fear of failure",
+   "a daily habit",
+   "a childhood memory",
+   "a strong desire to achieve something"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Ambition is a strong desire to achieve a goal.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-104",
+  "class": 7,
+  "subject": "English",
+  "chapter": "Travel and Adventure",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct words: At 8 pm last night, we ____ over the mountains.",
+  "options_en": [
+   "fly",
+   "were flying",
+   "flies",
+   "flying"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The past continuous form 'were flying' describes an action in progress at a stated past time.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-105",
+  "class": 7,
+  "subject": "English",
+  "chapter": "Bravehearts",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the noun form of the word 'brave'?",
+  "options_en": [
+   "brave",
+   "bravely",
+   "bravery",
+   "braver"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The noun form of 'brave' is 'bravery'.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-106",
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "Large Numbers Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "One crore is equal to how many lakh?",
+  "options_en": [
+   "100 lakh",
+   "10 lakh",
+   "1000 lakh",
+   "10000 lakh"
+  ],
+  "answer_index": 0,
+  "explanation_en": "One crore equals 10 million, which is 100 lakh.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-107",
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "Arithmetic Expressions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the value of 24 - 6 x 3 + 5?",
+  "options_en": [
+   "59",
+   "1",
+   "13",
+   "11"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Multiplication is done first: 24 - 18 + 5 equals 11.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-108",
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "Expressions using Letter-Numbers",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "If a = 4 and b = 3, what is the value of 5a - 2b?",
+  "options_en": [
+   "26",
+   "14",
+   "7",
+   "20"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Substituting the values gives 5 times 4 minus 2 times 3, which is 20 minus 6, equal to 14.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-109",
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "Parallel and Intersecting Lines",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Two parallel lines are cut by a transversal. One co-interior angle measures 115 degrees. What is the measure of the other co-interior angle?",
+  "options_en": [
+   "115 degrees",
+   "75 degrees",
+   "65 degrees",
+   "25 degrees"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Co-interior angles are supplementary, so the other angle measures 180 minus 115, which is 65 degrees.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-110",
+  "class": 7,
+  "subject": "Mathematics",
+  "chapter": "Working with Fractions",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "What is the value of 5/6 divided by 5/12?",
+  "options_en": [
+   "2",
+   "25/72",
+   "1/2",
+   "5/2"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Dividing by 5/12 is the same as multiplying by 12/5, and 5/6 times 12/5 equals 2.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-111",
+  "class": 7,
+  "subject": "Science",
+  "chapter": "Exploring Substances: Acidic, Basic, and Neutral",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "An antacid gives relief from acidity because it contains a ____ that neutralises excess acid in the stomach.",
+  "options_en": [
+   "strong acid",
+   "common salt only",
+   "sugar solution",
+   "mild base"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Antacids contain a mild base that neutralises excess stomach acid.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-112",
+  "class": 7,
+  "subject": "Science",
+  "chapter": "Electricity: Circuits and their Components",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In an electric circuit with a cell and a bulb, what happens when the switch is kept open?",
+  "options_en": [
+   "The bulb glows brighter",
+   "No current flows and the bulb stays off",
+   "The cell gets charged",
+   "The wire melts at once"
+  ],
+  "answer_index": 1,
+  "explanation_en": "An open switch breaks the circuit, so no current flows and the bulb does not glow.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-113",
+  "class": 7,
+  "subject": "Science",
+  "chapter": "The World of Metals and Non-metals",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Which non-metal is a good conductor of electricity?",
+  "options_en": [
+   "Sulphur",
+   "Oxygen",
+   "Graphite",
+   "Plastic"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Graphite is a non-metal that conducts electricity, which is why it is used in electrodes.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-114",
+  "class": 7,
+  "subject": "Science",
+  "chapter": "Heat Transfer in Nature",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Heat from the Sun reaches Earth through empty space mainly by ____.",
+  "options_en": [
+   "radiation",
+   "conduction",
+   "convection",
+   "evaporation"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Radiation can transfer heat through empty space without needing a material medium.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-115",
+  "class": 7,
+  "subject": "Science",
+  "chapter": "Light: Shadows and Reflections",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Compared with the object placed before it, the size of the image formed by a plane mirror is ____.",
+  "options_en": [
+   "much larger",
+   "much smaller",
+   "stretched sideways",
+   "the same"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A plane mirror forms an image of the same size as the object.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-116",
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "Understanding the Weather",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which instrument is used to measure the speed of wind?",
+  "options_en": [
+   "Rain gauge",
+   "Anemometer",
+   "Thermometer",
+   "Barometer"
+  ],
+  "answer_index": 1,
+  "explanation_en": "An anemometer measures wind speed.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-117",
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "Climates of India",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The south-west monsoon brings most of India's rainfall mainly during which months?",
+  "options_en": [
+   "December to February",
+   "March to May",
+   "June to September",
+   "October to November"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The south-west monsoon season in India is mainly from June to September.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-118",
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "The Rise of Empires",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "After the Kalinga war, Emperor Ashoka is best remembered for ____.",
+  "options_en": [
+   "promoting dhamma, peace and non-violence",
+   "conquering many new kingdoms every year",
+   "moving his capital outside India",
+   "ending all trade with other regions"
+  ],
+  "answer_index": 0,
+  "explanation_en": "After the suffering caused by the Kalinga war, Ashoka promoted dhamma, peace and non-violence.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-119",
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "The Constitution of India — An Introduction",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "The Constitution of India came into force on ____.",
+  "options_en": [
+   "15 August 1947",
+   "26 November 1949",
+   "2 October 1950",
+   "26 January 1950"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-120",
+  "class": 7,
+  "subject": "Social Science",
+  "chapter": "From Barter to Money",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The main difficulty of the barter system is that ____.",
+  "options_en": [
+   "coins are too heavy to carry",
+   "both people must want each other's goods",
+   "goods cannot be stored at all",
+   "prices are fixed by the government"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Barter needs a double coincidence of wants: each person must want what the other offers.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-121",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Wit and Wisdom",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The proverb 'Actions speak louder than words' means that ____.",
+  "options_en": [
+   "speaking loudly is more polite",
+   "words should never be trusted at all",
+   "what people do shows their intentions better than what they say",
+   "silent people are always wise"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The proverb means deeds reveal intentions more clearly than promises or claims.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-122",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Values and Dispositions",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "An officer who refused a bribe and reported the matter showed integrity. Here 'integrity' most nearly means ____.",
+  "options_en": [
+   "honesty and strong moral principles",
+   "physical strength",
+   "quick decision-making",
+   "fear of punishment"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Integrity means honesty and holding to strong moral principles.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-123",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Mystery and Magic",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "The front door was locked from inside, the back door stood ajar, and wet footprints led from the garden door to the desk. What can most reasonably be inferred?",
+  "options_en": [
+   "Someone entered through a window",
+   "The footprints were made by a cat",
+   "Rain fell inside the room",
+   "Someone most likely entered through the garden door"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The ajar back door and wet footprints from the garden door point to entry through that door.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-124",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Environment",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In the sentence 'We must conserve water during summer', the word 'conserve' means ____.",
+  "options_en": [
+   "waste freely",
+   "protect and use carefully",
+   "sell at a high price",
+   "hide from others"
+  ],
+  "answer_index": 1,
+  "explanation_en": "To conserve something is to protect it and use it carefully without waste.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-125",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Science and Curiosity",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a scientific investigation, a hypothesis is ____.",
+  "options_en": [
+   "the final proof of an idea",
+   "an instrument used for measuring",
+   "a proposed explanation that can be tested",
+   "a law that can never change"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A hypothesis is a proposed explanation that is tested through observation or experiment.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-126",
+  "class": 8,
+  "subject": "English",
+  "chapter": "Wit and Wisdom",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct word: The student ____ solution was the simplest explained it to the class.",
+  "options_en": [
+   "whose",
+   "who",
+   "whom",
+   "which"
+  ],
+  "answer_index": 0,
+  "explanation_en": "'Whose' is the possessive relative pronoun needed before the noun 'solution'.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-127",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "The Rise of the Marathas",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Shivaji was crowned Chhatrapati in 1674 at ____.",
+  "options_en": [
+   "Delhi",
+   "Agra",
+   "Surat",
+   "Raigad"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Shivaji was crowned Chhatrapati at Raigad in 1674.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-128",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "The Colonial Era in India",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which battle in 1757 gave the East India Company control over Bengal?",
+  "options_en": [
+   "Battle of Buxar",
+   "Battle of Plassey",
+   "Third Battle of Panipat",
+   "Battle of Seringapatam"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The East India Company defeated Siraj-ud-Daulah at the Battle of Plassey in 1757 and gained control over Bengal.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-129",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "Universal Franchise and India's Electoral System",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the minimum age for voting in elections in India?",
+  "options_en": [
+   "16 years",
+   "21 years",
+   "18 years",
+   "25 years"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Citizens aged 18 years and above can vote in elections in India.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-130",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "The Parliamentary System: Legislature and Executive",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A Money Bill can be introduced only in ____.",
+  "options_en": [
+   "the Lok Sabha",
+   "the Rajya Sabha",
+   "either House of Parliament",
+   "a state legislative council"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Money Bills can be introduced only in the Lok Sabha.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-131",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "Factors of Production",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Land, labour and capital are three factors of production. The fourth factor is ____.",
+  "options_en": [
+   "rainfall",
+   "the market",
+   "the government",
+   "enterprise"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The four factors of production are land, labour, capital and enterprise.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w8-132",
+  "class": 8,
+  "subject": "Social Science",
+  "chapter": "India's Long Road to Independence",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The march to Dandi in 1930 was a protest against the tax on ____.",
+  "options_en": [
+   "land",
+   "salt",
+   "income",
+   "imports"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The Dandi March protested the colonial tax on salt and the ban on making salt.",
+  "source": "authored-wave8",
+  "source_label": "Success Squad authored practice"
+ }
+]

@@ -1,0 +1,2586 @@
+[
+ {
+  "id": "w7-001",
+  "class": 3,
+  "subject": "Art",
+  "chapter": "Objects in Art",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "When you draw a cup kept on a table, what are you mainly drawing?",
+  "options_en": [
+   "An object around you",
+   "A song",
+   "A dance step",
+   "A story character's voice"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Drawing everyday things like a cup is drawing objects around us.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-002",
+  "class": 3,
+  "subject": "Art",
+  "chapter": "Plants in Art",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which part of a plant is usually drawn at the bottom, holding it in the soil?",
+  "options_en": [
+   "The flower",
+   "The roots",
+   "The leaf tip",
+   "The bud"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Roots grow under the soil and hold the plant firmly.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-003",
+  "class": 3,
+  "subject": "Art",
+  "chapter": "Animals in Art",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "To make a drawing of a fish look like it is swimming, what should you draw around it?",
+  "options_en": [
+   "Mountains",
+   "Trees",
+   "Water and bubbles",
+   "A road"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Water and bubbles show that the fish is in its home, swimming.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-004",
+  "class": 3,
+  "subject": "Art",
+  "chapter": "Musical Instruments",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which instrument do you play by beating it with your hands or sticks?",
+  "options_en": [
+   "Flute",
+   "Violin",
+   "Trumpet",
+   "Drum"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A drum makes sound when its surface is beaten.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-005",
+  "class": 3,
+  "subject": "Art",
+  "chapter": "Theatre",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a play, what do actors use to show that a character is sad?",
+  "options_en": [
+   "Facial expressions and body movements",
+   "Only the curtain",
+   "The ticket counter",
+   "The stage lights alone"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Actors show feelings through their face, voice and movements.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-006",
+  "class": 4,
+  "subject": "Art",
+  "chapter": "Textures in Nature",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "How does the bark of an old tree usually feel when you touch it?",
+  "options_en": [
+   "Smooth like glass",
+   "Rough and bumpy",
+   "Soft like cotton wool",
+   "Wet like water"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Tree bark is rough, which is an example of texture in nature.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-007",
+  "class": 4,
+  "subject": "Art",
+  "chapter": "Aqua World",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these belongs in an underwater scene?",
+  "options_en": [
+   "A camel",
+   "A nest on a branch",
+   "A turtle swimming",
+   "A kite in the sky"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A swimming turtle fits naturally in an underwater world.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-008",
+  "class": 4,
+  "subject": "Art",
+  "chapter": "People in Action",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "To show a person running in a drawing, the legs should be drawn...",
+  "options_en": [
+   "Perfectly straight and together",
+   "Hidden behind a wall",
+   "Crossed like sitting",
+   "One forward and one backward, bent"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Bent legs in opposite directions show the movement of running.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-009",
+  "class": 4,
+  "subject": "Art",
+  "chapter": "Making Music",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What happens to the sound of a drum when you beat it harder?",
+  "options_en": [
+   "It becomes louder",
+   "It becomes softer",
+   "It stops completely",
+   "It turns into a whistle"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Beating a drum harder makes its sound louder.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-010",
+  "class": 4,
+  "subject": "Art",
+  "chapter": "My Body in Dance",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In dance, keeping your balance on one foot mainly needs...",
+  "options_en": [
+   "Loud singing",
+   "Control of your body and posture",
+   "A big stage",
+   "Fast music only"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Balance in dance comes from controlling posture and body weight.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-011",
+  "class": 5,
+  "subject": "Art",
+  "chapter": "Visual Arts",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is a visual art form?",
+  "options_en": [
+   "Singing a song",
+   "Telling a joke",
+   "Painting a picture",
+   "Playing a drum"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Painting is seen with the eyes, so it is a visual art.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-012",
+  "class": 5,
+  "subject": "Art",
+  "chapter": "Picturing Stories",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "When drawing a story in pictures, why do artists draw scenes in order?",
+  "options_en": [
+   "To use more paper",
+   "To make the story longer",
+   "To hide the ending",
+   "So viewers can follow what happens first and next"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Scenes in order help viewers follow the story step by step.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-013",
+  "class": 5,
+  "subject": "Art",
+  "chapter": "Imaginary Beings",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is an imaginary being?",
+  "options_en": [
+   "A dragon with wings",
+   "A pet dog",
+   "A mango tree",
+   "A school bus"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Dragons exist only in imagination and stories, not in real life.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-014",
+  "class": 5,
+  "subject": "Art",
+  "chapter": "Sounds and Instruments",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A flute makes sound when...",
+  "options_en": [
+   "Its strings are plucked",
+   "Air is blown across its opening",
+   "It is shaken like a rattle",
+   "It is beaten with a stick"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Blowing air across the flute's opening makes the air inside vibrate.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-015",
+  "class": 5,
+  "subject": "Art",
+  "chapter": "Dances of My Nation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Kathakali, known for its large colourful make-up and costumes, comes from which state?",
+  "options_en": [
+   "Punjab",
+   "Gujarat",
+   "Kerala",
+   "Assam"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Kathakali is a famous dance-drama form from Kerala.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-016",
+  "class": 6,
+  "subject": "Art",
+  "chapter": "Objects and Still Life",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A still life drawing usually shows...",
+  "options_en": [
+   "A race in progress",
+   "A thunderstorm",
+   "Dancers on stage",
+   "Arranged objects like fruits, pots or bottles"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Still life art depicts arranged, non-moving objects.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-017",
+  "class": 6,
+  "subject": "Art",
+  "chapter": "Paper Crafts",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Origami is the art of making shapes by...",
+  "options_en": [
+   "Folding paper",
+   "Melting metal",
+   "Carving stone",
+   "Weaving cloth"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Origami creates figures by folding paper, usually without cuts or glue.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-018",
+  "class": 6,
+  "subject": "Art",
+  "chapter": "Seals to Prints",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In block printing, the design on the block must be carved in reverse because...",
+  "options_en": [
+   "It looks better that way",
+   "The print on cloth appears as a mirror image of the block",
+   "Blocks cannot hold straight lines",
+   "Ink only sticks to reversed designs"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Printing transfers a mirror image, so the block is carved in reverse.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-019",
+  "class": 6,
+  "subject": "Art",
+  "chapter": "Musical Instruments",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The tabla is best described as a pair of...",
+  "options_en": [
+   "String instruments",
+   "Wind instruments",
+   "Hand drums",
+   "Bells"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The tabla consists of two hand drums played with fingers and palms.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-020",
+  "class": 6,
+  "subject": "Art",
+  "chapter": "Stories of Shadows and Strings – Puppetry",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In shadow puppetry, the audience sees...",
+  "options_en": [
+   "The puppeteer's hands only",
+   "Paintings on a wall",
+   "Actors without costumes",
+   "Shadows of puppets cast on a screen"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Shadow puppetry shows puppet shadows on a lit screen.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-021",
+  "class": 7,
+  "subject": "Art",
+  "chapter": "Say More without Speech – MIME",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Mime artists communicate mainly through...",
+  "options_en": [
+   "Gestures, expressions and body movements",
+   "Long dialogues",
+   "Written posters",
+   "Background songs"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Mime tells a story without words, using the body and face.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-022",
+  "class": 7,
+  "subject": "Art",
+  "chapter": "Nature's Palette",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Artists traditionally made some colours from nature using...",
+  "options_en": [
+   "Plastic bottles",
+   "Minerals, plants and earth pigments",
+   "Electric lights",
+   "Glass mirrors"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Natural pigments come from minerals, plants and coloured earth.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-023",
+  "class": 7,
+  "subject": "Art",
+  "chapter": "Textiles and Traditions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Bandhani, a tie-and-dye textile tradition, is especially associated with...",
+  "options_en": [
+   "Kerala and Tamil Nadu",
+   "Punjab and Haryana",
+   "Rajasthan and Gujarat",
+   "Assam and Meghalaya"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Bandhani tie-and-dye work is famous in Rajasthan and Gujarat.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-024",
+  "class": 7,
+  "subject": "Art",
+  "chapter": "The Art of Calligraphy",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Calligraphy is best described as...",
+  "options_en": [
+   "Carving statues",
+   "Printing photographs",
+   "Weaving carpets",
+   "Decorative, beautiful handwriting"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Calligraphy is the art of writing letters beautifully by hand.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-025",
+  "class": 7,
+  "subject": "Art",
+  "chapter": "Objects in Icons and Symbols",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A dove is widely used as a symbol of...",
+  "options_en": [
+   "Peace",
+   "War",
+   "Speed",
+   "Wealth"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The dove is a well-known symbol of peace.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-026",
+  "class": 8,
+  "subject": "Art",
+  "chapter": "Elements and Principles of Visual Art and Design",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which of these is an element of visual art?",
+  "options_en": [
+   "Rhythm in a song",
+   "Line",
+   "A stage dialogue",
+   "A dance costume"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Line is a basic element of visual art, along with shape, colour and texture.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-027",
+  "class": 8,
+  "subject": "Art",
+  "chapter": "Still Life in Colour",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Adding darker shades on one side of a round fruit in a painting mainly creates...",
+  "options_en": [
+   "A flat outline",
+   "A repeated pattern",
+   "A sense of volume and light",
+   "A background story"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Shading shows light and shadow, giving objects volume.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-028",
+  "class": 8,
+  "subject": "Art",
+  "chapter": "Indian Classical Music",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In Indian classical music, a raga is best described as...",
+  "options_en": [
+   "A type of drum",
+   "A dance costume",
+   "A musical instrument",
+   "A melodic framework of notes with a characteristic mood"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A raga is a framework of notes used for melodic improvisation and composition.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-029",
+  "class": 8,
+  "subject": "Art",
+  "chapter": "Pan Indian Dance Forms",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Bharatanatyam is a classical dance form that originated in...",
+  "options_en": [
+   "Tamil Nadu",
+   "West Bengal",
+   "Maharashtra",
+   "Odisha"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Bharatanatyam originated in the temples of Tamil Nadu.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-030",
+  "class": 8,
+  "subject": "Art",
+  "chapter": "Bringing Words Alive — Play Reading",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "During a play reading, actors mainly focus on...",
+  "options_en": [
+   "Building the set",
+   "Voice, expression and understanding the script",
+   "Selling tickets",
+   "Designing costumes"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Play reading emphasises voice and expression to bring the script alive.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-031",
+  "class": 9,
+  "subject": "Art",
+  "chapter": "Introduction to the History of Arts",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The paintings found in the Bhimbetka rock shelters are important because they...",
+  "options_en": [
+   "Were printed by machines",
+   "Use only modern paints",
+   "Are among the earliest evidence of art by early humans in India",
+   "Were made for cinema posters"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Bhimbetka's prehistoric rock paintings are among India's earliest art.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-032",
+  "class": 9,
+  "subject": "Art",
+  "chapter": "Exploring the Fundamentals of Visual Arts",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The space around and between the main objects in an artwork is called...",
+  "options_en": [
+   "Foreground colour",
+   "Perspective",
+   "Texture",
+   "Negative space"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Negative space is the area around and between the subjects.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-033",
+  "class": 9,
+  "subject": "Art",
+  "chapter": "Mediums and Techniques in Visual Art",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Watercolour paint is different from oil paint mainly because watercolour...",
+  "options_en": [
+   "Is thinned and cleaned with water and dries quickly",
+   "Never dries",
+   "Can only be used on metal",
+   "Needs no surface to paint on"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Watercolour uses water as its medium and dries fast, unlike slow-drying oils.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-034",
+  "class": 9,
+  "subject": "Art",
+  "chapter": "Visual Composition",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Placing the main subject slightly off-centre, near a third of the frame, usually makes a composition...",
+  "options_en": [
+   "Impossible to understand",
+   "More balanced and visually interesting",
+   "Always symmetrical",
+   "Completely empty"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The rule of thirds places subjects off-centre for a balanced, engaging composition.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-035",
+  "class": 9,
+  "subject": "Art",
+  "chapter": "Components of Dance",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which set lists core components of dance?",
+  "options_en": [
+   "Script, ticket, curtain, seat",
+   "Brush, canvas, easel, paint",
+   "Body, space, time and energy",
+   "Camera, lens, tripod, flash"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Dance is built from the body moving through space and time with energy.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-036",
+  "class": 10,
+  "subject": "Art",
+  "chapter": "Visual Arts",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Madhubani painting, known for detailed line work and nature motifs, comes from...",
+  "options_en": [
+   "Goa",
+   "Uttarakhand",
+   "Manipur",
+   "Mithila region of Bihar"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Madhubani art originates from the Mithila region of Bihar.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-037",
+  "class": 10,
+  "subject": "Art",
+  "chapter": "Music",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In Indian music, tala refers to...",
+  "options_en": [
+   "The rhythmic cycle that organises beats",
+   "A string instrument",
+   "The highest note of a song",
+   "A type of stage"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Tala is the repeating rhythmic cycle in Indian music.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-038",
+  "class": 10,
+  "subject": "Art",
+  "chapter": "Theatre",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The written text of a play, including dialogues and stage directions, is called the...",
+  "options_en": [
+   "Poster",
+   "Script",
+   "Costume",
+   "Backdrop"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A script contains the dialogues and directions for a play.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-039",
+  "class": 10,
+  "subject": "Art",
+  "chapter": "Dance and Movement",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choreography means...",
+  "options_en": [
+   "Singing in a group",
+   "Painting stage scenery",
+   "Designing and arranging dance movements",
+   "Repairing musical instruments"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Choreography is the art of creating and arranging dance sequences.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-040",
+  "class": 10,
+  "subject": "Art",
+  "chapter": "Visual Arts",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "In one-point perspective drawing, parallel lines appear to meet at...",
+  "options_en": [
+   "The top edge of the paper",
+   "Two opposite corners",
+   "The viewer's feet",
+   "A single vanishing point on the horizon"
+  ],
+  "answer_index": 3,
+  "explanation_en": "In one-point perspective, parallel lines converge at one vanishing point.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-041",
+  "class": 3,
+  "subject": "Physical Education",
+  "chapter": "Throwing and Catching",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "When catching a ball, you should keep your eyes on...",
+  "options_en": [
+   "The ball",
+   "The ground behind you",
+   "Your shoes",
+   "The sky"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Watching the ball helps you judge its path and catch it safely.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-042",
+  "class": 3,
+  "subject": "Physical Education",
+  "chapter": "Kicking and Receiving",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "To stop a rolling football gently, you can use...",
+  "options_en": [
+   "Your head",
+   "The sole or inside of your foot",
+   "Your elbow",
+   "A stick"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The foot cushions and controls a rolling ball.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-043",
+  "class": 3,
+  "subject": "Physical Education",
+  "chapter": "Local and Traditional Games",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In kho-kho, players of the chasing team sit in a row and...",
+  "options_en": [
+   "All run together at once",
+   "Throw a ball at runners",
+   "One chaser runs while others wait for their turn",
+   "Hide behind trees"
+  ],
+  "answer_index": 2,
+  "explanation_en": "In kho-kho, one active chaser runs while teammates sit ready to be given kho.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-044",
+  "class": 3,
+  "subject": "Physical Education",
+  "chapter": "Yoga for Daily Life",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Tadasana, the mountain pose, is done while...",
+  "options_en": [
+   "Lying on your stomach",
+   "Sitting cross-legged",
+   "Jumping repeatedly",
+   "Standing tall and straight"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Tadasana is a standing pose done tall like a mountain.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-045",
+  "class": 4,
+  "subject": "Physical Education",
+  "chapter": "Basic Motor Movements",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is a locomotor movement?",
+  "options_en": [
+   "Running",
+   "Bending in place",
+   "Twisting while standing",
+   "Stretching arms overhead"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Locomotor movements move the body from one place to another, like running.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-046",
+  "class": 4,
+  "subject": "Physical Education",
+  "chapter": "Our Games",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Why do we warm up before playing a game?",
+  "options_en": [
+   "To finish the game faster",
+   "To prepare muscles and reduce the chance of injury",
+   "To avoid drinking water",
+   "To make the ground wet"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Warming up prepares the body for activity and lowers injury risk.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-047",
+  "class": 4,
+  "subject": "Physical Education",
+  "chapter": "Yoga",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Deep, slow breathing in yoga mainly helps you to...",
+  "options_en": [
+   "Run faster instantly",
+   "Lift heavier weights",
+   "Feel calm and focused",
+   "See in the dark"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Slow breathing calms the mind and improves focus.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-048",
+  "class": 4,
+  "subject": "Physical Education",
+  "chapter": "Basic Motor Movements",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Balancing on one leg mainly improves your...",
+  "options_en": [
+   "Hearing",
+   "Eyesight",
+   "Handwriting",
+   "Stability and body control"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Balance practice improves stability and control of the body.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-049",
+  "class": 5,
+  "subject": "Physical Education",
+  "chapter": "Basic Motor Movements",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Skipping with a rope combines jumping with...",
+  "options_en": [
+   "Rhythm and coordination",
+   "Swimming strokes",
+   "Throwing accuracy only",
+   "Sitting balance"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Rope skipping needs timed jumps, rhythm and coordination.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-050",
+  "class": 5,
+  "subject": "Physical Education",
+  "chapter": "Our Games",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In kabaddi, a raider must keep chanting 'kabaddi' to show that...",
+  "options_en": [
+   "The raid is over",
+   "They are holding their breath during the raid",
+   "They want a timeout",
+   "The referee should stop play"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The chant proves the raider is raiding on a single held breath.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-051",
+  "class": 5,
+  "subject": "Physical Education",
+  "chapter": "Yoga",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Surya Namaskar is a sequence of postures that mainly...",
+  "options_en": [
+   "Is done only while sleeping",
+   "Uses heavy equipment",
+   "Stretches and strengthens the whole body",
+   "Is a type of ball game"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Surya Namaskar links postures that stretch and strengthen the whole body.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-052",
+  "class": 5,
+  "subject": "Physical Education",
+  "chapter": "Our Games",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Playing team games regularly mainly teaches students...",
+  "options_en": [
+   "To avoid teammates",
+   "To play alone",
+   "To ignore rules",
+   "Cooperation and fair play"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Team games build cooperation, respect for rules and fair play.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-053",
+  "class": 6,
+  "subject": "Physical Education",
+  "chapter": "Importance of Physical Education and Well-being",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Regular physical activity mainly helps the body by...",
+  "options_en": [
+   "Strengthening the heart, muscles and bones",
+   "Making bones weaker",
+   "Reducing the need for sleep to zero",
+   "Stopping growth"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Regular activity strengthens the heart, muscles and bones.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-054",
+  "class": 6,
+  "subject": "Physical Education",
+  "chapter": "Motor Fitness",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Agility is the ability to...",
+  "options_en": [
+   "Lift the heaviest weight once",
+   "Change direction quickly while keeping balance",
+   "Hold breath for long",
+   "Bend without moving"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Agility means changing direction quickly with control and balance.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-055",
+  "class": 6,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Kho-Kho",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In kho-kho, the chaser gives 'kho' to a teammate by...",
+  "options_en": [
+   "Throwing the ball",
+   "Shouting the score",
+   "Touching the seated teammate and saying 'kho'",
+   "Raising both hands"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A chaser passes the turn by touching a teammate and saying 'kho'.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-056",
+  "class": 6,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Handball",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In handball, a player holding the ball can take at most how many steps before dribbling or passing?",
+  "options_en": [
+   "One step",
+   "Five steps",
+   "Ten steps",
+   "Three steps"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Handball rules allow a maximum of three steps with the ball.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-057",
+  "class": 7,
+  "subject": "Physical Education",
+  "chapter": "Foundational Basis of Physical Education and Well-being",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of these is a component of health-related fitness?",
+  "options_en": [
+   "Cardiovascular endurance",
+   "Hair colour",
+   "Height alone",
+   "Shoe size"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Cardiovascular endurance is a key health-related fitness component.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-058",
+  "class": 7,
+  "subject": "Physical Education",
+  "chapter": "Physical and Motor Fitness",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Flexibility is best improved by...",
+  "options_en": [
+   "Only lifting heavy weights",
+   "Regular stretching exercises",
+   "Skipping warm-ups",
+   "Holding breath"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Regular stretching improves the range of motion of joints.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-059",
+  "class": 7,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Sports - Badminton",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In badminton, a serve must be hit...",
+  "options_en": [
+   "Overarm from above the head",
+   "With the shuttle resting on the racket",
+   "Underarm, below waist height",
+   "After bouncing the shuttle"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Badminton serves are struck underarm below waist level.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-060",
+  "class": 7,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Sports - Kabaddi",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In kabaddi, a raider scores a point by...",
+  "options_en": [
+   "Kicking the ball over a line",
+   "Touching a defender and returning safely to their half",
+   "Hitting a shuttle",
+   "Scoring a basket"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A raider scores by touching a defender and crossing back safely.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-061",
+  "class": 8,
+  "subject": "Physical Education",
+  "chapter": "Foundations of Physical Education and Well-being",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "BMI is a measure that compares a person's...",
+  "options_en": [
+   "Speed and agility",
+   "Weight in relation to height",
+   "Lung capacity only",
+   "Reaction time"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Body Mass Index relates body weight to height.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-062",
+  "class": 8,
+  "subject": "Physical Education",
+  "chapter": "Physical and Motor Fitness",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Muscular endurance means the ability of muscles to...",
+  "options_en": [
+   "Contract once with maximum force",
+   "Change direction quickly",
+   "Work repeatedly over a period without tiring quickly",
+   "Stretch to maximum length"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Muscular endurance is sustaining repeated contractions over time.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-063",
+  "class": 8,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Sports: Athletics",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a relay race, the baton must be exchanged...",
+  "options_en": [
+   "Anywhere on the track",
+   "Only after the race ends",
+   "By throwing it to the next runner",
+   "Within the marked changeover zone"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Relay batons must change hands inside the changeover zone.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-064",
+  "class": 8,
+  "subject": "Physical Education",
+  "chapter": "Fundamental Skills of Sports — Volleyball",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In volleyball, a team may touch the ball at most how many times before sending it over the net?",
+  "options_en": [
+   "Three times",
+   "One time",
+   "Five times",
+   "Unlimited times"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Volleyball allows up to three team touches before the ball crosses the net.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-065",
+  "class": 9,
+  "subject": "Physical Education",
+  "chapter": "Evolution of Physical Education and Well-being",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The ancient Olympic Games were held in honour of which Greek god?",
+  "options_en": [
+   "Apollo",
+   "Zeus",
+   "Poseidon",
+   "Ares"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The ancient Olympics at Olympia honoured Zeus.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-066",
+  "class": 9,
+  "subject": "Physical Education",
+  "chapter": "Science and Sports",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "During vigorous exercise, heart rate increases mainly to...",
+  "options_en": [
+   "Cool the skin directly",
+   "Digest food faster",
+   "Deliver more oxygen to working muscles",
+   "Reduce blood flow"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A faster heartbeat supplies more oxygen-rich blood to active muscles.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-067",
+  "class": 9,
+  "subject": "Physical Education",
+  "chapter": "Olympism",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The five Olympic rings mainly represent...",
+  "options_en": [
+   "Five sports",
+   "Five medals",
+   "Five stadiums",
+   "The inhabited continents united by sport"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The rings symbolise the inhabited continents joined through the Olympic movement.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-068",
+  "class": 9,
+  "subject": "Physical Education",
+  "chapter": "Yoga for Holistic Health and Personal Excellence",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Pranayama in yoga refers to practices of...",
+  "options_en": [
+   "Breath regulation",
+   "Weight lifting",
+   "Sprinting",
+   "Ball handling"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Pranayama is the regulation and control of breath.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-069",
+  "class": 10,
+  "subject": "Physical Education",
+  "chapter": "Effects of Physical Activities on Human Body",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Regular aerobic exercise improves the efficiency of the...",
+  "options_en": [
+   "Digestive enzymes only",
+   "Heart and lungs",
+   "Hair growth",
+   "Sense of taste"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Aerobic training strengthens the heart and improves lung efficiency.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-070",
+  "class": 10,
+  "subject": "Physical Education",
+  "chapter": "Individual Games and Sports I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In table tennis, a game is normally won by the first player to reach...",
+  "options_en": [
+   "7 points",
+   "15 points",
+   "11 points with a two-point lead",
+   "21 points"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Table tennis games are played to 11 points, needing a two-point lead.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-071",
+  "class": 10,
+  "subject": "Physical Education",
+  "chapter": "Team Games and Sports I",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In football, a match is normally played between two teams of how many players on the field each?",
+  "options_en": [
+   "7",
+   "9",
+   "5",
+   "11"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Each football team fields eleven players, including the goalkeeper.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-072",
+  "class": 10,
+  "subject": "Physical Education",
+  "chapter": "Dietary Considerations and Food Quality",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Before a long sports event, athletes mainly need food rich in...",
+  "options_en": [
+   "Carbohydrates for energy",
+   "Only fats",
+   "Only vitamins",
+   "No food at all"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Carbohydrates are the body's main fuel for sustained exercise.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-073",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "What's in a Name?",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Four name cards are sorted in alphabetical order: Aarav, Kabir, Meera and Zara. Which name comes first?",
+  "options_en": [
+   "Aarav",
+   "Meera",
+   "Kabir",
+   "Zara"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Alphabetical sorting puts Aarav first because it begins with the letter A.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-074",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Toy Joy",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A smart toy notices which songs a child chooses again and again and later suggests similar songs. What is the toy learning from?",
+  "options_en": [
+   "The colour of its box",
+   "The choices made again and again",
+   "The size of the room",
+   "The name of the shop"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Simple artificial intelligence can learn patterns from repeated choices.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-075",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Double Century",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What comes next in the pattern 100, 120, 140, 160, ...?",
+  "options_en": [
+   "165",
+   "175",
+   "180",
+   "200"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Each number increases by 20, so the next number is 180.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-076",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Fun with Shapes",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A border repeats triangle, circle, triangle, circle. Which shape should come next?",
+  "options_en": [
+   "Square",
+   "Circle",
+   "Rectangle",
+   "Triangle"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The two shapes take turns, so a triangle follows the circle.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-077",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Fair Share",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "12 marbles are shared equally among 4 friends. How many marbles does each friend get?",
+  "options_en": [
+   "3",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Sharing 12 equally into 4 groups gives 3 marbles in each group.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-078",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Time Goes On",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A bell rings every 2 hours at 9 am, 11 am and 1 pm. When will it ring next?",
+  "options_en": [
+   "2 pm",
+   "3 pm",
+   "4 pm",
+   "5 pm"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Adding 2 hours to 1 pm gives 3 pm.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-079",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Give and Take",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A game rule says: if a number is odd, subtract 1; if it is even, add 2. Starting from 7 and applying the rule twice, what number do you reach?",
+  "options_en": [
+   "5",
+   "7",
+   "8",
+   "10"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Starting from 7 gives 6 after subtracting 1, and then 8 after adding 2.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-080",
+  "class": 3,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "House of Hundreds-I",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A number has 4 hundreds, 0 tens and 7 ones. What is the number?",
+  "options_en": [
+   "470",
+   "740",
+   "47",
+   "407"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Four hundreds and seven ones with no tens make 407.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-081",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Shapes Around Us",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Shapes are being sorted by their number of sides. Which shape belongs in the group with exactly 4 sides?",
+  "options_en": [
+   "Square",
+   "Triangle",
+   "Pentagon",
+   "Hexagon"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A square has exactly 4 sides.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-082",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Hide and Seek",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A player is hiding behind a tree, a bench or a gate. Clues say the player is not behind the tree and not behind the gate. Where is the player?",
+  "options_en": [
+   "Behind the tree",
+   "Behind the bench",
+   "Behind the gate",
+   "Behind none of them"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Removing the tree and the gate from the three choices leaves only the bench.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-083",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Patterns Around Us",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A pattern repeats star, moon, moon, star, moon, moon. What comes next?",
+  "options_en": [
+   "Moon",
+   "Circle",
+   "Star",
+   "Square"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The repeating unit is star followed by two moons, so a star starts the unit again.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-084",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Thousands Around Us",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "What comes next in the pattern 1000, 2000, 4000, 7000, ...?",
+  "options_en": [
+   "8000",
+   "9000",
+   "10000",
+   "11000"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The increases grow by 1000 each time, so the next increase is 4000 and gives 11000.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-085",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Equal Groups",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "There are 5 equal groups with 4 counters in each group. How many counters are there in all?",
+  "options_en": [
+   "20",
+   "9",
+   "16",
+   "24"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Five groups of four counters make 20 counters in total.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-086",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Fun with Symmetry",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which capital letter has a vertical line of symmetry?",
+  "options_en": [
+   "F",
+   "A",
+   "G",
+   "R"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The capital letter A can be folded along a vertical line so that both halves match.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-087",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Ticking Clocks and Turning Calendar",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A task takes 15 minutes and starts at 10:40. At what time does it end?",
+  "options_en": [
+   "10:45",
+   "10:50",
+   "10:55",
+   "11:05"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Adding 15 minutes to 10:40 gives 10:55.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-088",
+  "class": 4,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Data Handling",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "An app records favourite fruits and finds that mango was chosen most often, by 12 children. Which fruit is the app most likely to predict for the next child?",
+  "options_en": [
+   "Apple",
+   "Banana",
+   "Orange",
+   "Mango"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A prediction based on the recorded data favours mango because it was chosen most often.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-089",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Fractions",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What comes next in the pattern 1/2, 1/4, 1/8, ...?",
+  "options_en": [
+   "1/16",
+   "1/10",
+   "1/12",
+   "1/6"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Each fraction is half of the one before it, so the next fraction is 1/16.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-090",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Angles as Turns",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A robot faces north and makes two right turns of 90 degrees each. Which direction does it face now?",
+  "options_en": [
+   "East",
+   "South",
+   "West",
+   "North"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Two right turns of 90 degrees make a half turn from north to south.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-091",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Shapes and Patterns",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Tile designs use 3, 6, 9 and then 12 tiles. If the pattern continues, how many tiles will the next design use?",
+  "options_en": [
+   "13",
+   "14",
+   "15",
+   "18"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The number of tiles increases by 3 each time, so the next design uses 15 tiles.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-092",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Symmetrical Designs",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A design can be folded in half so that both halves match exactly. What is such a design called?",
+  "options_en": [
+   "Tilted",
+   "Open",
+   "Curved",
+   "Symmetrical"
+  ],
+  "answer_index": 3,
+  "explanation_en": "A design whose two halves match exactly when folded is symmetrical.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-093",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Racing Seconds",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Four runners finish in 12 seconds, 15 seconds, 11 seconds and 14 seconds. The runner with the 11-second time is Runner C, so who is fastest?",
+  "options_en": [
+   "Runner C",
+   "The runner with 12 seconds",
+   "The runner with 15 seconds",
+   "The runner with 14 seconds"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The fastest runner takes the least time, which is Runner C with 11 seconds.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-094",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Animal Jumps",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A frog lands on 6, then 10, then 14 on a number line. If it keeps making equal jumps, where will it land next?",
+  "options_en": [
+   "16",
+   "18",
+   "20",
+   "22"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Each jump adds 4, so the frog lands next on 18.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-095",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Maps and Locations",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "On a grid, a marker starts at (2, 3), moves 3 units right and then 2 units up. What is its new position?",
+  "options_en": [
+   "(5, 3)",
+   "(3, 5)",
+   "(5, 5)",
+   "(2, 5)"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Moving right adds 3 to the first coordinate and moving up adds 2 to the second, giving (5, 5).",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-096",
+  "class": 5,
+  "subject": "Computational Thinking and Artificial Intelligence",
+  "chapter": "Data Through Pictures",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A bar graph shows books read: Monday 5, Tuesday 8, Wednesday 8 and Thursday 3. Which two days tie for the highest number?",
+  "options_en": [
+   "Monday and Tuesday",
+   "Monday and Thursday",
+   "Wednesday and Thursday",
+   "Tuesday and Wednesday"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Tuesday and Wednesday both show 8 books, which is the highest value.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-097",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "Orienting Yourself: The Use of Coordinates",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What is the reflection of the point (3, -4) in the x-axis?",
+  "options_en": [
+   "(3, 4)",
+   "(-3, -4)",
+   "(-3, 4)",
+   "(4, -3)"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Reflection in the x-axis keeps the x-coordinate and changes the sign of the y-coordinate.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-098",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "Introduction to Linear Polynomials",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the zero of the polynomial 2x - 6?",
+  "options_en": [
+   "-3",
+   "3",
+   "6",
+   "-6"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Setting 2x - 6 equal to zero gives x equal to 3.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-099",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "Exploring Algebraic Identities",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+  "options_en": [
+   "25",
+   "27",
+   "23",
+   "21"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Squaring x + 1/x gives x^2 + 1/x^2 + 2 = 25, so x^2 + 1/x^2 = 23.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-100",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "Measuring Space: Perimeter and Area",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A rectangle has length 12 cm and width 5 cm. What is its perimeter?",
+  "options_en": [
+   "17 cm",
+   "60 cm",
+   "29 cm",
+   "34 cm"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The perimeter is twice the sum of length and width, which is 34 cm.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-101",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "The Mathematics of Maybe: Introduction to Probability",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "A fair die is rolled once. What is the probability of getting an even number?",
+  "options_en": [
+   "1/2",
+   "1/3",
+   "2/3",
+   "1/6"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Three of the six equally likely outcomes are even, giving a probability of 1/2.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-102",
+  "class": 9,
+  "subject": "Mathematics",
+  "chapter": "Predicting What Comes Next: Exploring Sequences and Progressions",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "What is the 10th term of the arithmetic sequence 5, 9, 13, 17, ...?",
+  "options_en": [
+   "37",
+   "41",
+   "45",
+   "49"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The common difference is 4, so the 10th term is 5 plus 9 times 4, which equals 41.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-103",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "Cell: The Building Block of Life",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which cell organelle releases energy from food during respiration?",
+  "options_en": [
+   "Nucleus",
+   "Ribosome",
+   "Mitochondrion",
+   "Vacuole"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Mitochondria release energy from food during cellular respiration.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-104",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "Describing Motion Around Us",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A cyclist travels 150 m in 30 s at a steady speed. What is the speed?",
+  "options_en": [
+   "3 m/s",
+   "4 m/s",
+   "6 m/s",
+   "5 m/s"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Speed equals distance divided by time, and 150 divided by 30 is 5 m/s.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-105",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "Exploring Mixtures and their Separation",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which method is best for separating iron filings from sand?",
+  "options_en": [
+   "Using a magnet",
+   "Using filter paper",
+   "Evaporation",
+   "Distillation"
+  ],
+  "answer_index": 0,
+  "explanation_en": "A magnet attracts the iron filings while leaving the sand behind.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-106",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "How Forces Affect Motion",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "What force is needed to accelerate a mass of 4 kg at 3 m/s^2?",
+  "options_en": [
+   "7 N",
+   "12 N",
+   "16 N",
+   "24 N"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Force equals mass multiplied by acceleration, and 4 multiplied by 3 is 12 N.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-107",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "Journey Inside the Atom",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+  "options_en": [
+   "11",
+   "12",
+   "23",
+   "1"
+  ],
+  "answer_index": 2,
+  "explanation_en": "The mass number is the total of protons and neutrons, which is 23.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-108",
+  "class": 9,
+  "subject": "Science",
+  "chapter": "Sound Waves: Characteristics and Applications",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A sound wave travels at 340 m/s with a frequency of 170 Hz. What is its wavelength?",
+  "options_en": [
+   "170 m",
+   "510 m",
+   "1 m",
+   "2 m"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Wavelength equals speed divided by frequency, and 340 divided by 170 is 2 m.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-109",
+  "class": 9,
+  "subject": "English",
+  "chapter": "How I Taught My Grandmother to Read",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Choose the word closest in meaning to 'diligent'.",
+  "options_en": [
+   "Hardworking",
+   "Lazy",
+   "Careless",
+   "Rude"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Diligent describes someone who works carefully and steadily.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-110",
+  "class": 9,
+  "subject": "English",
+  "chapter": "Winds of Change",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct passive form of: The committee approved the proposal.",
+  "options_en": [
+   "The proposal is approve by the committee.",
+   "The proposal was approved by the committee.",
+   "The committee was approved by the proposal.",
+   "The proposal had approve the committee."
+  ],
+  "answer_index": 1,
+  "explanation_en": "The object becomes the subject and the past tense is kept as 'was approved'.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-111",
+  "class": 9,
+  "subject": "English",
+  "chapter": "Carrier of Words",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Choose the word opposite in meaning to 'ancient'.",
+  "options_en": [
+   "Old",
+   "Antique",
+   "Modern",
+   "Historic"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Ancient means very old, so its opposite is modern.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-112",
+  "class": 9,
+  "subject": "English",
+  "chapter": "Twin Melodies",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Choose the correct reported speech: She said, \"I have finished my homework.\"",
+  "options_en": [
+   "She said that I have finished my homework.",
+   "She said that she has finished my homework.",
+   "She said that she finishes her homework.",
+   "She said that she had finished her homework."
+  ],
+  "answer_index": 3,
+  "explanation_en": "In reported speech the present perfect changes to the past perfect and 'my' becomes 'her'.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-113",
+  "class": 9,
+  "subject": "English",
+  "chapter": "The World of Limitless Possibilities",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Complete the sentence: If I ___ enough time, I would learn to code.",
+  "options_en": [
+   "had",
+   "will have",
+   "has",
+   "am having"
+  ],
+  "answer_index": 0,
+  "explanation_en": "An unreal present condition uses the past simple form 'had' with 'would' in the main clause.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-114",
+  "class": 9,
+  "subject": "English",
+  "chapter": "Follow That Dream",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Read the lines: Regular reading improves vocabulary. It also helps students understand new ideas faster. What is the main idea?",
+  "options_en": [
+   "Reading is useful only before examinations.",
+   "Regular reading helps learning in several ways.",
+   "Vocabulary is too difficult to improve.",
+   "Students should avoid new ideas."
+  ],
+  "answer_index": 1,
+  "explanation_en": "Both lines describe benefits of regular reading, so that shared point is the main idea.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-115",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Democracy",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In a democracy, final decision-making power ultimately rests with whom?",
+  "options_en": [
+   "The army",
+   "One hereditary ruler",
+   "The people",
+   "The courts alone"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Democracy means rule by the people, who choose and can replace their representatives.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-116",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Elections",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Universal adult franchise means that voting rights are given to whom?",
+  "options_en": [
+   "Only property owners",
+   "Only men",
+   "Only graduates",
+   "All adult citizens"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Universal adult franchise extends the vote to every adult citizen without discrimination.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-117",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Atmosphere and Climate",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "In which layer of the atmosphere does almost all weather occur?",
+  "options_en": [
+   "Troposphere",
+   "Stratosphere",
+   "Mesosphere",
+   "Exosphere"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The troposphere is the lowest layer and holds most of the air and water vapour that produce weather.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-118",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Early Humans and Beginning of Civilisation",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "The shift from hunting and gathering to farming and settled life is known as what?",
+  "options_en": [
+   "The Industrial Revolution",
+   "The Neolithic Revolution",
+   "The Green Revolution",
+   "The French Revolution"
+  ],
+  "answer_index": 1,
+  "explanation_en": "The Neolithic Revolution marks the beginning of agriculture and permanent settlements.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-119",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Building Blocks in Economics: The Problem of Choice",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "The opportunity cost of a choice is best described as what?",
+  "options_en": [
+   "Only the money price paid",
+   "The total profit earned",
+   "The value of the next best alternative given up",
+   "The tax charged on a purchase"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Choosing one option means giving up the next best alternative, whose value is the opportunity cost.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-120",
+  "class": 9,
+  "subject": "Social Science",
+  "chapter": "Oceans and Life",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Ocean tides are mainly caused by what?",
+  "options_en": [
+   "River flow into the sea",
+   "Winds blowing over the surface",
+   "Underwater volcanoes",
+   "The gravitational pull of the Moon"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The Moon's gravity pulls ocean water towards it and produces the regular rise and fall of tides.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-121",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "A Square and A Cube",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which of the following numbers is a perfect square?",
+  "options_en": [
+   "169",
+   "150",
+   "180",
+   "200"
+  ],
+  "answer_index": 0,
+  "explanation_en": "169 equals 13 multiplied by 13, so it is a perfect square.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-122",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Power Play",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "What is the value of 3 raised to the power 4?",
+  "options_en": [
+   "12",
+   "81",
+   "64",
+   "27"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Three multiplied by itself four times gives 81.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-123",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Quadrilaterals",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a parallelogram, the opposite sides are always what?",
+  "options_en": [
+   "Perpendicular to each other",
+   "Unequal in length",
+   "Equal in length",
+   "Curved"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A defining property of a parallelogram is that its opposite sides are equal and parallel.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-124",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "The Baudhayana-Pythagoras Theorem",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A right-angled triangle has legs of 9 cm and 12 cm, so what is the length of its hypotenuse?",
+  "options_en": [
+   "13 cm",
+   "21 cm",
+   "18 cm",
+   "15 cm"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The hypotenuse squared equals 81 plus 144, which is 225, so the hypotenuse is 15 cm.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-125",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Algebra Play",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Which expression equals the square of (x - 5)?",
+  "options_en": [
+   "x squared - 10x + 25",
+   "x squared + 25",
+   "x squared - 5x + 25",
+   "x squared - 10x - 25"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Squaring a difference gives x squared minus twice the product plus 25.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-126",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Area",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A trapezium has parallel sides of 8 cm and 12 cm and a height of 5 cm, so what is its area?",
+  "options_en": [
+   "40 square cm",
+   "50 square cm",
+   "60 square cm",
+   "100 square cm"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Half the sum of the parallel sides multiplied by the height gives half of 20 times 5, which is 50 square cm.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-127",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Proportional Reasoning-1",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "If 5 pens cost 75 rupees at the same rate, what do 8 pens cost?",
+  "options_en": [
+   "100 rupees",
+   "110 rupees",
+   "120 rupees",
+   "135 rupees"
+  ],
+  "answer_index": 2,
+  "explanation_en": "One pen costs 15 rupees, so 8 pens cost 120 rupees.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-128",
+  "class": 8,
+  "subject": "Mathematics",
+  "chapter": "Number Play",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "Which of the following numbers is divisible by 9?",
+  "options_en": [
+   "123",
+   "145",
+   "260",
+   "378"
+  ],
+  "answer_index": 3,
+  "explanation_en": "The digits of 378 add up to 18, which is divisible by 9, so 378 is divisible by 9.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-129",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Exploring the Investigative World of Science",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "In a fair test, the variable that the investigator deliberately changes is called what?",
+  "options_en": [
+   "The independent variable",
+   "The dependent variable",
+   "A controlled variable",
+   "The conclusion"
+  ],
+  "answer_index": 0,
+  "explanation_en": "The independent variable is the one factor changed on purpose to observe its effect.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-130",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "The Invisible Living World: Beyond Our Naked Eye",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Which instrument is used to see bacteria clearly?",
+  "options_en": [
+   "Telescope",
+   "Microscope",
+   "Periscope",
+   "Stethoscope"
+  ],
+  "answer_index": 1,
+  "explanation_en": "A microscope magnifies tiny objects such as bacteria so they can be seen clearly.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-131",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Health: The Ultimate Treasure",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "A long-term deficiency of vitamin D in children can cause which condition?",
+  "options_en": [
+   "Scurvy",
+   "Night blindness",
+   "Rickets",
+   "Anaemia"
+  ],
+  "answer_index": 2,
+  "explanation_en": "Vitamin D helps the body use calcium, and its deficiency weakens growing bones and causes rickets.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-132",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Electricity: Magnetic and Heating Effects",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "The heating effect of electric current is used in which device?",
+  "options_en": [
+   "Electric bell",
+   "Magnetic compass",
+   "Electric generator",
+   "Electric heater"
+  ],
+  "answer_index": 3,
+  "explanation_en": "An electric heater converts electrical energy into heat as current passes through its element.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-133",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Exploring Forces",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "Friction between two surfaces acts in which way?",
+  "options_en": [
+   "It opposes their relative motion",
+   "It always pushes objects upward",
+   "It acts only in liquids",
+   "It speeds up sliding objects"
+  ],
+  "answer_index": 0,
+  "explanation_en": "Friction is a contact force that opposes the relative motion of surfaces in contact.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-134",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Pressure, Winds, Storms, and Cyclones",
+  "difficulty": "medium",
+  "type": "mcq",
+  "question_en": "As altitude increases, atmospheric pressure generally does what?",
+  "options_en": [
+   "Increases steadily",
+   "Decreases",
+   "Stays exactly the same",
+   "Falls to zero at once"
+  ],
+  "answer_index": 1,
+  "explanation_en": "Higher up there is less air above pressing down, so atmospheric pressure decreases with altitude.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-135",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Light: Mirrors and Lenses",
+  "difficulty": "hard",
+  "type": "mcq",
+  "question_en": "A concave lens affects parallel rays of light in which way?",
+  "options_en": [
+   "It converges them to a point",
+   "It reflects them back",
+   "It diverges them apart",
+   "It stops them completely"
+  ],
+  "answer_index": 2,
+  "explanation_en": "A concave lens is thinner at the centre and spreads parallel rays outwards.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ },
+ {
+  "id": "w7-136",
+  "class": 8,
+  "subject": "Science",
+  "chapter": "Nature of Matter: Elements, Compounds, and Mixtures",
+  "difficulty": "easy",
+  "type": "mcq",
+  "question_en": "Water is best classified as which of the following?",
+  "options_en": [
+   "An element",
+   "A mixture",
+   "A metal",
+   "A compound"
+  ],
+  "answer_index": 3,
+  "explanation_en": "Water is formed when hydrogen and oxygen combine chemically in a fixed ratio, making it a compound.",
+  "source": "authored-wave7",
+  "source_label": "Success Squad authored practice"
+ }
+]

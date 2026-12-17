@@ -1,0 +1,1005 @@
+{
+ "note": "Curated standard CBSE formulas, Classes 1-10. Wave 9 added Classes 1-5 and deepened Classes 6-10 (208 total).",
+ "items": [
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Perimeter of a rectangle",
+   "expression": "P = 2(l + b)",
+   "notes": "l = length, b = breadth."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Area of a rectangle",
+   "expression": "A = l × b",
+   "notes": "In square units."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Perimeter of a square",
+   "expression": "P = 4 × side",
+   "notes": "All four sides are equal."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Area of a square",
+   "expression": "A = side × side",
+   "notes": "side² in square units."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Area of a triangle",
+   "expression": "A = ½ × base × height",
+   "notes": "Height is perpendicular to the base."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Perimeter of a triangle",
+   "expression": "P = a + b + c",
+   "notes": "Sum of the three sides."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Sum of angles of a triangle",
+   "expression": "∠A + ∠B + ∠C = 180°",
+   "notes": "Angle-sum property."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Angles on a straight line",
+   "expression": "Sum = 180°",
+   "notes": "Linear pair of angles."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Angles around a point",
+   "expression": "Sum = 360°",
+   "notes": "Complete angle."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Average (mean)",
+   "expression": "Mean = (sum of observations) ÷ (number of observations)",
+   "notes": ""
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Speed",
+   "expression": "Speed = distance ÷ time",
+   "notes": "Distance = speed × time."
+  },
+  {
+   "class": 6,
+   "subject": "Mathematics",
+   "name": "Profit",
+   "expression": "Profit = selling price − cost price",
+   "notes": "Loss = cost price − selling price."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Speed",
+   "expression": "Speed = distance ÷ time",
+   "notes": "SI unit: metre per second (m/s)."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Density",
+   "expression": "Density = mass ÷ volume",
+   "notes": "SI unit: kg/m³."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Area of a rectangle (measurement)",
+   "expression": "A = length × breadth",
+   "notes": "For measuring surface area."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Volume of a cuboid",
+   "expression": "V = l × b × h",
+   "notes": "length × breadth × height."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Volume of a cube",
+   "expression": "V = side³",
+   "notes": ""
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Temperature conversion",
+   "expression": "°F = (9/5 × °C) + 32",
+   "notes": "°C = 5/9 × (°F − 32)."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Shadow / pinhole image size",
+   "expression": "Image size ÷ object size = image distance ÷ object distance",
+   "notes": "Rectilinear propagation of light."
+  },
+  {
+   "class": 6,
+   "subject": "Science",
+   "name": "Electric current (simple circuit)",
+   "expression": "Current flows only in a closed circuit",
+   "notes": "A switch breaks or completes the circuit."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Simple interest",
+   "expression": "SI = (P × R × T) ÷ 100",
+   "notes": "P principal, R % per year, T years."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Amount",
+   "expression": "A = P + SI",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Profit percentage",
+   "expression": "Profit % = (profit ÷ CP) × 100",
+   "notes": "CP = cost price."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Loss percentage",
+   "expression": "Loss % = (loss ÷ CP) × 100",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Percentage",
+   "expression": "Percentage = (value ÷ total) × 100",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Area of a parallelogram",
+   "expression": "A = base × height",
+   "notes": "Height perpendicular to base."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Area of a circle",
+   "expression": "A = πr²",
+   "notes": "r = radius, π ≈ 22/7 or 3.14."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Circumference of a circle",
+   "expression": "C = 2πr = πd",
+   "notes": "d = diameter = 2r."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Pythagoras theorem",
+   "expression": "hypotenuse² = base² + perpendicular²",
+   "notes": "For right-angled triangles."
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Exterior angle of a triangle",
+   "expression": "Exterior angle = sum of the two opposite interior angles",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Mean",
+   "expression": "Mean = (sum of observations) ÷ (number of observations)",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Mathematics",
+   "name": "Median (odd number of values)",
+   "expression": "Middle value after arranging in order",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Speed",
+   "expression": "Speed = distance ÷ time",
+   "notes": "SI unit m/s; 1 km/h = 5/18 m/s."
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Distance",
+   "expression": "Distance = speed × time",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Time period of a pendulum",
+   "expression": "T = total time ÷ number of oscillations",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Frequency",
+   "expression": "Frequency = number of oscillations ÷ total time",
+   "notes": "SI unit hertz (Hz)."
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Density",
+   "expression": "Density = mass ÷ volume",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Acid + base (neutralisation)",
+   "expression": "Acid + Base → Salt + Water",
+   "notes": "e.g. HCl + NaOH → NaCl + H₂O."
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Photosynthesis",
+   "expression": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "notes": "In presence of sunlight and chlorophyll."
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Respiration (aerobic)",
+   "expression": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+   "notes": ""
+  },
+  {
+   "class": 7,
+   "subject": "Science",
+   "name": "Reflection of light",
+   "expression": "Angle of incidence = angle of reflection",
+   "notes": "Measured from the normal."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Algebraic identity (a+b)²",
+   "expression": "(a + b)² = a² + 2ab + b²",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Algebraic identity (a−b)²",
+   "expression": "(a − b)² = a² − 2ab + b²",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Algebraic identity a²−b²",
+   "expression": "a² − b² = (a + b)(a − b)",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Compound interest",
+   "expression": "A = P(1 + R/100)ⁿ, CI = A − P",
+   "notes": "n = number of years (annual compounding)."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Area of a trapezium",
+   "expression": "A = ½ × (sum of parallel sides) × height",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Area of a rhombus",
+   "expression": "A = ½ × d₁ × d₂",
+   "notes": "d₁, d₂ are the diagonals."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Surface area of a cube",
+   "expression": "6a²",
+   "notes": "a = edge; total surface area."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Volume of a cube",
+   "expression": "a³",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Surface area of a cuboid",
+   "expression": "2(lb + bh + hl)",
+   "notes": "Total surface area."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Volume of a cuboid",
+   "expression": "l × b × h",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Volume of a cylinder",
+   "expression": "V = πr²h",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Curved surface area of a cylinder",
+   "expression": "2πrh",
+   "notes": "Total = 2πr(r + h)."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Euler's formula (polyhedra)",
+   "expression": "F + V − E = 2",
+   "notes": "Faces + vertices − edges."
+  },
+  {
+   "class": 8,
+   "subject": "Mathematics",
+   "name": "Direct proportion",
+   "expression": "x/y = constant",
+   "notes": "x₁/y₁ = x₂/y₂."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Pressure",
+   "expression": "Pressure = force ÷ area",
+   "notes": "SI unit pascal (Pa) = N/m²."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Pressure in a liquid",
+   "expression": "P = h × ρ × g",
+   "notes": "h depth, ρ density, g ≈ 9.8 m/s²."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Friction (limiting)",
+   "expression": "Friction opposes relative motion",
+   "notes": "Depends on surfaces and normal force."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Frequency",
+   "expression": "Frequency = 1 ÷ time period",
+   "notes": "f = 1/T, in hertz."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Time period",
+   "expression": "T = 1 ÷ frequency",
+   "notes": ""
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Loudness / amplitude",
+   "expression": "Greater amplitude ⇒ louder sound",
+   "notes": "Pitch depends on frequency."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Electroplating principle",
+   "expression": "Metal ions deposit on the cathode",
+   "notes": "Object to be plated is the cathode."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Combustion",
+   "expression": "Fuel + O₂ → CO₂ + H₂O + heat/light",
+   "notes": "Complete combustion of a hydrocarbon."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Angle of reflection",
+   "expression": "Angle of incidence = angle of reflection",
+   "notes": "Laws of reflection."
+  },
+  {
+   "class": 8,
+   "subject": "Science",
+   "name": "Magnification (plane mirror)",
+   "expression": "Image size = object size (magnification 1)",
+   "notes": "Virtual, erect, laterally inverted."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Distance formula",
+   "expression": "d = √[(x₂−x₁)² + (y₂−y₁)²]",
+   "notes": "Between two points."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Heron's formula",
+   "expression": "Area = √[s(s−a)(s−b)(s−c)], s = (a+b+c)/2",
+   "notes": "Area of a triangle from its sides."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Algebraic identity (a+b)³",
+   "expression": "(a + b)³ = a³ + 3a²b + 3ab² + b³",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Algebraic identity (a−b)³",
+   "expression": "(a − b)³ = a³ − 3a²b + 3ab² − b³",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "a³ + b³ factorisation",
+   "expression": "a³ + b³ = (a + b)(a² − ab + b²)",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "a³ − b³ factorisation",
+   "expression": "a³ − b³ = (a − b)(a² + ab + b²)",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Laws of exponents",
+   "expression": "aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ",
+   "notes": "a⁰ = 1 (a ≠ 0)."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Area of a parallelogram",
+   "expression": "A = base × height",
+   "notes": "Triangles on same base between same parallels have equal area."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Surface area of a sphere",
+   "expression": "4πr²",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Volume of a sphere",
+   "expression": "V = (4/3)πr³",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Volume of a cone",
+   "expression": "V = (1/3)πr²h",
+   "notes": "Slant height l = √(r² + h²)."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Curved surface area of a cone",
+   "expression": "πrl",
+   "notes": "Total = πr(r + l)."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Mean of grouped data (direct)",
+   "expression": "Mean = Σfᵢxᵢ ÷ Σfᵢ",
+   "notes": "xᵢ = class mark."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Probability",
+   "expression": "P(E) = favourable outcomes ÷ total outcomes",
+   "notes": "0 ≤ P(E) ≤ 1."
+  },
+  {
+   "class": 9,
+   "subject": "Mathematics",
+   "name": "Sum of angles of a quadrilateral",
+   "expression": "360°",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Velocity",
+   "expression": "v = displacement ÷ time",
+   "notes": "SI unit m/s."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Acceleration",
+   "expression": "a = (v − u) ÷ t",
+   "notes": "Change in velocity per unit time."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "First equation of motion",
+   "expression": "v = u + at",
+   "notes": "Uniform acceleration."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Second equation of motion",
+   "expression": "s = ut + ½at²",
+   "notes": "s = displacement."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Third equation of motion",
+   "expression": "v² = u² + 2as",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Newton's second law",
+   "expression": "F = m × a",
+   "notes": "Force = mass × acceleration; unit newton."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Momentum",
+   "expression": "p = m × v",
+   "notes": "SI unit kg·m/s."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Universal gravitation",
+   "expression": "F = G·m₁m₂ ÷ r²",
+   "notes": "G = 6.67 × 10⁻¹¹ N·m²/kg²."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Weight",
+   "expression": "W = m × g",
+   "notes": "g ≈ 9.8 m/s² on Earth."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Kinetic energy",
+   "expression": "KE = ½mv²",
+   "notes": ""
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Potential energy",
+   "expression": "PE = mgh",
+   "notes": "Gravitational, near Earth's surface."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Work done",
+   "expression": "W = F × s × cos θ",
+   "notes": "θ angle between force and displacement; unit joule."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Power",
+   "expression": "P = work ÷ time",
+   "notes": "Unit watt (J/s)."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Density",
+   "expression": "Density = mass ÷ volume",
+   "notes": "Relative density = density ÷ density of water."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Speed of sound",
+   "expression": "v = frequency × wavelength",
+   "notes": "v = fλ."
+  },
+  {
+   "class": 9,
+   "subject": "Science",
+   "name": "Mole concept",
+   "expression": "Moles = mass ÷ molar mass",
+   "notes": "1 mole = 6.022 × 10²³ particles."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Quadratic formula",
+   "expression": "x = [−b ± √(b² − 4ac)] ÷ 2a",
+   "notes": "For ax² + bx + c = 0, a ≠ 0."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Discriminant",
+   "expression": "D = b² − 4ac",
+   "notes": "D>0 two distinct real roots; D=0 equal; D<0 no real roots."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Sum and product of roots",
+   "expression": "α + β = −b/a; αβ = c/a",
+   "notes": "For ax² + bx + c = 0."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "nth term of an AP",
+   "expression": "aₙ = a + (n − 1)d",
+   "notes": "a first term, d common difference."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Sum of n terms of an AP",
+   "expression": "Sₙ = n/2 × [2a + (n − 1)d] = n/2 × (a + l)",
+   "notes": "l = last term."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Distance formula",
+   "expression": "d = √[(x₂−x₁)² + (y₂−y₁)²]",
+   "notes": ""
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Section formula (internal)",
+   "expression": "[(mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n)]",
+   "notes": "Divides join of points in ratio m:n."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Midpoint formula",
+   "expression": "[(x₁+x₂)/2, (y₁+y₂)/2]",
+   "notes": ""
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Trigonometric ratios",
+   "expression": "sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent",
+   "notes": "Right-angled triangle."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Trigonometric identity",
+   "expression": "sin²θ + cos²θ = 1",
+   "notes": "Also 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Area of a sector",
+   "expression": "(θ/360°) × πr²",
+   "notes": "θ = central angle in degrees."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Length of an arc",
+   "expression": "(θ/360°) × 2πr",
+   "notes": ""
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Surface area of a sphere",
+   "expression": "4πr²",
+   "notes": "Volume = (4/3)πr³."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Volume of a frustum of a cone",
+   "expression": "V = (1/3)πh(R² + r² + Rr)",
+   "notes": "R, r = radii of the two ends."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Mean (assumed mean method)",
+   "expression": "Mean = a + Σfᵢdᵢ ÷ Σfᵢ",
+   "notes": "dᵢ = xᵢ − a."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Median (grouped data)",
+   "expression": "Median = l + [(n/2 − cf) ÷ f] × h",
+   "notes": "l lower limit of median class."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Mode (grouped data)",
+   "expression": "Mode = l + [(f₁−f₀) ÷ (2f₁−f₀−f₂)] × h",
+   "notes": "l lower limit of modal class."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Probability",
+   "expression": "P(E) = favourable outcomes ÷ total outcomes",
+   "notes": "P(not E) = 1 − P(E)."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "HCF × LCM",
+   "expression": "HCF(a,b) × LCM(a,b) = a × b",
+   "notes": "For two positive integers."
+  },
+  {
+   "class": 10,
+   "subject": "Mathematics",
+   "name": "Basic proportionality theorem",
+   "expression": "DE ∥ BC ⇒ AD/DB = AE/EC",
+   "notes": "Thales theorem."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Ohm's law",
+   "expression": "V = I × R",
+   "notes": "V voltage, I current, R resistance."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Resistance of a conductor",
+   "expression": "R = ρl ÷ A",
+   "notes": "ρ resistivity, l length, A area of cross-section."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Resistors in series",
+   "expression": "R = R₁ + R₂ + R₃ + …",
+   "notes": "Same current through each."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Resistors in parallel",
+   "expression": "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …",
+   "notes": "Same voltage across each."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Electric power",
+   "expression": "P = V × I = I²R = V²/R",
+   "notes": "Unit watt."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Electrical energy",
+   "expression": "E = P × t = V × I × t",
+   "notes": "1 kWh = 3.6 × 10⁶ J."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Joule's law of heating",
+   "expression": "H = I²Rt",
+   "notes": "Heat produced in a resistor."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Mirror formula",
+   "expression": "1/f = 1/v + 1/u",
+   "notes": "Sign convention applies."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Magnification (mirror/lens)",
+   "expression": "m = −v/u (mirror); m = v/u (lens)",
+   "notes": "m = image height ÷ object height."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Lens formula",
+   "expression": "1/f = 1/v − 1/u",
+   "notes": "Sign convention applies."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Power of a lens",
+   "expression": "P = 1 ÷ f (in metres)",
+   "notes": "Unit dioptre (D)."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Refractive index",
+   "expression": "n = speed of light in vacuum ÷ speed in medium = sin i ÷ sin r",
+   "notes": "Snell's law."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Force on a current-carrying conductor",
+   "expression": "F = B × I × l",
+   "notes": "When conductor is perpendicular to field."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "pH scale",
+   "expression": "pH = −log₁₀[H⁺]",
+   "notes": "pH < 7 acidic, = 7 neutral, > 7 basic."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Balanced chemical equation example",
+   "expression": "2H₂ + O₂ → 2H₂O",
+   "notes": "Atoms balance on both sides."
+  },
+  {
+   "class": 10,
+   "subject": "Science",
+   "name": "Heredity (monohybrid cross)",
+   "expression": "F₂ phenotypic ratio = 3 : 1",
+   "notes": "Mendel's pea-plant cross."
+  },
+  {"class": 1, "subject": "Mathematics", "name": "Addition total", "expression": "Total = first number + second number", "notes": "Count on from the bigger number.", "example": "4 + 3 = 7"},
+  {"class": 1, "subject": "Mathematics", "name": "Subtraction left over", "expression": "Left = starting number - number taken away", "notes": "Count back to subtract.", "example": "9 - 4 = 5"},
+  {"class": 1, "subject": "Mathematics", "name": "Tens and ones", "expression": "Number = tens x 10 + ones", "notes": "The first digit counts groups of ten.", "example": "37 = 3 tens + 7 ones"},
+  {"class": 1, "subject": "Mathematics", "name": "Number after and before", "expression": "After = number + 1; Before = number - 1", "notes": "Use the number line.", "example": "After 18 is 19; before 18 is 17"},
+  {"class": 1, "subject": "Mathematics", "name": "Sides of shapes", "expression": "Triangle = 3 sides; Square and rectangle = 4 sides", "notes": "A circle has no straight sides.", "example": "A square has 4 equal sides"},
+  {"class": 1, "subject": "Mathematics", "name": "Greater and smaller", "expression": "a > b means a is greater than b; a < b means a is smaller", "notes": "The open mouth faces the greater number.", "example": "8 > 5 and 5 < 8"},
+  {"class": 2, "subject": "Mathematics", "name": "Expanded form", "expression": "Number = hundreds + tens + ones", "notes": "Write the value of each digit.", "example": "246 = 200 + 40 + 6"},
+  {"class": 2, "subject": "Mathematics", "name": "Addition with regrouping", "expression": "10 ones = 1 ten; 10 tens = 1 hundred", "notes": "Carry when a column reaches 10 or more.", "example": "47 + 38 = 85"},
+  {"class": 2, "subject": "Mathematics", "name": "Subtraction with regrouping", "expression": "Borrow 1 ten as 10 ones when needed", "notes": "Regroup before subtracting the ones.", "example": "62 - 27 = 35"},
+  {"class": 2, "subject": "Mathematics", "name": "Multiplication as repeated addition", "expression": "a x b = a added b times", "notes": "Groups of equal size.", "example": "4 x 3 = 4 + 4 + 4 = 12"},
+  {"class": 2, "subject": "Mathematics", "name": "Division as equal sharing", "expression": "Total shared equally = total / number of groups", "notes": "Each group gets the same amount.", "example": "12 shared among 3 = 4 each"},
+  {"class": 2, "subject": "Mathematics", "name": "Rupees and paise", "expression": "1 rupee = 100 paise", "notes": "Add rupees and paise in separate columns.", "example": "3 rupees = 300 paise"},
+  {"class": 3, "subject": "Mathematics", "name": "Multiplication facts", "expression": "Product = multiplicand x multiplier", "notes": "Order does not change the product.", "example": "6 x 7 = 7 x 6 = 42"},
+  {"class": 3, "subject": "Mathematics", "name": "Division with remainder", "expression": "Dividend = divisor x quotient + remainder", "notes": "Remainder is always smaller than the divisor.", "example": "23 / 5 = 4 remainder 3"},
+  {"class": 3, "subject": "Mathematics", "name": "Half and quarter", "expression": "Half = 1/2 of a whole; Quarter = 1/4 of a whole", "notes": "Equal parts only.", "example": "Half of 20 = 10"},
+  {"class": 3, "subject": "Mathematics", "name": "Perimeter by adding sides", "expression": "Perimeter = sum of all side lengths", "notes": "Measure around the shape.", "example": "Sides 3, 4, 5 cm give perimeter 12 cm"},
+  {"class": 3, "subject": "Mathematics", "name": "Hours and minutes", "expression": "1 hour = 60 minutes; 1 day = 24 hours", "notes": "The minute hand moves faster.", "example": "2 hours = 120 minutes"},
+  {"class": 3, "subject": "Mathematics", "name": "Kilograms and grams", "expression": "1 kilogram = 1000 grams", "notes": "Use grams for light objects.", "example": "2 kg = 2000 g"},
+  {"class": 3, "subject": "EVS", "name": "Litres and millilitres", "expression": "1 litre = 1000 millilitres", "notes": "Capacity measures how much liquid a vessel holds.", "example": "Half a litre = 500 ml"},
+  {"class": 3, "subject": "EVS", "name": "Weeks and days", "expression": "1 week = 7 days; 1 year = 12 months", "notes": "A leap year has 366 days.", "example": "3 weeks = 21 days"},
+  {"class": 4, "subject": "Mathematics", "name": "Factors", "expression": "A factor divides a number exactly", "notes": "1 and the number itself are always factors.", "example": "Factors of 12: 1, 2, 3, 4, 6, 12"},
+  {"class": 4, "subject": "Mathematics", "name": "Multiples", "expression": "Multiples of n = n x 1, n x 2, n x 3, ...", "notes": "Multiples go on without end.", "example": "Multiples of 6: 6, 12, 18, 24"},
+  {"class": 4, "subject": "Mathematics", "name": "Equivalent fractions", "expression": "Multiply numerator and denominator by the same number", "notes": "The value stays the same.", "example": "1/2 = 2/4 = 3/6"},
+  {"class": 4, "subject": "Mathematics", "name": "Area by counting squares", "expression": "Area = number of unit squares covering a shape", "notes": "Count full squares first.", "example": "A 4 by 3 grid has area 12 square units"},
+  {"class": 4, "subject": "Mathematics", "name": "Kilometres and metres", "expression": "1 kilometre = 1000 metres; 1 metre = 100 centimetres", "notes": "Convert before adding lengths.", "example": "2 km 500 m = 2500 m"},
+  {"class": 4, "subject": "Mathematics", "name": "Right angle", "expression": "Right angle = 90 degrees; Straight angle = 180 degrees", "notes": "A square corner is a right angle.", "example": "Two right angles make a straight line"},
+  {"class": 4, "subject": "EVS", "name": "Map scale", "expression": "Real distance = map distance x scale value", "notes": "Check the scale printed on the map.", "example": "1 cm = 10 km, so 3 cm = 30 km"},
+  {"class": 4, "subject": "EVS", "name": "Temperature change", "expression": "Change = higher temperature - lower temperature", "notes": "Measure in degrees Celsius.", "example": "From 18 C to 31 C is a rise of 13 C"},
+  {"class": 5, "subject": "Mathematics", "name": "HCF and LCM idea", "expression": "HCF = greatest common factor; LCM = least common multiple", "notes": "Use factor lists or prime factorisation.", "example": "HCF of 12 and 18 is 6; LCM is 36"},
+  {"class": 5, "subject": "Mathematics", "name": "Decimal place value", "expression": "First place after the point = tenths; second = hundredths", "notes": "Line up decimal points to add.", "example": "3.47 = 3 + 0.4 + 0.07"},
+  {"class": 5, "subject": "Mathematics", "name": "Percentage basics", "expression": "Percent means out of 100", "notes": "A fraction with denominator 100 is a percent.", "example": "25/100 = 25 percent"},
+  {"class": 5, "subject": "Mathematics", "name": "Volume by counting cubes", "expression": "Volume = length x breadth x height (unit cubes)", "notes": "Count cubes in one layer, then multiply by layers.", "example": "4 x 3 x 2 = 24 cubic units"},
+  {"class": 5, "subject": "Mathematics", "name": "Average", "expression": "Average = total of values / number of values", "notes": "Also called the mean.", "example": "Average of 6, 8, 10 is 8"},
+  {"class": 5, "subject": "Mathematics", "name": "Angles of a triangle", "expression": "Sum of the three angles = 180 degrees", "notes": "Works for every triangle.", "example": "Angles 50 and 60 leave 70 degrees"},
+  {"class": 5, "subject": "EVS", "name": "Speed in daily life", "expression": "Speed = distance travelled / time taken", "notes": "Keep units together, such as km per hour.", "example": "60 km in 2 hours = 30 km/h"},
+  {"class": 5, "subject": "EVS", "name": "Water used", "expression": "Total used = starting amount - amount left", "notes": "Measure in litres for buckets and tanks.", "example": "20 L - 7 L left = 13 L used"},
+  {"class": 6, "subject": "Mathematics", "name": "Ratio", "expression": "Ratio a : b = a / b (same units)", "notes": "Simplify by dividing both terms by their HCF.", "example": "12 : 18 = 2 : 3"},
+  {"class": 6, "subject": "Mathematics", "name": "Adding integers", "expression": "Same signs: add and keep the sign; different signs: subtract", "notes": "Use a number line to check.", "example": "-7 + 4 = -3"},
+  {"class": 6, "subject": "Mathematics", "name": "Dividing fractions", "expression": "a/b / c/d = a/b x d/c", "notes": "Flip the second fraction and multiply.", "example": "3/4 / 1/2 = 3/2"},
+  {"class": 6, "subject": "Mathematics", "name": "Perimeter with variables", "expression": "Perimeter of a square of side s = 4s", "notes": "A variable stands for a number that can change.", "example": "If s = 5 cm, perimeter = 20 cm"},
+  {"class": 6, "subject": "Science", "name": "Distance travelled", "expression": "Distance = speed x time", "notes": "Rearrange speed = distance / time.", "example": "5 m/s for 4 s = 20 m"},
+  {"class": 6, "subject": "Science", "name": "Magnetic poles", "expression": "Like poles repel; unlike poles attract", "notes": "A freely suspended magnet points north-south.", "example": "North pole near north pole pushes away"},
+  {"class": 6, "subject": "Science", "name": "Separation by size", "expression": "Sieving separates by particle size; filtration by solubility", "notes": "Choose the method from the property that differs.", "example": "Sand from water by filtration"},
+  {"class": 6, "subject": "Science", "name": "Shadow size", "expression": "Shadow grows as the object moves closer to the light", "notes": "Light travels in straight lines.", "example": "Move a hand nearer a lamp and its shadow grows"},
+  {"class": 7, "subject": "Mathematics", "name": "Complementary and supplementary angles", "expression": "Complementary sum = 90 degrees; Supplementary sum = 180 degrees", "notes": "Check which pair the question names.", "example": "Complement of 35 degrees is 55 degrees"},
+  {"class": 7, "subject": "Mathematics", "name": "Triangle inequality", "expression": "Sum of any two sides > third side", "notes": "If it fails, no triangle can be formed.", "example": "Sides 2, 3, 9 cannot form a triangle"},
+  {"class": 7, "subject": "Mathematics", "name": "Range of data", "expression": "Range = highest value - lowest value", "notes": "A quick measure of spread.", "example": "Marks 12 to 48 give range 36"},
+  {"class": 7, "subject": "Mathematics", "name": "Rational numbers", "expression": "Rational number = p/q where q is not zero", "notes": "Integers are rational numbers too.", "example": "-3 = -3/1"},
+  {"class": 7, "subject": "Science", "name": "Percolation rate", "expression": "Rate = amount of water (ml) / time (min)", "notes": "Sandy soil percolates fastest.", "example": "200 ml in 10 min = 20 ml/min"},
+  {"class": 7, "subject": "Science", "name": "Heat transfer", "expression": "Heat flows from hotter to colder objects", "notes": "Conduction, convection and radiation are the three modes.", "example": "A metal spoon in hot tea warms up"},
+  {"class": 7, "subject": "Science", "name": "Valency idea", "expression": "Valency = combining capacity of an element", "notes": "Used to write chemical formulae.", "example": "Oxygen has valency 2, so water is H2O"},
+  {"class": 7, "subject": "Science", "name": "Electric current direction", "expression": "Conventional current flows from positive to negative terminal", "notes": "Outside the cell in a closed circuit.", "example": "Battery positive to bulb to negative"},
+  {"class": 8, "subject": "Mathematics", "name": "Identity (a+b+c) squared", "expression": "(a + b + c)^2 = a^2 + b^2 + c^2 + 2ab + 2bc + 2ca", "notes": "Square each term, add twice each product.", "example": "Useful for expanding three-term squares"},
+  {"class": 8, "subject": "Mathematics", "name": "Discount", "expression": "Discount = marked price - selling price", "notes": "Discount percent is on the marked price.", "example": "MP 500, SP 450: discount 50 = 10 percent"},
+  {"class": 8, "subject": "Mathematics", "name": "Inverse proportion", "expression": "x x y = constant", "notes": "As one quantity rises, the other falls.", "example": "More workers, fewer days for the same job"},
+  {"class": 8, "subject": "Mathematics", "name": "Exterior angles of a polygon", "expression": "Sum of exterior angles = 360 degrees", "notes": "For any convex polygon.", "example": "Each exterior angle of a regular pentagon is 72 degrees"},
+  {"class": 8, "subject": "Science", "name": "Net force", "expression": "Same direction: add forces; opposite: subtract", "notes": "The bigger force decides the direction.", "example": "10 N right and 4 N left give 6 N right"},
+  {"class": 8, "subject": "Science", "name": "Images in plane mirrors", "expression": "Number of images n = 360 / angle between mirrors - 1", "notes": "When 360/angle is a whole number.", "example": "Mirrors at 60 degrees give 5 images"},
+  {"class": 8, "subject": "Science", "name": "Magnification of a cell drawing", "expression": "Magnification = drawing size / actual size", "notes": "Use the same units for both.", "example": "Drawing 5 cm, cell 0.05 cm: magnification 100x"},
+  {"class": 8, "subject": "Science", "name": "Calorific value", "expression": "Calorific value = heat produced / mass of fuel burnt", "notes": "Unit is kilojoule per kilogram.", "example": "Higher value means a better fuel"},
+  {"class": 9, "subject": "Mathematics", "name": "Linear equation form", "expression": "ax + by + c = 0", "notes": "Its graph is a straight line.", "example": "2x + 3y = 6"},
+  {"class": 9, "subject": "Mathematics", "name": "Coordinate quadrants", "expression": "Quadrant I (+,+), II (-,+), III (-,-), IV (+,-)", "notes": "Signs of x and y in order.", "example": "Point (-2, 5) is in quadrant II"},
+  {"class": 9, "subject": "Mathematics", "name": "Equal chords", "expression": "Equal chords of a circle are equidistant from the centre", "notes": "The perpendicular from the centre bisects a chord.", "example": "Used in circle proofs"},
+  {"class": 9, "subject": "Mathematics", "name": "Median position", "expression": "Odd n: (n+1)/2 th value; Even n: mean of n/2 th and next", "notes": "Arrange values in order first.", "example": "For 9 values, the median is the 5th"},
+  {"class": 9, "subject": "Science", "name": "Thrust and pressure", "expression": "Pressure = thrust / area", "notes": "Thrust is force acting perpendicular to a surface.", "example": "Sharp knives cut better: smaller area, more pressure"},
+  {"class": 9, "subject": "Science", "name": "Buoyant force", "expression": "Buoyancy = weight of liquid displaced", "notes": "Archimedes principle.", "example": "A floating ship displaces its own weight of water"},
+  {"class": 9, "subject": "Science", "name": "Echo distance", "expression": "Distance to reflector = speed of sound x time / 2", "notes": "Sound travels there and back.", "example": "Echo after 2 s at 340 m/s: distance 340 m"},
+  {"class": 9, "subject": "Science", "name": "Particles in a mole", "expression": "Particles = moles x 6.022 x 10^23", "notes": "Avogadro constant.", "example": "2 moles = 1.2044 x 10^24 particles"},
+  {"class": 10, "subject": "Mathematics", "name": "Tangents from an external point", "expression": "Lengths of the two tangents are equal", "notes": "Radius to a tangent is perpendicular to it.", "example": "PA = PB for tangents from point P"},
+  {"class": 10, "subject": "Mathematics", "name": "Similar triangles ratio", "expression": "Areas ratio = (corresponding sides ratio)^2", "notes": "Perimeters ratio equals the sides ratio.", "example": "Sides ratio 2:3 gives areas ratio 4:9"},
+  {"class": 10, "subject": "Mathematics", "name": "Area of a triangle from coordinates", "expression": "Area = 1/2 |x1(y2-y3) + x2(y3-y1) + x3(y1-y2)|", "notes": "Zero area means the points are collinear.", "example": "Used to test collinearity"},
+  {"class": 10, "subject": "Mathematics", "name": "Cumulative frequency", "expression": "Add each class frequency to the total so far", "notes": "Needed before finding the median class.", "example": "Frequencies 3, 5, 2 give cumulative 3, 8, 10"},
+  {"class": 10, "subject": "Science", "name": "Magnetic field of a straight wire", "expression": "Field circles the wire; strength falls with distance", "notes": "Right-hand thumb rule gives direction.", "example": "Thumb along current, fingers curl with field"},
+  {"class": 10, "subject": "Science", "name": "Fleming left-hand rule", "expression": "Forefinger field, middle finger current, thumb motion", "notes": "For motors and force on a conductor.", "example": "Predicts the direction a wire moves"},
+  {"class": 10, "subject": "Science", "name": "Concentration of a solution", "expression": "Concentration = mass of solute / volume of solution", "notes": "Often grams per litre.", "example": "10 g in 2 L = 5 g/L"},
+  {"class": 10, "subject": "Science", "name": "Dihybrid cross ratio", "expression": "F2 phenotypic ratio = 9 : 3 : 3 : 1", "notes": "Two traits assorting independently.", "example": "Mendel pea shape and colour cross"}
+ ]
+}

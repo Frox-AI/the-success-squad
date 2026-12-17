@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "The Success Squad",
+    "slug": "success-squad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "successsquad",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#061214" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.successsquad.app" },
+    "android": {
+      "package": "com.successsquad.app",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#061214" }
+    },
+    "web": { "bundler": "metro", "output": "single", "favicon": "./public/icons/icon-192.png" },
+    "experiments": { "baseUrl": "/app" },
+    "extra": { "apiUrl": "http://localhost:3000" }
+  }
+}

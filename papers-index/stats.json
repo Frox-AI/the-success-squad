@@ -1,0 +1,32 @@
+{
+ "Hindustan Times Education (pass2)": {
+  "sitemaps_fetched": 121,
+  "urls_seen": 678953,
+  "kept": 30
+ },
+ "NDTV Education (pass2)": {
+  "sitemaps_fetched": 0,
+  "urls_seen": 0,
+  "kept": 0
+ },
+ "Amar Ujala (pass2)": {
+  "sitemaps_fetched": 1,
+  "urls_seen": 814,
+  "kept": 0
+ },
+ "FreshersLive (pass2)": {
+  "sitemaps_fetched": 11,
+  "urls_seen": 12221,
+  "kept": 1
+ },
+ "NCERT Books Guru (pass2)": {
+  "sitemaps_fetched": 2,
+  "urls_seen": 0,
+  "kept": 0
+ },
+ "CBSE Patra (pass2)": {
+  "sitemaps_fetched": 0,
+  "urls_seen": 0,
+  "kept": 0
+ }
+}
