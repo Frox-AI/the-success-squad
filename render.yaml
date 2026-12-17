@@ -28,6 +28,11 @@ services:
       # Owner sets this in Render env; required (with admin email) to claim admin on signup.
       - key: ADMIN_CLAIM_CODE
         sync: false
+      # AI tutor: owner pastes Kilo key in Render env (never in repo).
+      - key: KILO_API_KEY
+        sync: false
+      - key: KILO_MODEL
+        value: kilo-auto/free
       - key: DATA_DIR
         value: /data
       # PORT is injected by Render automatically; do not set it here.
