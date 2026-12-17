@@ -274,7 +274,7 @@ export function LiveScreen({ nav }: { nav: Nav }) {
     try {
       const { session } = await api.adminLiveCreate({
         title: title.trim(), classLevel: profile.classLevel,
-        subject: subject || undefined, scheduledAt: new Date().toISOString(),
+        subject: subject || subjects[0] || 'Mathematics', scheduledAt: new Date().toISOString(),
       });
       const started = await api.adminLiveStart(session.id).catch(() => ({ session }));
       setTitle('');
