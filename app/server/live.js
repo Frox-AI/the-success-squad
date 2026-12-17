@@ -168,6 +168,7 @@ function publicSession(s) {
     jitsiUrl: jitsiUrl(s),
     embed: embedHints(s),
     attendeeCount: (attendees || []).filter((a) => !a.leftAt).length,
+    reactions: { heart: 0, like: 0, fire: 0, clap: 0, ...(s.reactions || {}) },
     totalAttendees: (attendees || []).length,
     chatCount: (chat || []).length,
   };
@@ -419,13 +420,32 @@ export function registerLive(app, helpers = {}) {
       id: randomUUID(),
       userId: req.user.id,
       name: req.user.name || "",
+      userName: req.user.name || "",
       text: maskProfanity(text),
       createdAt: new Date().toISOString(),
+      at: new Date().toISOString(),
     };
     s.chat = [...(s.chat || []), message].slice(-500); // cap stored at 500
     try { saveSessions(sessions); }
     catch { return res.status(500).json({ error: "Could not send. Try again." }); }
     res.status(201).json({ message });
+  });
+
+  // YouTube-style reactions: tap counts, no chat spam.
+  app.post("/api/live/:id/react", requireAuth, (req, res) => {
+    const kind = String(req.body?.kind || "");
+    if (!["heart", "like", "fire", "clap"].includes(kind)) {
+      return res.status(400).json({ error: "Unknown reaction." });
+    }
+    const sessions = loadSessions();
+    const s = findSession(sessions, req.params.id);
+    if (!s) return res.status(404).json({ error: "Live class not found." });
+    if (s.status === "ended") return res.status(409).json({ error: "This class has ended." });
+    s.reactions = { heart: 0, like: 0, fire: 0, clap: 0, ...(s.reactions || {}) };
+    s.reactions[kind] += 1;
+    try { saveSessions(sessions); }
+    catch { return res.status(500).json({ error: "Could not save. Try again." }); }
+    res.json({ ok: true, reactions: s.reactions });
   });
 }
 export default registerLive;
