@@ -624,7 +624,7 @@ export function HomeScreen({ nav }: { nav: Nav }) {
           ['Flashcards', Layers, () => nav.push({ name: 'flashcards' })],
           ['Games', Gamepad2, () => nav.push({ name: 'games' }), 'games'],
           ['Notes', NotebookPen, () => nav.push({ name: 'notes' })],
-          ['Tutor demo', Brain, () => nav.push({ name: 'tutor' })],
+          ['AI Tutor', Brain, () => nav.push({ name: 'tutor' })],
         ] as [string, LucideIcon, () => void, SiteFeatureKey?][]).filter(
           ([, , , feature]) => !feature || config.features[feature],
         ).map(([label, Icon, go], i) => (
