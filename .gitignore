@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.expo/
+*.apk
+.env
+app/data/users.json
+app/data/.auth-secret
+app/data/*-cache/
+app/data/community.json
+app/data/planner.json
+app/data/bookmarks.json
+app/data/notes.json
+app/data/progress.json
+app/data/downloads.json
+app/data/doubts.json
+mobile/android/
+mobile/ios/
