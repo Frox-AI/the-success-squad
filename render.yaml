@@ -25,6 +25,9 @@ services:
       # and the service sleeps after ~15 min idle (first open ~30-60s).
       # For real student accounts add a Render persistent disk (paid,
       # mount at /data) or move accounts to Supabase/Postgres (DEPLOY.md).
+      # Owner sets this in Render env; required (with admin email) to claim admin on signup.
+      - key: ADMIN_CLAIM_CODE
+        sync: false
       - key: DATA_DIR
         value: /data
       # PORT is injected by Render automatically; do not set it here.
