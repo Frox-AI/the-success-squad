@@ -1,4 +1,4 @@
-const CACHE = 'success-squad-v6';
+const CACHE = 'success-squad-v7';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'])).then(() => self.skipWaiting()));
 });
