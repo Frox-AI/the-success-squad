@@ -44,8 +44,41 @@ export interface Layout {
   tileCols: number;
   bookCols: number;
 }
+/**
+ * Real layout-viewport size on web. NOT useWindowDimensions: RN Web
+ * computes width = visualViewport.width * visualViewport.scale, so in
+ * Chrome Android "Desktop site" mode (layout viewport ~980px, overview
+ * scale ~0.39) it reports ~384 and the desktop layout never triggers —
+ * Heitik's exact bug. documentElement.clientWidth is the layout
+ * viewport: ~980 in Desktop-site mode, device width normally, real
+ * window width on desktop.
+ */
+function useWebViewport(): { width: number; height: number } | null {
+  const read = () => {
+    if (Platform.OS !== 'web' || typeof document === 'undefined') return null;
+    const el = document.documentElement;
+    return { width: el.clientWidth, height: el.clientHeight };
+  };
+  const [vp, setVp] = useState(read);
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof window === 'undefined') return;
+    const onResize = () => setVp(read());
+    onResize();
+    window.addEventListener('resize', onResize);
+    window.addEventListener('orientationchange', onResize);
+    return () => {
+      window.removeEventListener('resize', onResize);
+      window.removeEventListener('orientationchange', onResize);
+    };
+  }, []);
+  return vp;
+}
+
 export function useLayout(): Layout {
-  const { width, height } = useWindowDimensions();
+  const rn = useWindowDimensions();
+  const webVp = useWebViewport();
+  const width = webVp?.width ?? rn.width;
+  const height = webVp?.height ?? rn.height;
   // Desktop/tablet chrome is a WEB layout: sidebar + multi-column grids
   // for browser windows. Native (APK/iOS) always keeps the phone layout,
   // whatever the device width, so the app Heitik ships is unchanged.
