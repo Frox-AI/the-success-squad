@@ -31,11 +31,12 @@ export function useMotionLevel(): MotionLevel {
 /* ---------------- Responsive layout ---------------- */
 export interface Layout {
   width: number; height: number;
-  /** >=1024: glass sidebar + wide multi-column */
+  /** >=900: glass sidebar + wide multi-column. 900 (not 1024) so Chrome
+      "Desktop site" mode on phones (~980 CSS px viewport) gets desktop. */
   desktop: boolean;
-  /** 768–1023: topbar + 2–3 columns */
+  /** 700–899: topbar + 2–3 columns */
   tablet: boolean;
-  /** <768: phone tab bar */
+  /** <700: phone tab bar */
   mobile: boolean;
   /** max content column width for the breakpoint */
   contentWidth: number;
@@ -49,13 +50,13 @@ export function useLayout(): Layout {
   // for browser windows. Native (APK/iOS) always keeps the phone layout,
   // whatever the device width, so the app Heitik ships is unchanged.
   const web = Platform.OS === 'web';
-  const desktop = web && width >= 1024;
-  const tablet = web && !desktop && width >= 768;
+  const desktop = web && width >= 900;
+  const tablet = web && !desktop && width >= 700;
   return {
     width, height, desktop, tablet, mobile: !desktop && !tablet,
     contentWidth: desktop ? (width >= 1600 ? 1240 : 1180) : tablet ? 880 : 560,
-    tileCols: desktop ? (width >= 1600 ? 5 : 4) : tablet ? 3 : 2,
-    bookCols: desktop && width >= 1280 ? 5 : desktop ? 4 : tablet ? 3 : 2,
+    tileCols: desktop ? (width >= 1600 ? 5 : width >= 1200 ? 4 : 3) : tablet ? 3 : 2,
+    bookCols: desktop && width >= 1280 ? 5 : desktop ? (width >= 1100 ? 4 : 3) : tablet ? 3 : 2,
   };
 }
 /** Percentage width for one cell of an n-column wrap grid (gap accounted loosely). */
