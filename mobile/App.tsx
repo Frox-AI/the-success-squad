@@ -173,7 +173,7 @@ function NavRow({ item, active, onPress, compact }: {
   );
 }
 
-/** Desktop glass sidebar (>=1024). */
+/** Desktop glass sidebar (>=900, incl. Chrome Desktop-site ~980px). */
 function navIsActive(
   item: NavItem, tab: Tab, topName?: string, readerKind?: 'paper' | 'book',
 ) {
@@ -195,7 +195,7 @@ function Sidebar({ tab, topName, readerKind, go }: {
   const items = navItems(isStaff(user), config.features);
   const isActive = (item: NavItem) => navIsActive(item, tab, topName, readerKind);
   return (
-    <View style={[styles.sidebarWrap, layout.width >= 1600 ? { width: 292 } : null]}>
+    <View style={[styles.sidebarWrap, layout.width >= 1600 ? { width: 292 } : layout.width < 1100 ? { width: 228, padding: 12, paddingRight: 2 } : null]}>
       <Glass strong style={styles.sidebar}>
         <View style={{
           paddingHorizontal: 10, paddingTop: 6, paddingBottom: 14,
