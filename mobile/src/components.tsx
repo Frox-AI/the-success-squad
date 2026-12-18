@@ -77,9 +77,10 @@ export function Glass({ children, style, strong }: {
 
 /**
  * Responsive page shell.
- *  desktop >=1024 — content up to 1180 wide (sidebar lives in App)
- *  tablet 768–1023 — up to 880 (topbar lives in App)
- *  mobile <768 — up to 560, room for the floating tab bar
+ *  desktop >=900 — content up to 1180 wide (sidebar lives in App);
+ *    900 catches Chrome "Desktop site" mode (~980 CSS px) on phones
+ *  tablet 700–899 — up to 880 (topbar lives in App)
+ *  mobile <700 — up to 560, room for the floating tab bar
  * A glass header shade fades in as content scrolls under it
  * (scroll-linked blur/opacity), and pull-to-refresh is wired when the
  * screen passes onRefresh.
@@ -105,7 +106,7 @@ export function Screen({
       : Math.min(1, Math.max(0, scrollY.value / 80));
     return { opacity: p };
   });
-  const pad = layout.desktop ? 36 : layout.tablet ? 28 : 20;
+  const pad = layout.desktop ? (layout.width < 1100 ? 24 : 36) : layout.tablet ? 28 : 20;
   return (
     <View style={{ flex: 1, backgroundColor: t.bg }}>
       <AmbientBackground />
